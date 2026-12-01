@@ -151,6 +151,22 @@
       }
     ]
   },
+  "berserker_charge_start": {
+    "sounds": [
+      {
+        "name": "eldervale_vfx:berserker_charge_start",
+        "stream": false
+      }
+    ]
+  },
+  "berserker_charge_stop": {
+    "sounds": [
+      {
+        "name": "eldervale_vfx:berserker_charge_stop",
+        "stream": false
+      }
+    ]
+  },
   "berserker_heartbeat": {
     "sounds": [
       {

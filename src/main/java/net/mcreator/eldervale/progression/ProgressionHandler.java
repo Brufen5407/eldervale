@@ -142,19 +142,39 @@ public final class ProgressionHandler {
     //  XP grant and level-up
     // ---------------------------------------------------------------
 
-    /** Adds XP, levels up as many times as needed, grants attribute points. silent = no title/fx. */
+    /**
+     * Adds XP and levels up as many times as the XP allows, at most MAX_LEVEL_UPS_PER_GRANT times for this grant
+     * (the limit restarts at every grant). Grants attribute points. silent = no title/fx.
+     *
+     * After every level-up the requirement of the NEW level is used, and only that requirement is subtracted
+     * (the rest is kept for the next check). If the XP runs out first, what is left stays as progress toward the next level.
+     * If the cap is reached, the XP left after the last allowed level-up is discarded. At the maximum level
+     * no XP is added.
+     */
     public static void grantXp(ServerPlayer player, long amount, boolean silent) {
+        applyXp(player, amount, silent, ProgressionConfig.MAX_LEVEL_UPS_PER_GRANT);
+    }
+
+    /** Brings an existing save to the current curve without effects (called at login/respawn). Not limited: it only repairs. */
+    public static void normalize(ServerPlayer player) {
+        applyXp(player, 0L, true, Integer.MAX_VALUE);
+    }
+
+    private static void applyXp(ServerPlayer player, long amount, boolean silent, int maxLevelUps) {
         EldervaleModVariables.PlayerVariables v = player.getData(EldervaleModVariables.PLAYER_VARIABLES);
         int level = Mth.clamp((int) Math.round(v.LEVEL), 1, ProgressionConfig.MAX_LEVEL);
         int gained = 0;
 
         if (level < ProgressionConfig.MAX_LEVEL) {
             v.XP += Math.max(0L, amount);
-            while (level < ProgressionConfig.MAX_LEVEL && v.XP >= xpToNext(level)) {
+            while (level < ProgressionConfig.MAX_LEVEL && gained < maxLevelUps && v.XP >= xpToNext(level)) {
                 v.XP -= xpToNext(level);
                 level++;
                 gained++;
             }
+            // cap reached: the XP left after the last allowed level-up is lost (never carried to the next grant)
+            if (gained > 0 && gained >= maxLevelUps && level < ProgressionConfig.MAX_LEVEL)
+                v.XP = 0;
         }
 
         v.LEVEL = level;
@@ -169,11 +189,6 @@ public final class ProgressionHandler {
             if (!silent) levelUpFeedback(player, level, gained);
         }
         v.markSyncDirty();
-    }
-
-    /** Brings an existing save to the current curve without effects (called at login/respawn). */
-    public static void normalize(ServerPlayer player) {
-        grantXp(player, 0L, true);
     }
 
     // ---------------------------------------------------------------

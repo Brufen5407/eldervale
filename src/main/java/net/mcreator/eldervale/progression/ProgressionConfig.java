@@ -29,6 +29,12 @@ public final class ProgressionConfig {
 	public static final double KILLS_BASE = 5.0;
 	public static final double KILLS_GROWTH = 0.012;
 
+	/**
+	 * Most level-ups that ONE XP grant can produce. The XP left after the last allowed level-up is discarded.
+	 * The limit is applied separately to every grant (every kill, every command).
+	 */
+	public static final int MAX_LEVEL_UPS_PER_GRANT = 5;
+
 	// ---- XP of a kill ----
 	public static final double XP_BASE = 20.0;
 	public static final double XP_PER_MOB_LEVEL = 6.0;

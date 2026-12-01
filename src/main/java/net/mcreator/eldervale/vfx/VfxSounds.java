@@ -13,7 +13,7 @@ import net.minecraft.core.registries.Registries;
 
 /**
  * Registers the VFX sound events (one per name in NAMES) and gives access to them.
- * Every name here needs: an entry in assets/eldervale/sounds.json and a mono .ogg in assets/eldervale/sounds/.
+ * Every name here needs: an entry in assets/eldervale_vfx/sounds.json and a mono .ogg in assets/eldervale_vfx/sounds/.
  * Add a new sound by adding its name to NAMES.
  */
 @EventBusSubscriber
@@ -37,6 +37,8 @@ public final class VfxSounds {
 			"berserker_slam_impact",
 			"berserker_charge",
 			"berserker_charge_hit",
+			"berserker_charge_start",
+			"berserker_charge_stop",
 			"berserker_mode_on",
 			"berserker_mode_off",
 			"berserker_heartbeat",

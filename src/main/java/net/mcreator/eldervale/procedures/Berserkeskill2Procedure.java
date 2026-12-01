@@ -6,17 +6,19 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.server.level.ServerLevel;
-import net.minecraft.core.particles.ParticleTypes;
 
 import net.mcreator.eldervale.network.EldervaleModVariables;
 import net.mcreator.eldervale.gameplay.CombatDamage;
+import net.mcreator.eldervale.vfx.VfxIds;
+import net.mcreator.eldervale.vfx.VfxServer;
 
 /**
  * Berserker skill 2: BERSERK CHARGE.
  * Damage is now ATTACK x CHARGE_DAMAGE_MULT (0.8 x 2.5 base ATT = the old fixed 2), dealt with the caster as
  * attacker through CombatDamage (XP, critical, Party protection). Damage and knockback only affect hostile
  * living entities (no items, villagers, pets or allies).
+ * Only change in this version: the vanilla POOF particles are replaced by the VFX event BERSERKER_CHARGE
+ * (sent to the caster and to every player tracking the caster). Gameplay values are untouched.
  */
 public class Berserkeskill2Procedure {
 	private static final double KNOCKBACK_RADIUS = 5.0D;
@@ -29,9 +31,10 @@ public class Berserkeskill2Procedure {
 			return;
 		EldervaleModVariables.PlayerVariables vars = player.getData(EldervaleModVariables.PLAYER_VARIABLES);
 		if (vars.PLAYER_CLASS.equals("berserker") && vars.SKILL2_CD < 1 && vars.MANA >= 20) {
+			// VFX + audio: sent from the start point, before the dash moves the player (direction = look vector)
+			VfxServer.send(player, VfxIds.BERSERKER_CHARGE, VfxIds.START, 0, (float) KNOCKBACK_RADIUS);
+
 			player.setDeltaMovement(new Vec3(1.7 * player.getLookAngle().x, 1 * player.getLookAngle().y, 1.7 * player.getLookAngle().z));
-			if (world instanceof ServerLevel _level)
-				_level.sendParticles(ParticleTypes.POOF, player.getX(), player.getY(), player.getZ(), 10, 0, 0.3, 0, 0.02);
 
 			final Vec3 center = new Vec3(player.getX(), player.getY(), player.getZ());
 			float damage = (float) (vars.ATTACK * CHARGE_DAMAGE_MULT);
