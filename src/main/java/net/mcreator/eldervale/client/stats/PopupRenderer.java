@@ -19,11 +19,12 @@ import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.LightTexture;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.Minecraft;
-import net.minecraft.ChatFormatting;
 
+import com.mojang.math.Axis;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.systems.RenderSystem;
 
+import net.mcreator.eldervale.client.ui.kit.UiKit;
 import net.mcreator.eldervale.stats.PopupPayload;
 import net.mcreator.eldervale.stats.PopupState;
 
@@ -31,21 +32,24 @@ import net.mcreator.eldervale.stats.PopupState;
  * Draws the floating texts above a target: "CRITICAL!" and "+N XP" (same world-space technique as
  * MobLabelRenderer). The text pops in, rises and fades out. Edit the constants to change the look.
  * Replaces CritPopupRenderer.
+ *
+ * Phase 7 (restyle): only the look changed (Cinzel font, violet outline, golden / lavender-blue colours, a small
+ * sway while rising). Texts, timing, rise and the popup state are unchanged.
  */
 @EventBusSubscriber(value = Dist.CLIENT)
 public class PopupRenderer {
 
-	private static final int OUTLINE = 0x000000;    // 0xRRGGBB
+	private static final int OUTLINE = 0x1A0A33;    // 0xRRGGBB (deep violet instead of black)
 	private static final double MAX_DISTANCE = 40.0D;
 
 	// CRITICAL!
-	private static final int CRIT_COLOR = 0xFFE066;
+	private static final int CRIT_COLOR = 0xFFD84D;
 	private static final long CRIT_LIFE = 900_000_000L;
 	private static final double CRIT_RISE = 0.9D;
 	private static final float CRIT_SCALE = 0.03F;
 
 	// +N XP (smaller and a little slower)
-	private static final int XP_COLOR = 0x8CE8FF;
+	private static final int XP_COLOR = 0xA9C7FF;
 	private static final long XP_LIFE = 1_200_000_000L;
 	private static final double XP_RISE = 1.1D;
 	private static final float XP_SCALE = 0.022F;
@@ -98,11 +102,12 @@ public class PopupRenderer {
 		Font font = mc.font;
 		MultiBufferSource.BufferSource buffer = mc.renderBuffers().bufferSource();
 		PoseStack pose = event.getPoseStack();
-		MutableComponent component = Component.literal(text).withStyle(ChatFormatting.BOLD);
+		MutableComponent component = UiKit.title(Component.literal(text));
 
 		pose.pushPose();
 		pose.translate(dx, popup.y() + rise - cam.y(), dz);
 		pose.mulPose(event.getCamera().rotation()); // always faces the camera
+		pose.mulPose(Axis.ZP.rotationDegrees((float) Math.sin(t * 9.0F) * (crit ? 5.0F : 2.5F) * (1.0F - t))); // small sway
 		float scale = baseScale * pop;
 		pose.scale(scale, -scale, scale);
 		Matrix4f m = pose.last().pose();

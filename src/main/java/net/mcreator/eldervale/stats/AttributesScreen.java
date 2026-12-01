@@ -12,6 +12,7 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.GuiGraphics;
 
 import net.mcreator.eldervale.client.party.PartyGfx;
+import net.mcreator.eldervale.client.ui.kit.UiKit;
 import net.mcreator.eldervale.network.EldervaleModVariables;
 import net.mcreator.eldervale.stats.AttributeSpendPayload;
 import net.mcreator.eldervale.stats.ClassProfile;
@@ -20,12 +21,17 @@ import net.mcreator.eldervale.stats.StatAttribute;
 import net.mcreator.eldervale.stats.StatCalculator;
 import net.mcreator.eldervale.stats.StatsConfig;
 
+import com.mojang.blaze3d.systems.RenderSystem;
+
 /**
  * Player Attributes window (key K). Left: the 6 attributes with a [+] button (Shift = +5).
  * Right: the stats of the class selection screen (HP, DEF, ATT SPEED, ATT, MANA, MANA REGEN, SPEED)
  * plus Critical Chance / Damage. Green = bonus from attributes; gold = preview when hovering [+].
  * The client never changes stats: every click is a request validated by the server.
- * Same look as PartyScreen / FancyClassScreen. Client only.
+ * Client only.
+ *
+ * Phase 6 (restyle): only rendering changed (ornate window, violet / gold boxes, row highlight, textured [+] buttons
+ * with glow, divider). Spending (click, Shift = 5), the preview, the server request and every number are untouched.
  */
 public class AttributesScreen extends Screen {
 
@@ -204,16 +210,16 @@ public class AttributesScreen extends Screen {
 		ClassProfile profile = ClassProfile.get(vars.PLAYER_CLASS);
 		int accent = profile == null ? PartyGfx.GOLD : PartyGfx.classColor(vars.PLAYER_CLASS);
 
-		g.fill(0, 0, this.width, this.height, 0xC0070510);
+		g.fillGradient(0, 0, this.width, this.height, 0xD0140C30, 0xE00A0618);
 		g.pose().pushPose();
 		g.pose().translate(this.width / 2.0F, this.height / 2.0F, 0.0F);
 		g.pose().scale(curScale, curScale, 1.0F);
 		g.pose().translate(-PW / 2.0F, -PH / 2.0F, 0.0F);
 
-		PartyGfx.window(g, PW, PH, accent);
+		UiKit.richWindow(g, PW, PH, accent & 0xFFFFFF);
 		drawHeader(g, vars, accent);
-		PartyGfx.inset(g, LX, LY, LW, LH);
-		PartyGfx.inset(g, RX, LY, RW, LH);
+		UiKit.insetBox(g, LX, LY, LW, LH);
+		UiKit.insetBox(g, RX, LY, RW, LH);
 
 		if (profile == null) {
 			PartyGfx.outlinedC(g, "Choose a class first.", PW / 2.0F, LY + 80, 1.0F, PartyGfx.MUTED, PartyGfx.BLACK);
@@ -252,8 +258,7 @@ public class AttributesScreen extends Screen {
 		PartyGfx.outlinedR(g, cls, x, 10, 1.0F, accent, PartyGfx.BLACK);
 		x -= PartyGfx.width(cls, 1.0F) + 8;
 		PartyGfx.outlinedR(g, PartyGfx.ellipsize(name, 120.0F, 1.0F), x, 10, 1.0F, PartyGfx.WHITE, PartyGfx.BLACK);
-		g.fill(24, 26, PW - 24, 27, PartyGfx.GOLD_DARK);
-		PartyGfx.diamond(g, PW / 2, 26, 3, PartyGfx.GOLD);
+		UiKit.divider(g, 20, PW - 20, 26, UiKit.GOLD & 0xFFFFFF);
 	}
 
 	private void drawFooter(GuiGraphics g) {
@@ -290,8 +295,11 @@ public class AttributesScreen extends Screen {
 			double mult = profile.multiplier(a);
 			boolean main = mult >= 1.25;
 			boolean capped = pts[i] >= StatsConfig.MAX_POINTS_PER_ATTRIBUTE;
+			boolean rowHover = in(mpx, mpy, x, y, w, h);
 
-			g.fill(x, y, x + w, y + h, 0x40000000);
+			// row: glass strip, light violet when the mouse is over it, accent bar on the left for the main attributes
+			g.fillGradient(x, y, x + w, y + h, rowHover ? 0x50503A9A : 0x40000000, rowHover ? 0x40281E60 : 0x40000000);
+			g.fill(x, y + h - 1, x + w, y + h, 0x30C9A24A);
 			g.fill(x, y, x + 2, y + h, main ? accent : 0xFF4A4452);
 
 			float nx = x + 8;
@@ -313,7 +321,7 @@ public class AttributesScreen extends Screen {
 			PartyGfx.plain(g, line, nx, y + 14, 0.6F, lc);
 
 			// invested value and [+]
-			int bw = 20, bh = 17;
+			int bw = 22, bh = 17;
 			int bx = x + w - bw - 4;
 			int by = y + 3;
 			PartyGfx.outlinedR(g, capped ? "MAX" : String.valueOf(pts[i]), bx - 6, y + 6, 1.0F, capped ? PartyGfx.GOLD_LIGHT : PartyGfx.WHITE, PartyGfx.BLACK);
@@ -329,13 +337,13 @@ public class AttributesScreen extends Screen {
 		}
 	}
 
+	/** [+] button: the shared button texture (normal / hover / disabled), a lavender glow on hover and the plus icon. */
 	private void plusButton(GuiGraphics g, int x, int y, int w, int h, boolean enabled, boolean hov) {
-		g.fill(x - 1, y - 1, x + w + 1, y + h + 1, PartyGfx.FRAME_DARK);
-		g.fill(x, y, x + w, y + h, enabled ? (hov ? PartyGfx.GOLD_LIGHT : PartyGfx.GOLD) : 0xFF3A3440);
-		int top = enabled ? (hov ? 0xFF5A4A2A : 0xFF3A3040) : 0xFF2A2630;
-		int bottom = enabled ? (hov ? 0xFF3A2E18 : 0xFF1C1722) : 0xFF1C1822;
-		g.fillGradient(x + 1, y + 1, x + w - 1, y + h - 1, top, bottom);
-		g.fill(x + 1, y + 1, x + w - 1, y + 2, 0x33FFFFFF);
+		if (hov)
+			UiKit.glowRect(g, x, y, w, h, UiKit.LAVENDER & 0xFFFFFF, 0.35F, 2);
+		RenderSystem.enableBlend();
+		RenderSystem.defaultBlendFunc();
+		UiKit.nineSlice(g, UiKit.BUTTON, x, y, w, h, 0, !enabled ? 40 : (hov ? 20 : 0), 48, 20, 48, 60, 6);
 		PartyGfx.icon(g, PartyGfx.ICON_PLUS, x + (w - 7) / 2, y + (h - 7) / 2, 1, enabled ? (hov ? PartyGfx.WHITE : PartyGfx.GOLD_LIGHT) : PartyGfx.MUTED);
 	}
 
@@ -391,7 +399,7 @@ public class AttributesScreen extends Screen {
 		double rc = Math.max(0.0, Math.min(1.0, cur / scale));
 		double rp = Math.max(0.0, Math.min(1.0, (cur + delta) / scale));
 		g.fill(x - 1, y - 1, x + w + 1, y + h + 1, PartyGfx.BLACK);
-		g.fill(x, y, x + w, y + h, 0xFF1B1620);
+		g.fill(x, y, x + w, y + h, 0xFF120D26);
 		int fb = (int) Math.round(Math.min(rb, rc) * w);
 		int fc = (int) Math.round(rc * w);
 		int fp = (int) Math.round(rp * w);

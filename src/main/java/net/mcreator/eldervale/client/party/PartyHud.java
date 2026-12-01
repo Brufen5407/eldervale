@@ -12,6 +12,7 @@ import net.neoforged.api.distmarker.Dist;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.Minecraft;
 
+import net.mcreator.eldervale.client.ui.kit.UiKit;
 import net.mcreator.eldervale.party.PartyStatePayload;
 import net.mcreator.eldervale.party.PartyClientState;
 
@@ -19,6 +20,9 @@ import net.mcreator.eldervale.party.PartyClientState;
  * Compact party list on the left of the screen: class, name, HP and mana of every
  * party member (not yourself). Small on purpose, so it does not cover the view in combat.
  * Also draws the Party toasts while no screen shows them.
+ *
+ * Phase 8 (restyle): only rendering changed (violet glass rows with a gold frame and a light top edge, class stripe
+ * with a soft glow). What is shown, the layout constants and the bar smoothing are unchanged.
  */
 @EventBusSubscriber(value = Dist.CLIENT)
 public class PartyHud {
@@ -82,11 +86,13 @@ public class PartyHud {
 		s[0] += (hpTarget - s[0]) * k;
 		s[1] += (manaTarget - s[1]) * k;
 
-		// frame, body and class stripe
+		// frame, violet glass body, light top edge and class stripe
 		PartyGfx.chamfer(g, x - 1, y - 1, W + 2, H + 2, 4, PartyGfx.FRAME_DARK);
-		PartyGfx.chamfer(g, x, y, W, H, 4, on ? PartyGfx.GOLD_DARK : 0xFF3A3440);
+		PartyGfx.chamfer(g, x, y, W, H, 4, on ? PartyGfx.GOLD : 0xFF3A3440);
 		PartyGfx.chamfer(g, x + 1, y + 1, W - 2, H - 2, 3, PartyGfx.FRAME_DARK);
-		g.fillGradient(x + 2, y + 2, x + W - 2, y + H - 2, 0xE02A2430, 0xE0141018);
+		g.fillGradient(x + 2, y + 2, x + W - 2, y + H - 2, on ? 0xE02A1E5C : 0xE0241E30, on ? 0xE00C0824 : 0xE0141018);
+		g.fill(x + 4, y + 2, x + W - 4, y + 3, UiKit.argb(0x9664E6, on ? 0x70 : 0x30));
+		g.fillGradient(x + 2, y + 2, x + 4, y + H - 2, on ? UiKit.argb(cc, 0x60) : 0x004A4452, 0x00000000);
 		g.fill(x + 2, y + 4, x + 4, y + H - 4, on ? cc : 0xFF4A4452);
 
 		// head, name, crown

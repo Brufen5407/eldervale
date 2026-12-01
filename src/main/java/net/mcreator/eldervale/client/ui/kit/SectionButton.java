@@ -7,7 +7,7 @@ import net.minecraft.client.gui.GuiGraphics;
 
 import com.mojang.blaze3d.systems.RenderSystem;
 
-/** 24x24 section tab used as a real widget (keyboard focus, narration, tooltip). */
+/** 24x24 section tab used as a real widget (keyboard focus, narration, tooltip). The hover glow is drawn by UiKit.drawSectionTab. */
 public class SectionButton extends Button {
 
 	private final int icon;

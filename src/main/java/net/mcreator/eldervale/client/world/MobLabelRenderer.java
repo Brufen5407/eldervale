@@ -23,12 +23,18 @@ import net.minecraft.client.Minecraft;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.systems.RenderSystem;
 
+import net.mcreator.eldervale.client.ui.kit.UiKit;
 import net.mcreator.eldervale.progression.ClientMobLevels;
 
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
+/**
+ * Level + name above hostile mobs.
+ * Phase 7 (restyle): only the look changed (Cinzel font, gold level, lavender name, deep violet outline instead of
+ * black). Which mobs get a label, the distance and count limits, the position and the text itself are unchanged.
+ */
 @EventBusSubscriber(value = Dist.CLIENT)
 public class MobLabelRenderer {
 
@@ -38,9 +44,9 @@ public class MobLabelRenderer {
 	private static final boolean REQUIRE_LINE_OF_SIGHT = false;  // true = solo mob che vedi davvero
 
 	// Colori testo 0xRRGGBB
-	private static final int LEVEL_COLOR = 0xFFA31A;
-	private static final int NAME_COLOR = 0xC48CFF;
-	private static final int OUTLINE_COLOR = 0xFF000000;
+	private static final int LEVEL_COLOR = 0xFFC247;
+	private static final int NAME_COLOR = 0xD2A8FF;
+	private static final int OUTLINE_COLOR = 0xFF14082A;
 
 	// Dimensione del testo
 	private static final float SCALE = 0.025F;
@@ -103,8 +109,8 @@ public class MobLabelRenderer {
 
 		int lvl = ClientMobLevels.get(mob.getId());
 
-		MutableComponent title = Component.literal(lvl + " ").withStyle(Style.EMPTY.withColor(LEVEL_COLOR))
-				.append(mob.getName().copy().withStyle(Style.EMPTY.withColor(NAME_COLOR)));
+		MutableComponent title = UiKit.title(Component.literal(lvl + " ").withStyle(Style.EMPTY.withColor(LEVEL_COLOR))
+				.append(mob.getName().copy().withStyle(Style.EMPTY.withColor(NAME_COLOR))));
 
 		pose.pushPose();
 		pose.translate(mob.getX() - cam.x(), mob.getY() + mob.getBbHeight() + HEIGHT_OFFSET - cam.y(), mob.getZ() - cam.z());

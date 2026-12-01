@@ -32,6 +32,9 @@ import com.mojang.blaze3d.systems.RenderSystem;
  * each Eldervale button forwards its click to the matching vanilla button. This keeps the multiplayer safety
  * warning, the disabled states, NeoForge's Mods button and anything other mods add working as usual.
  * Singleplayer and Multiplayer have a direct fallback to the vanilla screens if their vanilla button cannot be found.
+ *
+ * Phase 3 (restyle, revised after the concept image): only rendering changed (atmospheric background, ornate screen
+ * frame, logo glow, gradient tagline, divider). Buttons, callbacks, vanilla forwarding and the ENABLED switch are untouched.
  */
 @EventBusSubscriber(value = Dist.CLIENT)
 public class EldervaleTitleScreen extends Screen {
@@ -187,7 +190,13 @@ public class EldervaleTitleScreen extends Screen {
 	public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
 		float t = playIntro ? (System.nanoTime() - introStart) / 1.0E9F : 99.0F;
 
-		background.render(g, this.width, this.height, mouseX);
+		background.render(g, this.width, this.height, mouseX, true);
+
+		// darker base at the bottom so the footer and the icon buttons stay readable
+		g.fillGradient(0, this.height - 44, this.width, this.height, 0x00000000, 0x90060410);
+
+		// ornate gold / violet frame around the whole screen (concept style)
+		UiKit.screenFrame(g, this.width, this.height);
 
 		for (int i = 0; i < mainButtons.size(); i++)
 			mainButtons.get(i).setAlpha(ease((t - 0.75F - i * 0.12F) / 0.45F));
@@ -196,8 +205,15 @@ public class EldervaleTitleScreen extends Screen {
 
 		super.render(g, mouseX, mouseY, partialTick);
 
-		// logo
+		// logo glow (slow breathing), drawn behind the logo
 		float logoA = ease((t - 0.35F) / 0.8F);
+		float breath = UiKit.pulse(0.18F);
+		int lcx = this.width / 2;
+		int lcy = logoY + LOGO_H * logoScale / 2;
+		UiKit.radialGlow(g, lcx, lcy, (int) (LOGO_W * logoScale * 0.85F), (int) (LOGO_H * logoScale * 1.35F), UiKit.VIOLET, (0.30F + 0.12F * breath) * logoA, 10);
+		UiKit.radialGlow(g, lcx, lcy, (int) (LOGO_W * logoScale * 0.55F), (int) (LOGO_H * logoScale * 0.85F), UiKit.CYAN, (0.16F + 0.08F * (1.0F - breath)) * logoA, 8);
+
+		// logo (image and identity unchanged)
 		float dy = (1.0F - logoA) * -6.0F;
 		RenderSystem.enableBlend();
 		RenderSystem.defaultBlendFunc();
@@ -209,17 +225,20 @@ public class EldervaleTitleScreen extends Screen {
 		g.pose().popPose();
 		RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, 1.0F);
 
-		// tagline
+		// tagline: gold -> cyan gradient, with an ornamental divider below
 		float tagA = ease((t - 0.8F) / 0.6F);
-		if (tagA > 0.02F)
-			UiKit.drawSpaced(g, this.font, TAGLINE, this.width / 2, tagY, UiKit.withAlpha(UiKit.TEXT_DIM, tagA), 1, true);
+		if (tagA > 0.02F) {
+			UiKit.drawSpacedGradient(g, this.font, TAGLINE, this.width / 2, tagY, UiKit.GOLD_LIGHT, UiKit.CYAN, 1, tagA, true);
+			int half = Math.min(110, this.width / 3);
+			UiKit.divider(g, this.width / 2 - half, this.width / 2 + half, tagY + 14, UiKit.GOLD);
+		}
 
 		// footer (vanilla font, small and quiet)
 		float footA = ease((t - 1.3F) / 0.5F);
 		if (footA > 0.02F) {
 			String version = "Eldervale  -  Minecraft " + SharedConstants.getCurrentVersion().getName();
 			Component credits = Component.translatable("title.credits");
-			int c = UiKit.withAlpha(UiKit.TEXT_DISABLED, footA);
+			int c = UiKit.withAlpha(UiKit.TEXT_DIM, footA);
 			g.drawString(this.font, version, this.width - this.font.width(version) - 6, this.height - 22, c, true);
 			g.drawString(this.font, credits, this.width - this.font.width(credits) - 6, this.height - 11, c, true);
 		}

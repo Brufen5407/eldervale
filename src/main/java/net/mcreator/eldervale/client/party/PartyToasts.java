@@ -5,6 +5,7 @@ import java.util.List;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.client.gui.GuiGraphics;
 
+import net.mcreator.eldervale.client.ui.kit.UiKit;
 import net.mcreator.eldervale.party.PartyClientState;
 import net.mcreator.eldervale.party.PartyNotifyPayload;
 
@@ -12,6 +13,9 @@ import net.mcreator.eldervale.party.PartyNotifyPayload;
  * Small notifications at the top center of the screen. Drawn by PartyHud while playing
  * and by PartyScreen while the Party window is open. Each one slides in, waits, fades out
  * and plays a soft sound the first time it is drawn.
+ *
+ * Phase 8 (restyle): only rendering changed (gold frame, violet glass body, soft glow in the colour of the
+ * notification, light top edge). Timing, texts, icons, sounds and the stacking are unchanged.
  */
 public final class PartyToasts {
 
@@ -57,11 +61,13 @@ public final class PartyToasts {
 		int accent = accent(t.kind);
 		int dark = PartyGfx.fade(PartyGfx.FRAME_DARK, a);
 
-		// frame, body, accent stripe
+		// soft glow, frame, violet body, light top edge, accent stripe
+		UiKit.glowRect(g, x, y, W, H, accent & 0xFFFFFF, 0.28F * a, 3);
 		PartyGfx.chamfer(g, x - 1, y - 1, W + 2, H + 2, 4, dark);
-		PartyGfx.chamfer(g, x, y, W, H, 4, PartyGfx.fade(PartyGfx.GOLD_DARK, a));
+		PartyGfx.chamfer(g, x, y, W, H, 4, PartyGfx.fade(PartyGfx.GOLD, a));
 		PartyGfx.chamfer(g, x + 1, y + 1, W - 2, H - 2, 3, PartyGfx.fade(PartyGfx.FRAME_DARK, a));
 		g.fillGradient(x + 2, y + 2, x + W - 2, y + H - 2, PartyGfx.fade(PartyGfx.BG_TOP, a), PartyGfx.fade(PartyGfx.BG_BOTTOM, a));
+		g.fill(x + 6, y + 2, x + W - 6, y + 3, PartyGfx.fade(0xFF9664E6, a * 0.45F));
 		g.fill(x + 2, y + 4, x + 5, y + H - 4, PartyGfx.fade(accent, a));
 
 		// icon badge
@@ -86,7 +92,7 @@ public final class PartyToasts {
 		// time bar
 		long age = System.currentTimeMillis() - t.created;
 		float left = 1.0F - Math.min(1.0F, age / (float) PartyClientState.toastLifeMs());
-		g.fill(x + 8, y + H - 3, x + W - 8, y + H - 2, PartyGfx.fade(0xFF1B1620, a));
+		g.fill(x + 8, y + H - 3, x + W - 8, y + H - 2, PartyGfx.fade(0xFF120D26, a));
 		g.fill(x + 8, y + H - 3, x + 8 + (int) ((W - 16) * left), y + H - 2, PartyGfx.fade(accent, a * 0.8F));
 	}
 

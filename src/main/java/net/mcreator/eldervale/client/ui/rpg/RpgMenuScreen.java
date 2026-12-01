@@ -38,6 +38,10 @@ import net.mcreator.eldervale.stats.StatsConfig;
  * Skills, Status. Placeholders for now (no function): Quests, Map, Settings.
  * Every number is read from the existing systems (PlayerVariables, ClassProfile, ClientStatsState); nothing is simulated.
  * The client never changes stats. Client only.
+ *
+ * Restyle: only rendering changed (class-coloured glow, ornate corners, dividers, glass rail behind the tabs, button glow),
+ * plus the earlier fix of the player model in Character and Equipment (drawModel renders it in real screen coordinates).
+ * Sections, data, clicks, keys and the vanilla inventory call are unchanged.
  */
 public class RpgMenuScreen extends Screen {
 
@@ -87,6 +91,7 @@ public class RpgMenuScreen extends Screen {
 	private final long openedAt = System.nanoTime();
 	private float curScale = 1.0F;
 	private double mpx, mpy;
+	private int rawMouseX, rawMouseY; // real screen coordinates of the mouse (needed by the player model)
 	private int lastHover = -1;
 	private Component tooltip;
 	private ItemStack tooltipStack = ItemStack.EMPTY;
@@ -187,6 +192,8 @@ public class RpgMenuScreen extends Screen {
 	@Override
 	public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
 		updateScale();
+		rawMouseX = mouseX;
+		rawMouseY = mouseY;
 		mpx = toPx(mouseX);
 		mpy = toPy(mouseY);
 		hits.clear();
@@ -208,13 +215,15 @@ public class RpgMenuScreen extends Screen {
 		g.pose().scale(curScale, curScale, 1.0F);
 		g.pose().translate(-PW / 2.0F, -PH / 2.0F, 0.0F);
 
+		UiKit.glowRect(g, 0, 0, PW, PH, accent & 0xFFFFFF, 0.20F + 0.08F * UiKit.pulse(0.2F), 5);
 		UiKit.nineSlice(g, UiKit.PANEL, 0, 0, PW, PH, 0, 0, 32, 32, 32, 32, 8);
+		UiKit.ornateCorners(g, 0, 0, PW, PH);
 		drawHeader(g, player, vars, accent);
 		drawRail(g);
 
 		UiKit.nineSlice(g, UiKit.CARD, CX, CY, CW, CH, 0, 0, 32, 32, 32, 64, 4);
 		g.drawString(this.font, UiKit.title(tab.label), CX + 8, CY + 8, UiKit.TEXT_HOVER, true);
-		g.fill(CX + 8, CY + 21, CX + CW - 8, CY + 22, RULE);
+		UiKit.divider(g, CX + 8, CX + CW - 8, CY + 22, UiKit.GOLD & 0xFFFFFF);
 
 		int ix = CX + 8, iy = CY + 28, iw = CW - 16, ih = CH - 36;
 		switch (tab) {
@@ -261,10 +270,11 @@ public class RpgMenuScreen extends Screen {
 		g.drawString(this.font, lv, x, 12, UiKit.GOLD, true);
 		x -= 10 + this.font.width(cls);
 		g.drawString(this.font, cls, x, 12, accent, true);
-		g.fill(14, 27, PW - 14, 28, RULE);
+		UiKit.divider(g, 14, PW - 14, 27, accent & 0xFFFFFF);
 	}
 
 	private void drawRail(GuiGraphics g) {
+		UiKit.nineSlice(g, UiKit.SLOT, TAB_X - 3, TAB_Y - 3, TAB + 6, Tab.values().length * (TAB + TAB_GAP) + 4, 0, 0, 18, 18, 18, 18, 2);
 		for (Tab t : Tab.values()) {
 			int i = t.ordinal();
 			int x = TAB_X, y = TAB_Y + i * (TAB + TAB_GAP);
@@ -280,9 +290,24 @@ public class RpgMenuScreen extends Screen {
 	// ---------------------------------------------------------------
 	//  Shared drawing
 	// ---------------------------------------------------------------
+	/**
+	 * Player model inside a slot-style box. The vanilla helper clips the model with a scissor rectangle given in plain
+	 * screen coordinates and sizes it with a fixed scale, while this window is drawn under a scaled pose: at any window
+	 * scale above 1 the clip rectangle no longer matched the box and the model was cut. So the box and the model scale
+	 * are converted to real screen coordinates and the model is drawn with an identity pose.
+	 */
 	private void drawModel(GuiGraphics g, int x, int y, int w, int h) {
 		UiKit.nineSlice(g, UiKit.SLOT, x, y, w, h, 0, 0, 18, 18, 18, 18, 2);
-		InventoryScreen.renderEntityInInventoryFollowsMouse(g, x + 2, y + 2, x + w - 2, y + h - 2, 70, 0.0625F, (float) mpx, (float) mpy, Minecraft.getInstance().player);
+		float cs = curScale;
+		int x1 = Math.round(this.width / 2.0F + (x + 2 - PW / 2.0F) * cs);
+		int y1 = Math.round(this.height / 2.0F + (y + 2 - PH / 2.0F) * cs);
+		int x2 = Math.round(this.width / 2.0F + (x + w - 2 - PW / 2.0F) * cs);
+		int y2 = Math.round(this.height / 2.0F + (y + h - 2 - PH / 2.0F) * cs);
+		int scale = Math.max(8, Math.round(Math.min(70.0F, (h - 14) / 2.0F) * cs));
+		g.pose().pushPose();
+		g.pose().setIdentity();
+		InventoryScreen.renderEntityInInventoryFollowsMouse(g, x1, y1, x2, y2, scale, 0.0625F, (float) rawMouseX, (float) rawMouseY, Minecraft.getInstance().player);
+		g.pose().popPose();
 	}
 
 	private void bar(GuiGraphics g, int x, int y, int w, String label, String value, double ratio, int color) {
@@ -290,7 +315,7 @@ public class RpgMenuScreen extends Screen {
 		g.drawString(this.font, value, x + w - this.font.width(value), y, WHITE, false);
 		int by = y + 10, bh = 6;
 		g.fill(x - 1, by - 1, x + w + 1, by + bh + 1, 0xFF0A090D);
-		g.fill(x, by, x + w, by + bh, 0xFF15141B);
+		g.fill(x, by, x + w, by + bh, 0xFF120D26);
 		int fw = (int) Math.round(Math.max(0.0, Math.min(1.0, ratio)) * w);
 		if (fw > 0) {
 			g.fill(x, by, x + fw, by + bh, color);
@@ -390,6 +415,8 @@ public class RpgMenuScreen extends Screen {
 		Runnable open = () -> this.minecraft.setScreen(new InventoryScreen(this.minecraft.player));
 		hits.add(new Hit(bx, by, bw, bh, open));
 		boolean hov = in(mpx, mpy, bx, by, bw, bh);
+		if (hov)
+			UiKit.glowRect(g, bx, by, bw, bh, UiKit.LAVENDER & 0xFFFFFF, 0.30F, 2);
 		UiKit.nineSlice(g, UiKit.BUTTON, bx, by, bw, bh, 0, hov ? 20 : 0, 48, 20, 48, 60, 6);
 		Component label = UiKit.title("Open inventory");
 		g.drawString(this.font, label, bx + (bw - this.font.width(label)) / 2, by + 7, hov ? UiKit.TEXT_HOVER : UiKit.TEXT, true);
@@ -496,6 +523,8 @@ public class RpgMenuScreen extends Screen {
 		};
 		hits.add(new Hit(bx, by, bw, bh, open));
 		boolean hov = in(mpx, mpy, bx, by, bw, bh);
+		if (hov)
+			UiKit.glowRect(g, bx, by, bw, bh, UiKit.LAVENDER & 0xFFFFFF, 0.30F, 2);
 		UiKit.nineSlice(g, UiKit.BUTTON, bx, by, bw, bh, 0, hov ? 20 : 0, 48, 20, 48, 60, 6);
 		Component label = UiKit.title("Spend points");
 		g.drawString(this.font, label, bx + (bw - this.font.width(label)) / 2, by + 7, hov ? UiKit.TEXT_HOVER : UiKit.TEXT, true);

@@ -8,14 +8,18 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.api.distmarker.Dist;
 
+import net.minecraft.util.Mth;
 import net.minecraft.network.chat.contents.TranslatableContents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.PauseScreen;
 import net.minecraft.client.gui.components.events.GuiEventListener;
+import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.Minecraft;
+
+import com.mojang.blaze3d.systems.RenderSystem;
 
 import net.mcreator.eldervale.client.party.PartyGfx;
 import net.mcreator.eldervale.client.ui.kit.EldervaleButton;
@@ -29,6 +33,10 @@ import net.mcreator.eldervale.network.EldervaleModVariables;
  * As in the title screen, the vanilla actions are NOT re-implemented: a vanilla {@link PauseScreen} is initialised
  * off-screen and each Eldervale button forwards its click to the matching vanilla button
  * (return to game, advancements, statistics, options, open to LAN, save and quit / disconnect).
+ *
+ * Phase 4 (restyle, revised after the concept image): only rendering changed (ornate screen frame, tinted backdrop, class-coloured glow, glass panel, divider, rail
+ * behind the section shortcuts, short fade-in, red tint on the leave button, gold tint on Character Menu).
+ * Rows, callbacks, forwarding and the "once" protection on leaving the world are untouched.
  */
 @EventBusSubscriber(value = Dist.CLIENT)
 public class EldervalePauseScreen extends Screen {
@@ -38,6 +46,7 @@ public class EldervalePauseScreen extends Screen {
 
 	private static final int WIN_W = 244;
 	private static final int BTN_W = 220, BTN_H = 20, GAP = 4;
+	private static final int DANGER = 0xFF5A5A;
 
 	@SubscribeEvent
 	public static void onOpening(ScreenEvent.Opening event) {
@@ -47,6 +56,9 @@ public class EldervalePauseScreen extends Screen {
 	}
 
 	private int winX, winY, winH;
+	private int railX, railY, railW, railH;
+	private final List<AbstractWidget> fadeWidgets = new ArrayList<>();
+	private final long openedAt = System.nanoTime();
 
 	public EldervalePauseScreen() {
 		super(Component.translatable("menu.paused"));
@@ -60,6 +72,7 @@ public class EldervalePauseScreen extends Screen {
 	// ---------------------------------------------------------------
 	@Override
 	protected void init() {
+		fadeWidgets.clear();
 		PauseScreen vanilla = new PauseScreen(true);
 		vanilla.init(this.minecraft, this.width, this.height);
 
@@ -74,7 +87,7 @@ public class EldervalePauseScreen extends Screen {
 		List<EldervaleButton[]> rows = new ArrayList<>();
 		if (back != null)
 			rows.add(new EldervaleButton[]{forward(back, false, BTN_W)});
-		rows.add(new EldervaleButton[]{new EldervaleButton(0, 0, BTN_W, BTN_H, UiKit.title("Character Menu"), b -> this.minecraft.setScreen(new RpgMenuScreen(this, RpgMenuScreen.Tab.CHARACTER)))});
+		rows.add(new EldervaleButton[]{new EldervaleButton(0, 0, BTN_W, BTN_H, UiKit.title("Character Menu"), b -> this.minecraft.setScreen(new RpgMenuScreen(this, RpgMenuScreen.Tab.CHARACTER))).accent(UiKit.GOLD_LIGHT)});
 		if (adv != null && stats != null)
 			rows.add(new EldervaleButton[]{forward(adv, false, (BTN_W - GAP) / 2), forward(stats, false, (BTN_W - GAP) / 2)});
 		if (opt != null)
@@ -93,9 +106,14 @@ public class EldervalePauseScreen extends Screen {
 		// section shortcuts: open the RPG menu directly at that section
 		int sx = winX + (WIN_W - (8 * 24 + 7 * 4)) / 2;
 		int sy = winY + 14 + headerH;
+		railX = sx - 3;
+		railY = sy - 3;
+		railW = 8 * 24 + 7 * 4 + 6;
+		railH = 30;
 		for (RpgMenuScreen.Tab t : RpgMenuScreen.Tab.values()) {
 			SectionButton sb = new SectionButton(sx + t.ordinal() * 28, sy, Component.literal(t.label), t.ordinal(), b -> this.minecraft.setScreen(new RpgMenuScreen(this, t)));
 			this.addRenderableWidget(sb);
+			fadeWidgets.add(sb);
 		}
 
 		int y = sy + iconsH;
@@ -105,6 +123,7 @@ public class EldervalePauseScreen extends Screen {
 			for (EldervaleButton b : row) {
 				b.setPosition(x, y);
 				this.addRenderableWidget(b);
+				fadeWidgets.add(b);
 				x += b.getWidth() + GAP;
 			}
 			y += BTN_H + GAP;
@@ -131,31 +150,52 @@ public class EldervalePauseScreen extends Screen {
 				self[0].active = false;
 		});
 		self[0].active = target.active;
+		if (once)
+			self[0].accent(DANGER); // leaving the world: red glow
 		return self[0];
 	}
 
 	// ---------------------------------------------------------------
 	@Override
 	public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-		g.fill(0, 0, this.width, this.height, 0xB00A0810);
+		// violet-tinted darkening of the game behind the menu
+		g.fillGradient(0, 0, this.width, this.height, 0xC0120A2A, 0xD0080610);
 	}
 
 	@Override
 	public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+		float open = Mth.clamp((System.nanoTime() - openedAt) / 1.0E9F / 0.18F, 0.0F, 1.0F);
+		open = 1.0F - (1.0F - open) * (1.0F - open) * (1.0F - open);
+		for (AbstractWidget w : fadeWidgets)
+			w.setAlpha(open);
+
 		renderBackground(g, mouseX, mouseY, partialTick);
-		UiKit.nineSlice(g, UiKit.PANEL, winX, winY, WIN_W, winH, 0, 0, 32, 32, 32, 32, 8);
+		UiKit.screenFrame(g, this.width, this.height); // ornate gold / violet frame around the screen (concept style)
 
 		Minecraft mc = Minecraft.getInstance();
 		EldervaleModVariables.PlayerVariables v = mc.player.getData(EldervaleModVariables.PLAYER_VARIABLES);
 		int accent = v.PLAYER_CLASS == null || v.PLAYER_CLASS.isEmpty() ? UiKit.GOLD : PartyGfx.classColor(v.PLAYER_CLASS);
+		int accentRgb = accent & 0xFFFFFF;
+
+		// class-coloured glow behind and around the window
+		UiKit.radialGlow(g, this.width / 2, winY + winH / 2, (int) (WIN_W * 0.9F), (int) (winH * 0.8F), accentRgb, 0.16F * open, 6);
+		UiKit.glowRect(g, winX, winY, WIN_W, winH, accentRgb, (0.26F + 0.10F * UiKit.pulse(0.2F)) * open, 4);
+
+		RenderSystem.enableBlend();
+		RenderSystem.defaultBlendFunc();
+		RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, open);
+		UiKit.nineSlice(g, UiKit.PANEL, winX, winY, WIN_W, winH, 0, 0, 32, 32, 32, 32, 8);
+		UiKit.nineSlice(g, UiKit.SLOT, railX, railY, railW, railH, 0, 0, 18, 18, 18, 18, 2);
+		RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, 1.0F);
+		UiKit.ornateCorners(g, winX, winY, WIN_W, winH);
 
 		int left = winX + 14, right = winX + WIN_W - 14, y = winY + 12;
-		g.drawString(this.font, UiKit.title(mc.player.getGameProfile().getName()), left, y, UiKit.TEXT, true);
+		g.drawString(this.font, UiKit.title(mc.player.getGameProfile().getName()), left, y, UiKit.withAlpha(UiKit.TEXT_BRIGHT & 0xFFFFFF, open), true);
 		Component lv = UiKit.title("Lv " + (int) Math.round(v.LEVEL));
-		g.drawString(this.font, lv, right - this.font.width(lv), y, UiKit.GOLD, true);
+		g.drawString(this.font, lv, right - this.font.width(lv), y, UiKit.withAlpha(UiKit.GOLD_LIGHT & 0xFFFFFF, open), true);
 		Component cls = UiKit.title(PartyGfx.classLabel(v.PLAYER_CLASS));
-		g.drawString(this.font, cls, left, y + 13, accent, true);
-		g.fill(left, winY + 14 + 28, right, winY + 14 + 29, 0xFF4A3E2A);
+		g.drawString(this.font, cls, left, y + 13, UiKit.withAlpha(accentRgb, open), true);
+		UiKit.divider(g, left, right, winY + 14 + 28, accentRgb);
 
 		super.render(g, mouseX, mouseY, partialTick);
 	}

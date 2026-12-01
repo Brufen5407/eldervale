@@ -16,10 +16,15 @@ import net.minecraft.client.Minecraft;
 
 import com.mojang.blaze3d.systems.RenderSystem;
 
+import net.mcreator.eldervale.client.ui.kit.UiKit;
+
 /**
  * Drawing helpers shared by the Party screen, the Party HUD and the toasts.
- * Same visual language as FancyClassScreen and SkillHud (dark panels, gold frames),
- * with purple as the Party accent. Client only.
+ * Same visual language as the rest of the Eldervale UI (UiKit: violet glass, gold frames), with purple as the
+ * Party accent. Client only.
+ *
+ * Phase 8 (restyle): only colours and the two frame helpers changed (window and inset now use the shared design
+ * system, the bar track is violet, BG colours are violet). Signatures, icons, sounds and heads are untouched.
  */
 public final class PartyGfx {
 
@@ -28,8 +33,8 @@ public final class PartyGfx {
 	public static final int GOLD_LIGHT = 0xFFF2D27A;
 	public static final int GOLD = 0xFFC9A24A;
 	public static final int GOLD_DARK = 0xFF7A5A1E;
-	public static final int BG_TOP = 0xFF2A2430;
-	public static final int BG_BOTTOM = 0xFF141018;
+	public static final int BG_TOP = 0xFF241A52;
+	public static final int BG_BOTTOM = 0xFF0C0824;
 	public static final int WHITE = 0xFFFFFFFF;
 	public static final int BLACK = 0xFF000000;
 	public static final int TEXT = 0xFFE6E0F0;
@@ -171,35 +176,19 @@ public final class PartyGfx {
 		}
 	}
 
-	/** Main window frame: gold border, dark gradient, corner diamonds in the accent color. Origin (0,0). */
+	/** Main window (gold frame, violet body, filigree corners, accent glow). Origin (0,0). Delegates to the design system. */
 	public static void window(GuiGraphics g, int w, int h, int accent) {
-		g.fill(-3, -3, w + 3, h + 3, FRAME_DARK);
-		g.fill(-2, -2, w + 2, h + 2, GOLD_DARK);
-		g.fill(-1, -1, w + 1, h + 1, GOLD);
-		g.fill(0, 0, w, h, FRAME_DARK);
-		g.fillGradient(2, 2, w - 2, h - 2, BG_TOP, BG_BOTTOM);
-		g.fillGradient(2, 2, w - 2, 28, 0x30FFFFFF, 0x00FFFFFF);
-		int[][] corners = {{0, 0}, {w, 0}, {0, h}, {w, h}};
-		for (int[] k : corners) {
-			diamond(g, k[0], k[1], 7, FRAME_DARK);
-			diamond(g, k[0], k[1], 6, GOLD);
-			diamond(g, k[0], k[1], 4, FRAME_DARK);
-			diamond(g, k[0], k[1], 3, accent);
-		}
+		UiKit.richWindow(g, w, h, accent & 0xFFFFFF);
 	}
 
-	/** Dark inset box with a thin gold outline. */
+	/** Recessed box with a violet outline and a gold hairline. */
 	public static void inset(GuiGraphics g, int x, int y, int w, int h) {
-		g.fill(x, y, x + w, y + h, 0x40000000);
-		g.fill(x, y, x + w, y + 1, 0x60C9A24A);
-		g.fill(x, y + h - 1, x + w, y + h, 0x60C9A24A);
-		g.fill(x, y, x + 1, y + h, 0x60C9A24A);
-		g.fill(x + w - 1, y, x + w, y + h, 0x60C9A24A);
+		UiKit.insetBox(g, x, y, w, h);
 	}
 
 	public static void bar(GuiGraphics g, int x, int y, int w, int h, double ratio, int top, int bottom) {
 		g.fill(x - 1, y - 1, x + w + 1, y + h + 1, BLACK);
-		g.fill(x, y, x + w, y + h, 0xFF1B1620);
+		g.fill(x, y, x + w, y + h, 0xFF120D26);
 		int fw = (int) Math.round(Math.max(0.0, Math.min(1.0, ratio)) * w);
 		if (fw > 0) {
 			g.fillGradient(x, y, x + fw, y + h, top, bottom);

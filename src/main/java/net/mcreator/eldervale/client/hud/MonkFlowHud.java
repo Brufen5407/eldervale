@@ -9,16 +9,22 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
+import net.minecraft.network.chat.Component;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.Minecraft;
 
+import net.mcreator.eldervale.client.ui.kit.UiKit;
 import net.mcreator.eldervale.gameplay.MonkFlowState;
 
 /**
  * Combo indicator for the Monk's Flow State, shown under the crosshair.
  * It reads the combo from the attack speed modifier that the server already syncs,
  * so it works in single player and on a server.
+ *
+ * Phase 7 (restyle): only rendering changed (violet glass plate behind the label and the pips, Cinzel label,
+ * soft glow that turns gold and pulses at the maximum combo). The combo reading, the timing of the fade and the pip
+ * logic are unchanged.
  */
 @EventBusSubscriber(value = Dist.CLIENT)
 public class MonkFlowHud {
@@ -70,10 +76,16 @@ public class MonkFlowHud {
 		boolean max = displayCombo >= MonkFlowState.MAX_COMBO;
 		int color = max ? GOLD : TEAL;
 
+		// glass plate and soft glow behind the label and the pips
+		int plateW = MonkFlowState.MAX_COMBO * 12 + 22;
+		UiKit.plate(g, cx - plateW / 2, cy - 17, plateW, 28, color, alpha * 0.85F);
+		float glow = max ? 0.20F + 0.12F * UiKit.pulse(1.6F) : 0.12F;
+		UiKit.radialGlow(g, cx, cy - 3, plateW / 2 + 6, 16, color, glow * alpha, 6);
+
 		// label: FLOW +10%
 		int bonus = (int) Math.round((displayCombo - 1) * MonkFlowState.BONUS_PER_HIT * 100.0);
 		String label = bonus > 0 ? "FLOW +" + bonus + "%" : "FLOW";
-		outlinedC(g, label, cx, cy - 12, 0.75F, (a << 24) | color, a << 24 | BLACK);
+		outlinedC(g, UiKit.title(label), cx, cy - 12, 0.75F, (a << 24) | color, a << 24 | BLACK);
 
 		// pips
 		double pop = (now - popStart) / 1.0E9;
@@ -112,7 +124,7 @@ public class MonkFlowHud {
 		}
 	}
 
-	private static void outlinedC(GuiGraphics g, String text, float cx, float y, float scale, int color, int outline) {
+	private static void outlinedC(GuiGraphics g, Component text, float cx, float y, float scale, int color, int outline) {
 		Font font = Minecraft.getInstance().font;
 		float x = cx - font.width(text) * scale / 2.0F;
 		float o = 1.0F / scale;

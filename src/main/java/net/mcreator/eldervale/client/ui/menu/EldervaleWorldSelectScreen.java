@@ -47,6 +47,10 @@ import net.mcreator.eldervale.client.ui.kit.UiKit;
  * "Delete" removes the save through LevelStorageAccess after a confirmation screen. Worlds that cannot be opened
  * directly (locked, incompatible, symlink) are sent to the vanilla list through "Advanced", which also keeps
  * Edit and Re-Create available. Existing worlds are never modified.
+ *
+ * Phase 4 (restyle, revised after the concept image): only rendering changed (atmospheric background, ornate corners,
+ * pointed title banner, list well, card selection/hover, large preview pane, status pill, scrollbar, red tint on Delete). Loading, selection, scrolling, keyboard,
+ * double click, play / create / delete / advanced / back are untouched.
  */
 @EventBusSubscriber(value = Dist.CLIENT)
 public class EldervaleWorldSelectScreen extends Screen {
@@ -78,6 +82,7 @@ public class EldervaleWorldSelectScreen extends Screen {
 	private static final int CARD_H = 44, GAP = 4;
 	private static final int DIM = UiKit.TEXT_DIM;
 	private static final int BAD = 0xFFC9605A;
+	private static final int DANGER = 0xFF5A5A;
 
 	private final Screen parent;
 	private final MenuBackground background = new MenuBackground();
@@ -91,6 +96,8 @@ public class EldervaleWorldSelectScreen extends Screen {
 	private long lastClickMs = 0L;
 
 	private int px, py, pw, ph, lx, ly, lw, lh;
+	private int contentX, contentW, pvX, pvW;
+	private boolean showPreview;
 	private EldervaleButton playButton, createButton, deleteButton, advancedButton, backButton;
 
 	public EldervaleWorldSelectScreen(Screen parent) {
@@ -103,24 +110,30 @@ public class EldervaleWorldSelectScreen extends Screen {
 	// ---------------------------------------------------------------
 	@Override
 	protected void init() {
-		pw = Math.min(this.width - 24, 400);
-		ph = Math.min(this.height - 16, 300);
+		pw = Math.min(this.width - 24, 460);
+		ph = Math.min(this.height - 16, 290);
 		px = (this.width - pw) / 2;
 		py = (this.height - ph) / 2;
-		lx = px + 14;
-		lw = pw - 28;
-		ly = py + 38;
-		lh = ph - 38 - 58;
+		contentX = px + 18;
+		contentW = pw - 36;
+		// list on the left; a large preview of the selected world on the right when there is room (concept layout)
+		showPreview = contentW >= 330;
+		lx = contentX;
+		lw = showPreview ? (int) (contentW * 0.58F) : contentW;
+		pvX = lx + lw + 10;
+		pvW = contentW - lw - 10;
+		ly = py + 34;
+		lh = ph - 34 - 64;
 
-		int row2 = py + ph - 14 - 20;
+		int row2 = py + ph - 16 - 20;
 		int row1 = row2 - 24;
-		int half = (lw - 4) / 2;
-		int third = (lw - 8) / 3;
-		playButton = new EldervaleButton(lx, row1, half, 20, UiKit.title("Play Selected World"), b -> play());
-		createButton = new EldervaleButton(lx + half + 4, row1, half, 20, UiKit.title("Create New World"), b -> create());
-		deleteButton = new EldervaleButton(lx, row2, third, 20, UiKit.title("Delete"), b -> askDelete());
-		advancedButton = new EldervaleButton(lx + third + 4, row2, third, 20, UiKit.title("Advanced"), b -> openVanilla());
-		backButton = new EldervaleButton(lx + 2 * (third + 4), row2, third, 20, UiKit.title("Back"), b -> onClose());
+		int half = (contentW - 4) / 2;
+		int third = (contentW - 8) / 3;
+		playButton = new EldervaleButton(contentX, row1, half, 20, UiKit.title("Play Selected World"), b -> play());
+		createButton = new EldervaleButton(contentX + half + 4, row1, half, 20, UiKit.title("Create New World"), b -> create());
+		deleteButton = new EldervaleButton(contentX, row2, third, 20, UiKit.title("Delete"), b -> askDelete()).accent(DANGER);
+		advancedButton = new EldervaleButton(contentX + third + 4, row2, third, 20, UiKit.title("Advanced"), b -> openVanilla());
+		backButton = new EldervaleButton(contentX + 2 * (third + 4), row2, third, 20, UiKit.title("Back"), b -> onClose());
 		addRenderableWidget(playButton);
 		addRenderableWidget(createButton);
 		addRenderableWidget(deleteButton);
@@ -311,13 +324,22 @@ public class EldervaleWorldSelectScreen extends Screen {
 
 	@Override
 	public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-		background.render(g, this.width, this.height, mouseX);
-		g.fill(0, 0, this.width, this.height, 0x990A0810);
+		background.render(g, this.width, this.height, mouseX, true);
+		g.fill(0, 0, this.width, this.height, 0x850A0810);
 
+		// soft violet glow around the window, then the glass panel
+		UiKit.glowRect(g, px, py, pw, ph, UiKit.VIOLET, 0.30F + 0.10F * UiKit.pulse(0.2F), 4);
 		UiKit.nineSlice(g, UiKit.PANEL, px, py, pw, ph, 0, 0, 32, 32, 32, 32, 8);
+		UiKit.ornateCorners(g, px, py, pw, ph);
+
+		// pointed title plate straddling the top edge of the window
 		Component title = UiKit.title("Select your world");
-		g.drawString(this.font, title, px + (pw - this.font.width(title)) / 2, py + 13, UiKit.TEXT, true);
-		g.fill(lx, py + 28, lx + lw, py + 29, 0xFF4A3E2A);
+		int titleW = this.font.width(title);
+		UiKit.banner(g, px + pw / 2, py - 8, Math.max(150, titleW + 56), 20);
+		g.drawString(this.font, title, px + (pw - titleW) / 2, py - 8 + 6, UiKit.TEXT_HOVER, true);
+
+		// inset well behind the list
+		UiKit.nineSlice(g, UiKit.SLOT, lx - 3, ly - 3, lw + 6, lh + 3, 0, 0, 18, 18, 18, 18, 2);
 
 		LevelSummary sel = selected();
 		playButton.active = sel != null;
@@ -343,10 +365,38 @@ public class EldervaleWorldSelectScreen extends Screen {
 			drawScrollbar(g);
 		}
 
+		if (showPreview)
+			drawPreview(g, sel);
+
+		// the main action glows softly while a world is selected (drawn under the buttons)
+		if (playButton.active)
+			UiKit.glowRect(g, playButton.getX(), playButton.getY(), playButton.getWidth(), playButton.getHeight(), UiKit.CYAN, 0.10F + 0.12F * UiKit.pulse(0.6F), 2);
+
 		super.render(g, mouseX, mouseY, partialTick);
 	}
 
+	/** Large framed picture of the selected world (its icon.png, or the vanilla "unknown" picture). Rendering only. */
+	private void drawPreview(GuiGraphics g, LevelSummary sel) {
+		g.fill(pvX - 1, ly - 1, pvX + pvW + 1, ly + lh + 1, UiKit.FRAME_DARK);
+		g.fill(pvX, ly, pvX + pvW, ly + lh, UiKit.GOLD_DARK);
+		g.fill(pvX + 1, ly + 1, pvX + pvW - 1, ly + lh - 1, UiKit.GOLD);
+		g.fillGradient(pvX + 2, ly + 2, pvX + pvW - 2, ly + lh - 2, 0xFF1C1444, 0xFF0A0620);
+		if (sel != null) {
+			int sz = Math.min(pvW - 12, lh - 12);
+			if (sz > 8) {
+				int ox = pvX + (pvW - sz) / 2, oy = ly + (lh - sz) / 2;
+				g.fill(ox - 1, oy - 1, ox + sz + 1, oy + sz + 1, UiKit.GOLD_LIGHT);
+				g.blit(icon(sel), ox, oy, sz, sz, 0.0F, 0.0F, 64, 64, 64, 64);
+			}
+		} else {
+			UiKit.diamond(g, pvX + pvW / 2, ly + lh / 2, 5, UiKit.argb(UiKit.GOLD, 120));
+		}
+		UiKit.diamond(g, pvX + pvW / 2, ly + lh, 3, UiKit.FRAME_DARK);
+		UiKit.diamond(g, pvX + pvW / 2, ly + lh, 2, UiKit.GOLD_LIGHT);
+	}
+
 	private void centered(GuiGraphics g, String text, int color) {
+		UiKit.divider(g, lx + lw / 4, lx + lw - lw / 4, ly + lh / 2 - 14, UiKit.GOLD);
 		g.drawString(this.font, text, lx + (lw - this.font.width(text)) / 2, ly + lh / 2 - 4, color, false);
 	}
 
@@ -355,11 +405,18 @@ public class EldervaleWorldSelectScreen extends Screen {
 		boolean sel = s.getLevelId().equals(selectedId);
 		boolean hov = mouseX >= lx && mouseX < lx + cw && mouseY >= Math.max(cy, ly) && mouseY < Math.min(cy + CARD_H, ly + lh);
 		UiKit.nineSlice(g, UiKit.CARD, lx, cy, cw, CARD_H, 0, sel ? 32 : 0, 32, 32, 32, 64, 4);
-		if (hov && !sel)
-			g.fill(lx + 2, cy + 2, lx + cw - 2, cy + CARD_H - 2, 0x14FFFFFF);
+		if (sel) {
+			float p = UiKit.pulse(0.5F);
+			g.fillGradient(lx + 2, cy + 2, lx + cw - 2, cy + CARD_H - 2, UiKit.argb(UiKit.VIOLET, (int) (50 + 24 * p)), UiKit.argb(UiKit.VIOLET, (int) (22 + 10 * p)));
+			g.fillGradient(lx + 2, cy + 2, lx + 5, cy + CARD_H - 2, UiKit.argb(UiKit.GOLD_LIGHT, 230), UiKit.argb(UiKit.GOLD_DARK, 230));
+		} else if (hov) {
+			g.fillGradient(lx + 2, cy + 2, lx + cw - 2, cy + CARD_H - 2, UiKit.argb(UiKit.VIOLET, 0x34), UiKit.argb(UiKit.VIOLET, 0x10));
+		}
 
-		// preview (the save's icon.png, or the vanilla "unknown" picture)
-		g.blit(icon(s), lx + 6, cy + 6, 32, 32, 0.0F, 0.0F, 64, 64, 64, 64);
+		// preview (the save's icon.png, or the vanilla "unknown" picture) with a thin frame
+		int ix = lx + 6, iy = cy + 6;
+		g.fill(ix - 1, iy - 1, ix + 33, iy + 33, sel ? UiKit.GOLD_LIGHT : UiKit.GOLD);
+		g.blit(icon(s), ix, iy, 32, 32, 0.0F, 0.0F, 64, 64, 64, 64);
 
 		int tx = lx + 46, tw = cw - 46 - 8;
 		boolean locked = s.isLocked();
@@ -368,8 +425,12 @@ public class EldervaleWorldSelectScreen extends Screen {
 		int tagW = tag.isEmpty() ? 0 : this.font.width(tag) + 8;
 
 		g.drawString(this.font, fit(s.getLevelName(), tw - tagW), tx, cy + 7, sel ? UiKit.TEXT_HOVER : UiKit.TEXT, true);
-		if (!tag.isEmpty())
-			g.drawString(this.font, tag, lx + cw - 8 - this.font.width(tag), cy + 8, BAD, false);
+		if (!tag.isEmpty()) {
+			int tagX = lx + cw - 8 - this.font.width(tag);
+			g.fill(tagX - 3, cy + 6, tagX + this.font.width(tag) + 3, cy + 17, UiKit.argb(0x5A1410, 210));
+			g.fill(tagX - 3, cy + 6, tagX + this.font.width(tag) + 3, cy + 7, UiKit.argb(0xFF6A5A, 160));
+			g.drawString(this.font, tag, tagX, cy + 8, 0xFFFF8A80, false);
+		}
 
 		g.drawString(this.font, this.font.plainSubstrByWidth(s.getInfo().getString(), tw), tx, cy + 20, 0xFFC9C2B4, false);
 		long last = s.getLastPlayed();
@@ -381,12 +442,14 @@ public class EldervaleWorldSelectScreen extends Screen {
 		double max = maxScroll();
 		if (max <= 0.0)
 			return;
-		int x = lx + lw - 3;
+		int x = lx + lw - 4;
 		double content = cardCount() * (double) (CARD_H + GAP) - GAP;
 		int barH = Math.max(14, (int) (lh * (lh / content)));
 		int barY = ly + (int) ((lh - barH) * (scroll / max));
-		g.fill(x, ly, x + 2, ly + lh, 0xFF15141B);
-		g.fill(x, barY, x + 2, barY + barH, UiKit.GOLD);
+		g.fill(x - 1, ly, x + 4, ly + lh, UiKit.FRAME_DARK);
+		g.fill(x, ly, x + 3, ly + lh, 0xFF15141B);
+		g.fillGradient(x, barY, x + 3, barY + barH, UiKit.GOLD_LIGHT, UiKit.GOLD_DARK);
+		g.fill(x, barY, x + 1, barY + barH, 0x55FFFFFF);
 	}
 
 	/** Truncates a title so it fits the width (measured with the Cinzel font) and adds "..." when cut. */

@@ -10,14 +10,17 @@ import net.minecraft.client.Minecraft;
 import com.mojang.blaze3d.systems.RenderSystem;
 
 /**
- * Eldervale button: texture plate (normal / hover / disabled), Cinzel label and a short eased hover transition.
+ * Eldervale button: texture plate (normal / hover / disabled), Cinzel label, a short eased hover transition,
+ * a soft cyan glow and a light sheen that sweeps across the plate while hovered.
  * Still a real {@link Button}: keyboard focus, narration, click sound and tooltips work as in vanilla.
+ * Public API unchanged since Phase 1 (constructor, icon(...), alpha handling).
  */
 public class EldervaleButton extends Button {
 
 	private static final int TEXT_Y_OFFSET = 0; // tweak if the Cinzel baseline looks off by a pixel
 
 	private final int iconIndex; // -1 = text button
+	private int accentRgb = UiKit.LAVENDER & 0xFFFFFF; // colour of the hover glow (Phase 4: lets a screen tint a button, e.g. red for Quit / Delete)
 	private float hoverT = 0.0F;
 	private long lastNanos = 0L;
 
@@ -38,6 +41,12 @@ public class EldervaleButton extends Button {
 		return b;
 	}
 
+	/** Tints the hover glow (rendering only). Returns this, so it can be chained after the constructor. */
+	public EldervaleButton accent(int rgb) {
+		this.accentRgb = rgb & 0xFFFFFF;
+		return this;
+	}
+
 	@Override
 	public void renderWidget(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
 		long now = System.nanoTime();
@@ -50,8 +59,26 @@ public class EldervaleButton extends Button {
 
 		RenderSystem.enableBlend();
 		RenderSystem.defaultBlendFunc();
+
+		// soft glow behind the plate (fades in with the hover, follows the button alpha)
+		if (hoverT > 0.02F)
+			UiKit.glowRect(g, getX(), getY(), this.width, this.height, accentRgb, 0.34F * hoverT * this.alpha, 3);
+
 		RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, this.alpha);
 		UiKit.nineSlice(g, UiKit.BUTTON, getX(), getY(), this.width, this.height, 0, state * 20, 48, 20, 48, 60, 6);
+
+		// sheen sweeping left to right while hovered (clipped inside the plate border)
+		if (hoverT > 0.5F && this.alpha > 0.05F) {
+			float cycle = (now / 1.0E9F * 0.55F) % 1.6F; // 0..1.6, the band is idle for the last part
+			int inner = this.width - 4;
+			int bx = getX() + 2 + (int) ((cycle - 0.3F) * inner);
+			int bw = Math.max(4, this.width / 8);
+			int x0 = Math.max(getX() + 2, bx);
+			int x1 = Math.min(getX() + this.width - 2, bx + bw);
+			if (x1 > x0)
+				g.fill(x0, getY() + 3, x1, getY() + this.height - 3, UiKit.argb(0xFFFFFF, (int) (34 * hoverT * this.alpha)));
+		}
+
 		if (iconIndex >= 0) {
 			int row = (this.active && hoverT > 0.5F) ? 16 : 0;
 			float a = this.active ? this.alpha : this.alpha * 0.45F;
@@ -62,7 +89,7 @@ public class EldervaleButton extends Button {
 
 		if (iconIndex < 0) {
 			Font font = Minecraft.getInstance().font;
-			int rgb = this.active ? UiKit.lerpColor(UiKit.TEXT & 0xFFFFFF, UiKit.TEXT_HOVER & 0xFFFFFF, hoverT) : (UiKit.TEXT_DISABLED & 0xFFFFFF);
+			int rgb = this.active ? UiKit.lerpColor(UiKit.TEXT & 0xFFFFFF, UiKit.TEXT_BRIGHT & 0xFFFFFF, hoverT) : (UiKit.TEXT_DISABLED & 0xFFFFFF);
 			int color = UiKit.withAlpha(rgb, this.alpha);
 			Component label = this.getMessage();
 			int tx = getX() + (this.width - font.width(label)) / 2;

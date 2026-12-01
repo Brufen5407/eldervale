@@ -15,6 +15,9 @@ import net.minecraft.client.multiplayer.ClientPacketListener;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.GuiGraphics;
 
+import com.mojang.blaze3d.systems.RenderSystem;
+
+import net.mcreator.eldervale.client.ui.kit.UiKit;
 import net.mcreator.eldervale.party.PartyStatePayload;
 import net.mcreator.eldervale.party.PartyClientState;
 import net.mcreator.eldervale.party.PartyActionPayload;
@@ -26,6 +29,10 @@ import net.mcreator.eldervale.party.PartyActionPayload;
  * Everything is drawn by hand (same look as FancyClassScreen) and every action is sent to the
  * server with PartyActionPayload; the server answers with the new state, so the window
  * always shows what the server knows. Client only.
+ *
+ * Phase 8 (restyle): only rendering changed (violet / gold window, pointed buttons in the colour of their role with a
+ * glow, textured arrows, violet fields and rows, ornamental divider). Pages, rows, hit areas, text input, the
+ * double-click confirmations and every PartyActionPayload are untouched.
  */
 public class PartyScreen extends Screen {
 
@@ -309,7 +316,7 @@ public class PartyScreen extends Screen {
 		renameField.w = 0;
 		searchField.w = 0;
 
-		g.fill(0, 0, this.width, this.height, 0xC0070510);
+		g.fillGradient(0, 0, this.width, this.height, 0xD0140C30, 0xE00A0618);
 
 		g.pose().pushPose();
 		g.pose().translate(this.width / 2.0F, this.height / 2.0F, 0.0F);
@@ -324,7 +331,7 @@ public class PartyScreen extends Screen {
 		// soft cross-fade when the page changes
 		float f = 1.0F - (1.0F - (float) Math.pow(1.0F - anim, 3.0));
 		if (f > 0.02F)
-			g.fill(CX + 1, CY + 1, CX + CW - 1, CY + CH - 1, PartyGfx.fade(0xFF1C1722, f * 0.75F));
+			g.fill(CX + 1, CY + 1, CX + CW - 1, CY + CH - 1, PartyGfx.fade(0xFF120D26, f * 0.75F));
 
 		drawFooter(g);
 		g.pose().popPose();
@@ -354,8 +361,7 @@ public class PartyScreen extends Screen {
 			PartyGfx.outlinedR(g, count, PW - 16, 10, 1.0F, PartyGfx.GOLD, PartyGfx.BLACK);
 			PartyGfx.outlinedR(g, name, PW - 16 - PartyGfx.width(count, 1.0F) - 8, 10, 1.0F, PartyGfx.WHITE, PartyGfx.BLACK);
 		}
-		g.fill(24, 26, PW - 24, 27, PartyGfx.GOLD_DARK);
-		PartyGfx.diamond(g, PW / 2, 26, 3, PartyGfx.GOLD);
+		UiKit.divider(g, 24, PW - 24, 26, PartyGfx.GOLD & 0xFFFFFF);
 	}
 
 	private void drawFooter(GuiGraphics g) {
@@ -380,14 +386,17 @@ public class PartyScreen extends Screen {
 		PartyGfx.plain(g, esc, PW - 14 - PartyGfx.width(esc, 0.6F), 222, 0.6F, PartyGfx.MUTED);
 	}
 
+	/** Page arrow: the shared button texture (normal / hover) with a lavender glow and the arrow glyph. */
 	private void arrow(GuiGraphics g, int x, int y, boolean left) {
 		int w = 22;
 		int h = 18;
 		hits.add(new Hit(x, y, w, h, true, () -> goPage(left ? -1 : 1)));
 		boolean hov = in(mpx, mpy, x, y, w, h);
-		g.fill(x - 1, y - 1, x + w + 1, y + h + 1, PartyGfx.FRAME_DARK);
-		g.fill(x, y, x + w, y + h, hov ? PartyGfx.GOLD_LIGHT : PartyGfx.GOLD);
-		g.fill(x + 1, y + 1, x + w - 1, y + h - 1, hov ? 0xFF3A3040 : 0xFF1C1722);
+		if (hov)
+			UiKit.glowRect(g, x, y, w, h, UiKit.LAVENDER & 0xFFFFFF, 0.32F, 2);
+		RenderSystem.enableBlend();
+		RenderSystem.defaultBlendFunc();
+		UiKit.nineSlice(g, UiKit.BUTTON, x, y, w, h, 0, hov ? 20 : 0, 48, 20, 48, 60, 6);
 		int cx = x + w / 2;
 		int cy = y + h / 2;
 		int col = hov ? PartyGfx.WHITE : PartyGfx.GOLD_LIGHT;
@@ -403,6 +412,7 @@ public class PartyScreen extends Screen {
 	// ---------------------------------------------------------------
 	//  Widgets
 	// ---------------------------------------------------------------
+	/** Pointed button in the colour of its role (primary violet, danger red, success green, normal blue-violet). */
 	private void button(GuiGraphics g, int x, int y, int w, int h, String label, int style, boolean enabled, Runnable action) {
 		hits.add(new Hit(x, y, w, h, enabled, action));
 		boolean hov = enabled && in(mpx, mpy, x, y, w, h);
@@ -410,14 +420,13 @@ public class PartyScreen extends Screen {
 			case STYLE_PRIMARY -> PartyGfx.PURPLE;
 			case STYLE_DANGER -> PartyGfx.RED;
 			case STYLE_SUCCESS -> PartyGfx.GREEN;
-			default -> PartyGfx.GOLD;
+			default -> 0xFF6A7CE0;
 		};
-		g.fill(x - 1, y - 1, x + w + 1, y + h + 1, PartyGfx.FRAME_DARK);
-		g.fill(x, y, x + w, y + h, enabled ? (hov ? PartyGfx.GOLD_LIGHT : PartyGfx.shade(base, 0.85F)) : 0xFF3A3440);
-		int top = enabled ? PartyGfx.shade(base, hov ? 0.85F : 0.5F) : 0xFF2A2630;
-		int bottom = enabled ? PartyGfx.shade(base, hov ? 0.5F : 0.28F) : 0xFF1C1822;
-		g.fillGradient(x + 1, y + 1, x + w - 1, y + h - 1, top, bottom);
-		g.fill(x + 1, y + 1, x + w - 1, y + 2, 0x44FFFFFF);
+		int top = enabled ? PartyGfx.shade(base, hov ? 1.0F : 0.75F) : 0xFF3A3648;
+		int bottom = enabled ? PartyGfx.shade(base, hov ? 0.6F : 0.38F) : 0xFF1C1A26;
+		if (hov)
+			UiKit.glowRect(g, x, y, w, h, base & 0xFFFFFF, 0.35F, 2);
+		UiKit.banner(g, x + w / 2, y, w, h, top, bottom, 0.3F, false);
 		PartyGfx.outlinedC(g, label, x + w / 2.0F, y + (h - 9 * 0.9F) / 2.0F + 0.5F, 0.9F, enabled ? PartyGfx.WHITE : PartyGfx.MUTED, PartyGfx.BLACK);
 	}
 
@@ -429,7 +438,7 @@ public class PartyScreen extends Screen {
 		boolean foc = focus == f;
 		g.fill(x - 1, y - 1, x + w + 1, y + h + 1, PartyGfx.FRAME_DARK);
 		g.fill(x, y, x + w, y + h, foc ? PartyGfx.PURPLE : PartyGfx.GOLD_DARK);
-		g.fill(x + 1, y + 1, x + w - 1, y + h - 1, 0xFF15111A);
+		g.fillGradient(x + 1, y + 1, x + w - 1, y + h - 1, 0xFF1A1236, 0xFF0C0820);
 		float ty = y + (h - 9 * 0.9F) / 2.0F + 0.5F;
 		if (f.text.isEmpty() && !foc) {
 			PartyGfx.plain(g, f.hint, x + 6, ty, 0.9F, PartyGfx.MUTED);
@@ -440,7 +449,8 @@ public class PartyScreen extends Screen {
 	}
 
 	private void rowBg(GuiGraphics g, int x, int y, int w, int h, int accent, boolean highlight) {
-		g.fill(x, y, x + w, y + h, highlight ? 0x509B6BFF : 0x40000000);
+		g.fillGradient(x, y, x + w, y + h, highlight ? 0x609B6BFF : 0x50201650, highlight ? 0x405A3CC0 : 0x40100A30);
+		g.fill(x, y + h - 1, x + w, y + h, 0x30C9A24A);
 		g.fill(x, y, x + 2, y + h, accent);
 	}
 
@@ -527,7 +537,7 @@ public class PartyScreen extends Screen {
 	}
 
 	private void emptySlot(GuiGraphics g, int x, int y, int w, int h) {
-		int c = 0x30C9A24A;
+		int c = 0x509664E6;
 		g.fill(x, y, x + w, y + 1, c);
 		g.fill(x, y + h - 1, x + w, y + h, c);
 		g.fill(x, y, x + 1, y + h, c);
