@@ -1,0 +1,72 @@
+// Separate client bootstrap: FML renders its first window before ordinary mods are loaded.
+// No agent classes are included in the Eldervale mod JAR or dedicated server.
+def earlySources = tasks.register('compileEldervaleEarlyAgent', JavaCompile) {
+    source = fileTree('early-display/src/main/java') { include '**/*.java' }
+    classpath = files()
+    destinationDirectory.set(layout.buildDirectory.dir('eldervale-early/classes'))
+    javaCompiler.set(javaToolchains.compilerFor { languageVersion = JavaLanguageVersion.of(21) })
+    sourceCompatibility = '21'
+    targetCompatibility = '21'
+    options.encoding = 'UTF-8'
+    options.compilerArgs.addAll(['--add-exports', 'java.base/jdk.internal.org.objectweb.asm=ALL-UNNAMED'])
+}
+def earlyJar = tasks.register('eldervaleEarlyAgent', Jar) {
+    group = 'build'
+    description = 'Builds the standalone early NeoForge splash agent.'
+    dependsOn(earlySources)
+    archiveFileName.set('eldervale-early-display.jar')
+    destinationDirectory.set(layout.buildDirectory.dir('eldervale-launch'))
+    from(earlySources.flatMap { it.destinationDirectory })
+    from('src/main/resources/assets/eldervale/textures/gui/menu/brand_v2.png') {
+        into 'eldervale-early'
+    }
+    manifest {
+        attributes('Premain-Class': 'net.mcreator.eldervale.bootstrap.EarlyDisplayAgent')
+    }
+}
+
+// MCreator's Gradle client run picks this up automatically. Opt out with
+// -PeldervaleEarlyDisplay=false without changing the mod or an FML cache.
+if (providers.gradleProperty('eldervaleEarlyDisplay').orElse('true').get().toBoolean()) {
+    neoForge.runs.named('client') {
+        taskBefore(earlyJar)
+        jvmArguments.add(earlyJar.flatMap { it.archiveFile }.map {
+            '-javaagent:' + it.asFile.absolutePath.replace('\\', '/')
+        })
+        environment('FML_EARLY_WINDOW_DARK', '1')
+    }
+}
+
+// Produce the optional companion JAR alongside the normal build output.
+tasks.named('assemble') { dependsOn(earlyJar) }
+
+def fixture = tasks.register('compileEldervaleEarlyFixture', JavaCompile) {
+    source = fileTree('early-display/src/test/java') { include '**/*.java' }
+    classpath = files()
+    destinationDirectory.set(layout.buildDirectory.dir('eldervale-early/fixture'))
+    javaCompiler.set(javaToolchains.compilerFor { languageVersion = JavaLanguageVersion.of(21) })
+    sourceCompatibility = '21'
+    targetCompatibility = '21'
+    options.encoding = 'UTF-8'
+}
+def registerFixtureRun = { String taskName, boolean optOut ->
+    tasks.register(taskName, JavaExec) {
+        group = 'verification'
+        dependsOn(fixture, earlyJar)
+        javaLauncher.set(javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) })
+        classpath = files(fixture.flatMap { it.destinationDirectory })
+        modularity.inferModulePath.set(true)
+        mainModule.set('eldervale.early.fixture')
+        mainClass.set('net.neoforged.fml.earlydisplay.DisplayWindow')
+        jvmArgs('-Djava.awt.headless=true',
+                '-Deldervale.earlyDisplay.disabled=' + optOut,
+                '-javaagent:' + earlyJar.get().archiveFile.get().asFile.absolutePath)
+    }
+}
+def normalFixture = registerFixtureRun('testEldervaleEarlyRenderer', false)
+def disabledFixture = registerFixtureRun('testEldervaleEarlyOptOut', true)
+tasks.register('testEldervaleEarlyDisplay') {
+    group = 'verification'
+    description = 'Tests the early splash transformer, restoration, and explicit opt-out using a CPU fixture.'
+    dependsOn(normalFixture, disabledFixture)
+}
