@@ -316,14 +316,14 @@ public class PartyScreen extends Screen {
 		renameField.w = 0;
 		searchField.w = 0;
 
-		g.fillGradient(0, 0, this.width, this.height, 0xD0140C30, 0xE00A0618);
+		g.fillGradient(0, 0, this.width, this.height, 0x33091325, 0x55050916);
 
 		g.pose().pushPose();
 		g.pose().translate(this.width / 2.0F, this.height / 2.0F, 0.0F);
 		g.pose().scale(curScale, curScale, 1.0F);
 		g.pose().translate(-PW / 2.0F, -PH / 2.0F, 0.0F);
 
-		PartyGfx.window(g, PW, PH, PartyGfx.PURPLE);
+		UiKit.richWindow(g, PW, PH, UiKit.VIOLET);
 		drawHeader(g);
 		PartyGfx.inset(g, CX, CY, CW, CH);
 		drawPage(g);
@@ -355,9 +355,10 @@ public class PartyScreen extends Screen {
 	private void drawHeader(GuiGraphics g) {
 		PartyGfx.icon(g, PartyGfx.ICON_SHIELD, 14, 8, 2, PartyGfx.PURPLE);
 		PartyGfx.outlined(g, "PARTY", 34, 9, 1.3F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
+		UiKit.windowCrest(g, this.font, PW / 2, 2);
 		if (PartyClientState.inParty) {
 			String count = PartyClientState.members.size() + "/" + PartyClientState.maxMembers;
-			String name = PartyGfx.ellipsize(PartyClientState.partyName, 180.0F, 1.0F);
+			String name = PartyGfx.ellipsize(PartyClientState.partyName, 88.0F, 1.0F);
 			PartyGfx.outlinedR(g, count, PW - 16, 10, 1.0F, PartyGfx.GOLD, PartyGfx.BLACK);
 			PartyGfx.outlinedR(g, name, PW - 16 - PartyGfx.width(count, 1.0F) - 8, 10, 1.0F, PartyGfx.WHITE, PartyGfx.BLACK);
 		}
@@ -422,8 +423,8 @@ public class PartyScreen extends Screen {
 			case STYLE_SUCCESS -> PartyGfx.GREEN;
 			default -> 0xFF6A7CE0;
 		};
-		int top = enabled ? PartyGfx.shade(base, hov ? 1.0F : 0.75F) : 0xFF3A3648;
-		int bottom = enabled ? PartyGfx.shade(base, hov ? 0.6F : 0.38F) : 0xFF1C1A26;
+		int top = enabled ? UiKit.lerpColor(0xFF172B4E, base, hov ? 0.50F : 0.23F) | 0xE8000000 : 0xE830374B;
+		int bottom = enabled ? UiKit.lerpColor(0xFF09152B, base, hov ? 0.28F : 0.12F) | 0xF0000000 : 0xF0142032;
 		if (hov)
 			UiKit.glowRect(g, x, y, w, h, base & 0xFFFFFF, 0.35F, 2);
 		UiKit.banner(g, x + w / 2, y, w, h, top, bottom, 0.3F, false);
@@ -438,7 +439,7 @@ public class PartyScreen extends Screen {
 		boolean foc = focus == f;
 		g.fill(x - 1, y - 1, x + w + 1, y + h + 1, PartyGfx.FRAME_DARK);
 		g.fill(x, y, x + w, y + h, foc ? PartyGfx.PURPLE : PartyGfx.GOLD_DARK);
-		g.fillGradient(x + 1, y + 1, x + w - 1, y + h - 1, 0xFF1A1236, 0xFF0C0820);
+		g.fillGradient(x + 1, y + 1, x + w - 1, y + h - 1, 0xD01B3154, 0xE008152C);
 		float ty = y + (h - 9 * 0.9F) / 2.0F + 0.5F;
 		if (f.text.isEmpty() && !foc) {
 			PartyGfx.plain(g, f.hint, x + 6, ty, 0.9F, PartyGfx.MUTED);
@@ -449,9 +450,10 @@ public class PartyScreen extends Screen {
 	}
 
 	private void rowBg(GuiGraphics g, int x, int y, int w, int h, int accent, boolean highlight) {
-		g.fillGradient(x, y, x + w, y + h, highlight ? 0x609B6BFF : 0x50201650, highlight ? 0x405A3CC0 : 0x40100A30);
-		g.fill(x, y + h - 1, x + w, y + h, 0x30C9A24A);
-		g.fill(x, y, x + 2, y + h, accent);
+		UiKit.insetBox(g, x, y, w, h);
+		if (highlight)
+			g.fillGradient(x + 2, y + 2, x + w - 2, y + h - 2, 0x505040A0, 0x181E4378);
+		g.fill(x + 1, y + 3, x + 3, y + h - 3, accent);
 	}
 
 	private void centerNote(GuiGraphics g, String text, int y) {

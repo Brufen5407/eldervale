@@ -33,15 +33,15 @@ import net.mcreator.eldervale.stats.StatsConfig;
 
 /**
  * Eldervale RPG menu (key I, or from the pause menu).
- * Left: section rail. Right: the selected section.
- * Functional: Character, Equipment (read-only view of the equipped vanilla slots), Inventory (opens the vanilla inventory),
+ * Top: section tabs. Below: the selected section.
+ * Functional: Character, Equipment (read-only view of the equipped vanilla slots), Inventory (read-only real item view; opens the vanilla inventory),
  * Skills, Status. Placeholders for now (no function): Quests, Map, Settings.
  * Every number is read from the existing systems (PlayerVariables, ClassProfile, ClientStatsState); nothing is simulated.
  * The client never changes stats. Client only.
  *
  * Restyle: only rendering changed (class-coloured glow, ornate corners, dividers, glass rail behind the tabs, button glow),
  * plus the earlier fix of the player model in Character and Equipment (drawModel renders it in real screen coordinates).
- * Sections, data, clicks, keys and the vanilla inventory call are unchanged.
+ * Sections, game data, keys and the vanilla inventory call are unchanged. The inventory preview never moves items.
  */
 public class RpgMenuScreen extends Screen {
 
@@ -60,15 +60,15 @@ public class RpgMenuScreen extends Screen {
 	}
 
 	// ---- layout (logical units, the whole window is scaled) ----
-	private static final int PW = 420, PH = 264;
-	private static final int TAB_X = 14, TAB_Y = 34, TAB = 24, TAB_GAP = 2;
-	private static final int CX = 48, CY = 34, CW = PW - 14 - 48, CH = 206;
+	private static final int PW = 520, PH = 282;
+	private static final int TAB_X = 16, TAB_Y = 32, TAB_W = 59, TAB_H = 24, TAB_GAP = 2;
+	private static final int CX = 14, CY = 60, CW = PW - 28, CH = 202;
 
 	// ---- colours (muted; gold is for accents only) ----
 	private static final int RULE = 0xFF4A3E2A;
-	private static final int HP_COLOR = 0xFFA8403A;
-	private static final int MANA_COLOR = 0xFF3F6FA8;
-	private static final int XP_COLOR = 0xFFB08D4A;
+	private static final int HP_COLOR = 0xFFDA5265;
+	private static final int MANA_COLOR = 0xFF3FBCF1;
+	private static final int XP_COLOR = 0xFF9B64EA;
 	private static final int GOOD = 0xFF7FBF82;
 	private static final int BAD = 0xFFC9605A;
 	private static final int DIM = UiKit.TEXT_DIM;
@@ -123,7 +123,7 @@ public class RpgMenuScreen extends Screen {
 	// ---------------------------------------------------------------
 	private void updateScale() {
 		float fit = Math.min((this.width - 16.0F) / PW, (this.height - 16.0F) / PH);
-		float base = fit >= 1.0F ? Math.min((float) Math.floor(fit), 3.0F) : Math.max(0.4F, fit);
+		float base = Math.max(0.1F, Math.min(3.0F, fit * 0.96F));
 		double open = Math.min(1.0, (System.nanoTime() - openedAt) / 1.0E9 / 0.18);
 		float ease = (float) (1.0 - Math.pow(1.0 - open, 3.0));
 		curScale = base * (0.95F + 0.05F * ease);
@@ -186,7 +186,7 @@ public class RpgMenuScreen extends Screen {
 	// ---------------------------------------------------------------
 	@Override
 	public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-		g.fill(0, 0, this.width, this.height, 0xB00A0810);
+		g.fill(0, 0, this.width, this.height, 0x33071123);
 	}
 
 	@Override
@@ -202,6 +202,8 @@ public class RpgMenuScreen extends Screen {
 
 		Minecraft mc = Minecraft.getInstance();
 		Player player = mc.player;
+		if (player == null)
+			return;
 		EldervaleModVariables.PlayerVariables vars = player.getData(EldervaleModVariables.PLAYER_VARIABLES);
 		int accent = vars.PLAYER_CLASS == null || vars.PLAYER_CLASS.isEmpty() ? UiKit.GOLD : PartyGfx.classColor(vars.PLAYER_CLASS);
 
@@ -215,13 +217,11 @@ public class RpgMenuScreen extends Screen {
 		g.pose().scale(curScale, curScale, 1.0F);
 		g.pose().translate(-PW / 2.0F, -PH / 2.0F, 0.0F);
 
-		UiKit.glowRect(g, 0, 0, PW, PH, accent & 0xFFFFFF, 0.20F + 0.08F * UiKit.pulse(0.2F), 5);
-		UiKit.nineSlice(g, UiKit.PANEL, 0, 0, PW, PH, 0, 0, 32, 32, 32, 32, 8);
-		UiKit.ornateCorners(g, 0, 0, PW, PH);
+		UiKit.glassPanel(g, 0, 0, PW, PH, accent & 0xFFFFFF);
 		drawHeader(g, player, vars, accent);
 		drawRail(g);
 
-		UiKit.nineSlice(g, UiKit.CARD, CX, CY, CW, CH, 0, 0, 32, 32, 32, 64, 4);
+		UiKit.insetBox(g, CX, CY, CW, CH);
 		g.drawString(this.font, UiKit.title(tab.label), CX + 8, CY + 8, UiKit.TEXT_HOVER, true);
 		UiKit.divider(g, CX + 8, CX + CW - 8, CY + 22, UiKit.GOLD & 0xFFFFFF);
 
@@ -262,26 +262,45 @@ public class RpgMenuScreen extends Screen {
 
 	private void drawHeader(GuiGraphics g, Player player, EldervaleModVariables.PlayerVariables vars, int accent) {
 		String name = player.getGameProfile().getName();
-		g.drawString(this.font, UiKit.title(name), 14, 12, UiKit.TEXT, true);
+		g.drawString(this.font, name, 16, 11, UiKit.TEXT, true);
+		UiKit.windowCrest(g, this.font, PW / 2, 2);
 		Component lv = UiKit.title("Lv " + (int) Math.round(vars.LEVEL));
 		Component cls = UiKit.title(PartyGfx.classLabel(vars.PLAYER_CLASS));
-		int x = PW - 14;
+		int x = PW - 36;
 		x -= this.font.width(lv);
-		g.drawString(this.font, lv, x, 12, UiKit.GOLD, true);
+		g.drawString(this.font, lv, x, 11, UiKit.GOLD_LIGHT, true);
 		x -= 10 + this.font.width(cls);
-		g.drawString(this.font, cls, x, 12, accent, true);
-		UiKit.divider(g, 14, PW - 14, 27, accent & 0xFFFFFF);
+		g.drawString(this.font, cls, x, 11, accent, true);
+		int bx = PW - 25, by = 6;
+		boolean hot = in(mpx, mpy, bx, by, 16, 16);
+		UiKit.nineSlice(g, UiKit.BUTTON, bx, by, 16, 16, 0, hot ? 20 : 0, 48, 20, 48, 60, 6);
+		int c = hot ? UiKit.TEXT_BRIGHT : UiKit.TEXT;
+		for (int i = 0; i < 7; i++) {
+			g.fill(bx + 5 + i, by + 5 + i, bx + 6 + i, by + 6 + i, c);
+			g.fill(bx + 11 - i, by + 5 + i, bx + 12 - i, by + 6 + i, c);
+		}
+		hits.add(new Hit(bx, by, 16, 16, this::onClose));
+		if (hot)
+			tooltip = Component.literal("Close");
 	}
 
 	private void drawRail(GuiGraphics g) {
-		UiKit.nineSlice(g, UiKit.SLOT, TAB_X - 3, TAB_Y - 3, TAB + 6, Tab.values().length * (TAB + TAB_GAP) + 4, 0, 0, 18, 18, 18, 18, 2);
 		for (Tab t : Tab.values()) {
 			int i = t.ordinal();
-			int x = TAB_X, y = TAB_Y + i * (TAB + TAB_GAP);
+			int x = TAB_X + i * (TAB_W + TAB_GAP), y = TAB_Y;
 			boolean sel = t == tab;
-			boolean hov = in(mpx, mpy, x, y, TAB, TAB);
-			hits.add(new Hit(x, y, TAB, TAB, () -> select(t)));
-			UiKit.drawSectionTab(g, x, y, sel || hov ? 1 : (t.placeholder() ? 2 : 0), i, sel || hov);
+			boolean hov = in(mpx, mpy, x, y, TAB_W, TAB_H);
+			hits.add(new Hit(x, y, TAB_W, TAB_H, () -> select(t)));
+			int state = sel || hov ? 1 : (t.placeholder() ? 2 : 0);
+			if (sel || hov)
+				UiKit.glowRect(g, x, y, TAB_W, TAB_H, UiKit.CYAN, sel ? 0.20F : 0.13F, 2);
+			UiKit.nineSlice(g, UiKit.BUTTON, x, y, TAB_W, TAB_H, 0, state * 20, 48, 20, 48, 60, 6);
+			g.blit(UiKit.RPG_ICONS, x + 5, y + 6, 12, 12, i * 16.0F, state == 1 ? 16.0F : 0.0F, 16, 16, 128, 32);
+			g.pose().pushPose();
+			g.pose().translate(x + 20, y + 9, 0.0F);
+			g.pose().scale(0.80F, 0.80F, 1.0F);
+			g.drawString(this.font, t.label, 0, 0, state == 2 ? DIM : WHITE, false);
+			g.pose().popPose();
 			if (hov)
 				tooltip = Component.literal(t.label + (t.placeholder() ? " (coming soon)" : ""));
 		}
@@ -318,12 +337,13 @@ public class RpgMenuScreen extends Screen {
 		g.fill(x, by, x + w, by + bh, 0xFF120D26);
 		int fw = (int) Math.round(Math.max(0.0, Math.min(1.0, ratio)) * w);
 		if (fw > 0) {
-			g.fill(x, by, x + fw, by + bh, color);
+			g.fillGradient(x, by, x + fw, by + bh, UiKit.lerpColor(color, 0xFFFFFF, 0.25F) | 0xFF000000, color);
 			g.fill(x, by, x + fw, by + 1, UiKit.lerpColor(color & 0xFFFFFF, 0xFFFFFF, 0.25F) | 0xFF000000);
 		}
 	}
 
 	private void statRow(GuiGraphics g, int x, int y, int w, String label, String value, int valueColor) {
+		UiKit.insetBox(g, x - 3, y - 2, w + 6, 12);
 		g.drawString(this.font, label, x, y, DIM, false);
 		g.drawString(this.font, value, x + w - this.font.width(value), y, valueColor, false);
 	}
@@ -337,8 +357,8 @@ public class RpgMenuScreen extends Screen {
 	//  Character
 	// ---------------------------------------------------------------
 	private void drawCharacter(GuiGraphics g, Player player, EldervaleModVariables.PlayerVariables v, int ix, int iy, int iw, int ih) {
-		drawModel(g, ix, iy, 104, ih);
-		int rx = ix + 116, rw = iw - 116;
+		drawModel(g, ix, iy, 142, ih);
+		int rx = ix + 158, rw = iw - 158;
 
 		g.drawString(this.font, player.getGameProfile().getName(), rx, iy, WHITE, true);
 		String cls = PartyGfx.classLabel(v.PLAYER_CLASS) + "  -  Level " + (int) Math.round(v.LEVEL);
@@ -403,25 +423,91 @@ public class RpgMenuScreen extends Screen {
 	//  Inventory
 	// ---------------------------------------------------------------
 	private void drawInventory(GuiGraphics g, Player player, int ix, int iy, int iw, int ih) {
-		int used = 0;
-		for (ItemStack s : player.getInventory().items)
-			if (!s.isEmpty())
-				used++;
-		g.drawString(this.font, "Slots used", ix, iy, DIM, false);
-		String u = used + " / " + player.getInventory().items.size();
-		g.drawString(this.font, u, ix + 70, iy, WHITE, false);
+		int leftW = 116, gridW = 190, gap = 6;
+		int gx = ix + leftW + gap, dx = gx + gridW + gap, dw = iw - leftW - gridW - gap * 2;
+		UiKit.insetBox(g, ix, iy, leftW, ih);
+		UiKit.insetBox(g, gx, iy, gridW, ih);
+		UiKit.insetBox(g, dx, iy, dw, ih);
+		g.drawString(this.font, UiKit.title("Equipment"), ix + 6, iy + 5, UiKit.TEXT_HOVER, true);
+		g.drawString(this.font, UiKit.title("Inventory"), gx + 6, iy + 5, UiKit.TEXT_HOVER, true);
+		g.drawString(this.font, UiKit.title("Item details"), dx + 6, iy + 5, UiKit.TEXT_HOVER, true);
 
-		int bw = 150, bh = 22, bx = ix, by = iy + 22;
+		// Model, four armor slots and both hands. The live equipment can only be changed through vanilla.
+		drawModel(g, ix + 25, iy + 20, 66, ih - 26);
+		ItemStack hovered = ItemStack.EMPTY;
+		for (int i = 0; i < EQUIPMENT.length; i++) {
+			EqSlot e = EQUIPMENT[i];
+			int sx = i < 2 ? ix + 94 : ix + 4;
+			int sy = iy + 23 + (i < 2 ? i : i - 2) * 23;
+			ItemStack stack = player.getItemBySlot(e.slot());
+			boolean hot = in(mpx, mpy, sx, sy, 18, 18);
+			itemPreview(g, stack, sx, sy, 18, hot);
+			if (hot) {
+				hovered = stack;
+				if (stack.isEmpty())
+					tooltip = Component.literal(e.label());
+			}
+		}
+
+		// Main inventory (27 real slots) above the hotbar (9 real slots), matching vanilla ordering.
+		int used = 0, size = player.getInventory().items.size();
+		for (ItemStack stack : player.getInventory().items)
+			if (!stack.isEmpty())
+				used++;
+		for (int i = 0; i < Math.min(size, 36); i++) {
+			int index = i < 27 ? i + 9 : i - 27;
+			if (index >= size)
+				continue;
+			ItemStack stack = player.getInventory().items.get(index);
+			int sx = gx + 5 + i % 9 * 20;
+			int sy = iy + 25 + i / 9 * 20 + (i >= 27 ? 4 : 0);
+			boolean hot = in(mpx, mpy, sx, sy, 18, 18);
+			itemPreview(g, stack, sx, sy, 18, hot);
+			if (hot)
+				hovered = stack;
+		}
+		g.drawString(this.font, used + " / " + size + " slots", gx + 6, iy + 113, DIM, false);
+		int bw = gridW - 12, bh = 22, bx = gx + 6, by = iy + ih - bh - 6;
 		Runnable open = () -> this.minecraft.setScreen(new InventoryScreen(this.minecraft.player));
 		hits.add(new Hit(bx, by, bw, bh, open));
 		boolean hov = in(mpx, mpy, bx, by, bw, bh);
 		if (hov)
-			UiKit.glowRect(g, bx, by, bw, bh, UiKit.LAVENDER & 0xFFFFFF, 0.30F, 2);
+			UiKit.glowRect(g, bx, by, bw, bh, UiKit.CYAN, 0.23F, 2);
 		UiKit.nineSlice(g, UiKit.BUTTON, bx, by, bw, bh, 0, hov ? 20 : 0, 48, 20, 48, 60, 6);
 		Component label = UiKit.title("Open inventory");
-		g.drawString(this.font, label, bx + (bw - this.font.width(label)) / 2, by + 7, hov ? UiKit.TEXT_HOVER : UiKit.TEXT, true);
+		g.drawString(this.font, label, bx + (bw - this.font.width(label)) / 2, by + 7, UiKit.TEXT_BRIGHT, true);
 
-		g.drawString(this.font, "The Eldervale inventory is planned. For now this opens the standard one.", ix, by + 36, DIM, false);
+		if (hovered.isEmpty()) {
+			g.drawString(this.font, "Hover an item", dx + 9, iy + 35, DIM, false);
+			g.drawString(this.font, "Read-only preview", dx + 9, iy + 49, DIM, false);
+		} else {
+			itemPreview(g, hovered, dx + 9, iy + 24, 22, true);
+			List<FormattedCharSequence> name = this.font.split(hovered.getHoverName(), dw - 41);
+			for (int n = 0; n < Math.min(3, name.size()); n++)
+				g.drawString(this.font, name.get(n), dx + 35, iy + 24 + n * 10, WHITE, false);
+			g.drawString(this.font, "Quantity: " + hovered.getCount(), dx + 9, iy + 65, WHITE, false);
+			UiKit.divider(g, dx + 9, dx + dw - 9, iy + 81, UiKit.CYAN);
+			if (hovered.isDamageableItem() && hovered.getMaxDamage() > 0) {
+				int max = hovered.getMaxDamage(), left = Math.max(0, max - hovered.getDamageValue());
+				bar(g, dx + 9, iy + 91, dw - 18, "Durability", left + " / " + max, left / (double) max, UiKit.CYAN);
+			}
+			g.drawString(this.font, "Read-only preview", dx + 9, iy + ih - 18, DIM, false);
+		}
+	}
+
+	private void itemPreview(GuiGraphics g, ItemStack stack, int x, int y, int size, boolean hot) {
+		if (hot)
+			UiKit.glowRect(g, x, y, size, size, UiKit.CYAN, 0.23F, 2);
+		UiKit.nineSlice(g, UiKit.SLOT, x, y, size, size, 0, 0, 18, 18, 18, 18, 2);
+		if (hot) {
+			g.fill(x + 1, y + 1, x + size - 1, y + 2, UiKit.CYAN);
+			g.fill(x + 1, y + size - 2, x + size - 1, y + size - 1, UiKit.CYAN);
+		}
+		if (!stack.isEmpty()) {
+			int offset = (size - 16) / 2;
+			g.renderItem(stack, x + offset, y + offset);
+			g.renderItemDecorations(this.font, stack, x + offset, y + offset);
+		}
 	}
 
 	// ---------------------------------------------------------------
@@ -434,23 +520,31 @@ public class RpgMenuScreen extends Screen {
 			return;
 		}
 		String[] keys = {"V", "B", ""};
-		int rowH = 56;
-		for (int i = 0; i < info.skills().length; i++) {
+		int n = info.skills().length;
+		int gap = 7, cardW = (iw - (n - 1) * gap) / n;
+		int accent = PartyGfx.classColor(v.PLAYER_CLASS);
+		for (int i = 0; i < n; i++) {
 			ClassCatalog.Skill s = info.skills()[i];
-			int y = iy + i * rowH;
-
-			UiKit.nineSlice(g, UiKit.SLOT, ix, y + 2, 32, 32, 0, 0, 18, 18, 18, 18, 2);
-			if (s.iconTexture() != null) {
-				g.blit(s.iconTexture(), ix + 3, y + 5, 0.0F, 0.0F, 26, 26, 26, 26);
-			} else {
-				g.blit(UiKit.RPG_ICONS, ix + 8, y + 10, 3 * 16.0F, 0.0F, 16, 16, 128, 32);
-			}
-
-			int tx = ix + 42, tw = iw - 42;
+			int x = ix + i * (cardW + gap), mid = x + cardW / 2;
+			UiKit.insetBox(g, x, iy, cardW, ih);
+			Component kind = UiKit.title(s.kind() + (keys[i].isEmpty() ? "" : " [" + keys[i] + "]"));
+			g.drawString(this.font, kind, mid - this.font.width(kind) / 2, iy + 6, UiKit.GOLD_LIGHT, true);
+			UiKit.divider(g, x + 8, x + cardW - 8, iy + 19, accent);
+			int iconX = mid - 17, iconY = iy + 25;
+			UiKit.glowRect(g, iconX, iconY, 34, 34, accent, 0.19F, 3);
+			UiKit.nineSlice(g, UiKit.SLOT, iconX, iconY, 34, 34, 0, 0, 18, 18, 18, 18, 2);
+			if (s.iconTexture() != null)
+				g.blit(s.iconTexture(), iconX + 4, iconY + 4, 0.0F, 0.0F, 26, 26, 26, 26);
+			else
+				g.blit(UiKit.RPG_ICONS, iconX + 9, iconY + 9, 3 * 16.0F, 0.0F, 16, 16, 128, 32);
 			Component name = UiKit.title(s.name());
-			g.drawString(this.font, name, tx, y + 2, WHITE, true);
+			float nameScale = Math.min(1.0F, (cardW - 12.0F) / Math.max(1, this.font.width(name)));
+			g.pose().pushPose();
+			g.pose().translate(mid, iy + 65, 0.0F);
+			g.pose().scale(nameScale, nameScale, 1.0F);
+			g.drawString(this.font, name, -this.font.width(name) / 2, 0, WHITE, true);
+			g.pose().popPose();
 
-			// state tag (right aligned)
 			String state;
 			int stateColor;
 			if (s.passive()) {
@@ -469,21 +563,18 @@ public class RpgMenuScreen extends Screen {
 					stateColor = GOOD;
 				}
 			}
-			g.drawString(this.font, state, tx + tw - this.font.width(state), y + 3, stateColor, false);
-
-			String meta = s.kind() + (keys[i].isEmpty() ? "" : " [" + keys[i] + "]");
-			if (!s.passive())
-				meta += "   -   " + s.mana() + " mana   -   CD " + s.cooldown() + "s";
-			g.drawString(this.font, meta, tx, y + 14, s.passive() ? DIM : 0xFF7FA8D8, false);
-
-			List<FormattedCharSequence> lines = this.font.split(Component.literal(s.desc()), tw);
-			int n = Math.min(3, lines.size());
-			for (int l = 0; l < n; l++) {
-				FormattedCharSequence line = lines.get(l);
-				g.drawString(this.font, line, tx, y + 26 + l * 10, 0xFFC9C2B4, false);
+			g.drawString(this.font, state, mid - this.font.width(state) / 2, iy + 78, stateColor, false);
+			if (!s.passive()) {
+				String meta = s.mana() + " mana  /  CD " + s.cooldown() + "s";
+				g.drawString(this.font, meta, mid - this.font.width(meta) / 2, iy + 90, 0xFF8EC7E8, false);
 			}
-			if (i < info.skills().length - 1)
-				g.fill(ix, y + rowH - 3, ix + iw, y + rowH - 2, 0x30C9A45A);
+			UiKit.divider(g, x + 9, x + cardW - 9, iy + 103, accent);
+			List<FormattedCharSequence> lines = this.font.split(Component.literal(s.desc()), cardW - 16);
+			int max = Math.max(1, (ih - 115) / 9);
+			for (int l = 0; l < Math.min(max, lines.size()); l++)
+				g.drawString(this.font, lines.get(l), x + 8, iy + 110 + l * 9, WHITE, false);
+			if (lines.size() > max && in(mpx, mpy, x, iy, cardW, ih))
+				tooltip = Component.literal(s.desc());
 		}
 	}
 

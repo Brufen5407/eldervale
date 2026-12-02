@@ -325,7 +325,7 @@ public class EldervaleWorldSelectScreen extends Screen {
 	@Override
 	public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
 		background.render(g, this.width, this.height, mouseX, true);
-		g.fill(0, 0, this.width, this.height, 0x850A0810);
+		g.fill(0, 0, this.width, this.height, 0x40050D1C);
 
 		// soft violet glow around the window, then the glass panel
 		UiKit.glowRect(g, px, py, pw, ph, UiKit.VIOLET, 0.30F + 0.10F * UiKit.pulse(0.2F), 4);
@@ -377,10 +377,7 @@ public class EldervaleWorldSelectScreen extends Screen {
 
 	/** Large framed picture of the selected world (its icon.png, or the vanilla "unknown" picture). Rendering only. */
 	private void drawPreview(GuiGraphics g, LevelSummary sel) {
-		g.fill(pvX - 1, ly - 1, pvX + pvW + 1, ly + lh + 1, UiKit.FRAME_DARK);
-		g.fill(pvX, ly, pvX + pvW, ly + lh, UiKit.GOLD_DARK);
-		g.fill(pvX + 1, ly + 1, pvX + pvW - 1, ly + lh - 1, UiKit.GOLD);
-		g.fillGradient(pvX + 2, ly + 2, pvX + pvW - 2, ly + lh - 2, 0xFF1C1444, 0xFF0A0620);
+		UiKit.insetBox(g, pvX, ly, pvW, lh);
 		if (sel != null) {
 			int sz = Math.min(pvW - 12, lh - 12);
 			if (sz > 8) {

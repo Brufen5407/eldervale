@@ -20,6 +20,10 @@ import com.mojang.blaze3d.systems.RenderSystem;
  */
 public final class MenuBackground {
 
+	// Screenshot-style environment; the previous parallax layers are preserved as a local fallback.
+	private static final boolean USE_VILLAGE_SCENE = true;
+	private static final ResourceLocation VILLAGE_SCENE = UiKit.tex("bg_glass_village");
+	private static final int SCENE_W = 1280, SCENE_H = 720;
 	private static final ResourceLocation SKY = UiKit.tex("bg_sky");
 	private static final ResourceLocation CLOUDS = UiKit.tex("bg_clouds");
 	private static final ResourceLocation MOUNTAINS = UiKit.tex("bg_mountains");
@@ -53,6 +57,25 @@ public final class MenuBackground {
 		smoothX += (targetX - smoothX) * (1.0F - (float) Math.exp(-dt * 2.2F));
 		float idle = (float) Math.sin(t * 0.15F) * 1.5F;
 		float base = smoothX * AMPLITUDE + idle;
+
+		if (USE_VILLAGE_SCENE) {
+			float sceneScale = Math.max(w / (float) SCENE_W, h / (float) SCENE_H) * 1.025F;
+			float drawW = SCENE_W * sceneScale, drawH = SCENE_H * sceneScale;
+			float roomX = Math.max(0.0F, (drawW - w) / 2.0F);
+			float pan = Math.min(roomX, 7.0F) * (smoothX * 0.75F + (float) Math.sin(t * 0.10F) * 0.20F);
+			RenderSystem.enableBlend();
+			RenderSystem.defaultBlendFunc();
+			RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, 1.0F);
+			g.pose().pushPose();
+			g.pose().translate((w - drawW) / 2.0F + pan, (h - drawH) / 2.0F, 0.0F);
+			g.pose().scale(sceneScale, sceneScale, 1.0F);
+			g.blit(VILLAGE_SCENE, 0, 0, 0.0F, 0.0F, SCENE_W, SCENE_H, SCENE_W, SCENE_H);
+			g.pose().popPose();
+			// Very light darkening: keep text legible without washing the location in purple.
+			if (atmosphere)
+				g.fillGradient(0, 0, w, h, 0x16070D20, 0x30070918);
+			return;
+		}
 
 		float s = Math.max(h / (float) LH, w / (float) VIS_W);
 		float shift = base * s; // parallax in screen pixels for the atmosphere effects

@@ -379,7 +379,7 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 		curInit = true;
 
 		// violet-tinted darkening behind the panel
-		g.fillGradient(0, 0, this.width, this.height, 0xD0140C30, 0xE00A0618);
+		g.fillGradient(0, 0, this.width, this.height, 0x33091325, 0x55050916);
 
 		float s = panelScale();
 		float ox = (this.width - PW * s) / 2.0F;
@@ -424,18 +424,10 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 		int c = CLASSES[page].color();
 
 		// glow in the colour of the class, then the frame
-		UiKit.glowRect(g, 0, 0, PW, PH, c & 0xFFFFFF, 0.22F + 0.10F * UiKit.pulse(0.2F), 5);
-		g.fill(-1, -1, PW + 1, PH + 1, FRAME_DARK);
-		g.fill(0, 0, PW, PH, GOLD_DARK);
-		g.fill(1, 1, PW - 1, PH - 1, GOLD);
-		g.fillGradient(2, 2, PW - 2, PH - 2, BG_TOP, BG_BOTTOM);
-		line(g, 3, 3, PW - 3, PH - 3, argb(0x9664E6, 0x90));
-		line(g, 4, 4, PW - 4, PH - 4, argb(0x7850EB, 0x40));
-		g.fillGradient(2, 2, PW - 2, 30, 0x24FFFFFF, 0x00FFFFFF);
-		UiKit.ornateCorners(g, 0, 0, PW, PH);
+		UiKit.glassPanel(g, 0, 0, PW, PH, c.color() & 0xFFFFFF);
 
 		// pointed title banner
-		UiKit.banner(g, PW / 2, 4, 220, 20, 0xFF38227E, 0xFF100A2A, 0.9F, false);
+		UiKit.banner(g, PW / 2, 4, 220, 20, 0xF0243A69, 0xF00B1635, 0.9F, false);
 		outlinedC(g, UiKit.title("CHOOSE YOUR CLASS"), PW / 2.0F, 10, 1.1F, GOLD_LIGHT, BLACK);
 
 		// column boxes
@@ -445,7 +437,7 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 	}
 
 	private void box(GuiGraphics g, int x1, int y1, int x2, int y2) {
-		g.fillGradient(x1, y1, x2, y2, 0x60120C2C, 0x70080518);
+		g.fillGradient(x1, y1, x2, y2, 0x302C4A70, 0x500B182E);
 		line(g, x1, y1, x2, y2, argb(0x9664E6, 0x78));
 		g.fill(x1, y1, x2, y1 + 1, 0x90C9A24A);
 		g.fill(x1, y2 - 1, x2, y2, 0x50C9A24A);

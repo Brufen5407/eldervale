@@ -19,6 +19,7 @@ public class EldervaleButton extends Button {
 
 	private static final int TEXT_Y_OFFSET = 0; // tweak if the Cinzel baseline looks off by a pixel
 
+	private int leadingIcon = -1; // optional decorative icon on a text button
 	private final int iconIndex; // -1 = text button
 	private int accentRgb = UiKit.LAVENDER & 0xFFFFFF; // colour of the hover glow (Phase 4: lets a screen tint a button, e.g. red for Quit / Delete)
 	private float hoverT = 0.0F;
@@ -47,6 +48,12 @@ public class EldervaleButton extends Button {
 		return this;
 	}
 
+	/** Visual only: the four leading title-menu icons, independent of the button action. */
+	public EldervaleButton leadingIcon(int index) {
+		this.leadingIcon = index >= 0 && index < 4 ? index : -1;
+		return this;
+	}
+
 	@Override
 	public void renderWidget(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
 		long now = System.nanoTime();
@@ -62,7 +69,7 @@ public class EldervaleButton extends Button {
 
 		// soft glow behind the plate (fades in with the hover, follows the button alpha)
 		if (hoverT > 0.02F)
-			UiKit.glowRect(g, getX(), getY(), this.width, this.height, accentRgb, 0.34F * hoverT * this.alpha, 3);
+			UiKit.glowRect(g, getX(), getY(), this.width, this.height, accentRgb, (0.10F + 0.26F * hoverT) * this.alpha, 3);
 
 		RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, this.alpha);
 		UiKit.nineSlice(g, UiKit.BUTTON, getX(), getY(), this.width, this.height, 0, state * 20, 48, 20, 48, 60, 6);
@@ -92,7 +99,14 @@ public class EldervaleButton extends Button {
 			int rgb = this.active ? UiKit.lerpColor(UiKit.TEXT & 0xFFFFFF, UiKit.TEXT_BRIGHT & 0xFFFFFF, hoverT) : (UiKit.TEXT_DISABLED & 0xFFFFFF);
 			int color = UiKit.withAlpha(rgb, this.alpha);
 			Component label = this.getMessage();
-			int tx = getX() + (this.width - font.width(label)) / 2;
+			int reserve = this.leadingIcon >= 0 ? 20 : 0;
+			int tx = getX() + reserve + (this.width - reserve - font.width(label)) / 2;
+			if (leadingIcon >= 0) {
+				RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, this.active ? this.alpha : this.alpha * 0.45F);
+				g.blit(UiKit.MAIN_ICONS, getX() + 10, getY() + (this.height - 16) / 2,
+						(float) (leadingIcon * 16), 0.0F, 16, 16, 64, 16);
+				RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, 1.0F);
+			}
 			int ty = getY() + (this.height - 8) / 2 + TEXT_Y_OFFSET;
 			g.drawString(font, label, tx, ty, color, true);
 		}

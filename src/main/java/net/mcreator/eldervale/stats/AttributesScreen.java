@@ -210,7 +210,7 @@ public class AttributesScreen extends Screen {
 		ClassProfile profile = ClassProfile.get(vars.PLAYER_CLASS);
 		int accent = profile == null ? PartyGfx.GOLD : PartyGfx.classColor(vars.PLAYER_CLASS);
 
-		g.fillGradient(0, 0, this.width, this.height, 0xD0140C30, 0xE00A0618);
+		g.fillGradient(0, 0, this.width, this.height, 0x33091325, 0x55050916);
 		g.pose().pushPose();
 		g.pose().translate(this.width / 2.0F, this.height / 2.0F, 0.0F);
 		g.pose().scale(curScale, curScale, 1.0F);

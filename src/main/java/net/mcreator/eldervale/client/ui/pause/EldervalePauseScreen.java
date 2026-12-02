@@ -159,7 +159,7 @@ public class EldervalePauseScreen extends Screen {
 	@Override
 	public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
 		// violet-tinted darkening of the game behind the menu
-		g.fillGradient(0, 0, this.width, this.height, 0xC0120A2A, 0xD0080610);
+		g.fillGradient(0, 0, this.width, this.height, 0x30091325, 0x50050916);
 	}
 
 	@Override
@@ -170,7 +170,7 @@ public class EldervalePauseScreen extends Screen {
 			w.setAlpha(open);
 
 		renderBackground(g, mouseX, mouseY, partialTick);
-		UiKit.screenFrame(g, this.width, this.height); // ornate gold / violet frame around the screen (concept style)
+		// Keep the game world visible behind the framed pause window.
 
 		Minecraft mc = Minecraft.getInstance();
 		EldervaleModVariables.PlayerVariables v = mc.player.getData(EldervaleModVariables.PLAYER_VARIABLES);
@@ -178,7 +178,7 @@ public class EldervalePauseScreen extends Screen {
 		int accentRgb = accent & 0xFFFFFF;
 
 		// class-coloured glow behind and around the window
-		UiKit.radialGlow(g, this.width / 2, winY + winH / 2, (int) (WIN_W * 0.9F), (int) (winH * 0.8F), accentRgb, 0.16F * open, 6);
+		UiKit.radialGlow(g, this.width / 2, winY + winH / 2, (int) (WIN_W * 0.65F), (int) (winH * 0.55F), accentRgb, 0.05F * open, 4);
 		UiKit.glowRect(g, winX, winY, WIN_W, winH, accentRgb, (0.26F + 0.10F * UiKit.pulse(0.2F)) * open, 4);
 
 		RenderSystem.enableBlend();

@@ -6,6 +6,8 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.Font;
 
+import com.mojang.blaze3d.systems.RenderSystem;
+
 /**
  * Eldervale design system ("Fantasy Glass RPG"): palette, textures, font and small drawing helpers.
  * Client only. Everything here is stateless.
@@ -36,13 +38,15 @@ public final class UiKit {
 	public static final ResourceLocation ICONS = tex("icons"); // 48x32: language / accessibility / mods, normal row + hover row
 	public static final ResourceLocation TAB = tex("tab"); // 24x72: normal / selected / disabled, 24px each
 	public static final ResourceLocation SLOT = tex("slot"); // 18x18 inset slot, border 2
+	public static final ResourceLocation MAIN_ICONS = tex("main_icons"); // 64x16 logical: sword, party, settings, exit
+	public static final ResourceLocation GLASS_CORNER = tex("glass_corner"); // 36x36 logical, four 18x18 corners
 	public static final ResourceLocation RPG_ICONS = tex("rpg_icons"); // 128x32: 8 section icons (16px), normal row + hover row
 
 	// ---- palette (ARGB). Existing text colours: unchanged. ----
-	public static final int TEXT = 0xFFD8CDB0; // parchment
-	public static final int TEXT_HOVER = 0xFFE3CF93; // antique gold
-	public static final int TEXT_DIM = 0xFF8A8296;
-	public static final int TEXT_DISABLED = 0xFF5A566A;
+	public static final int TEXT = 0xFFF0E8D6; // parchment
+	public static final int TEXT_HOVER = 0xFFFFE6B4; // antique gold
+	public static final int TEXT_DIM = 0xFFA8B5D1;
+	public static final int TEXT_DISABLED = 0xFF77829B;
 	public static final int GOLD = 0xFFC9A45A;
 
 	// ---- palette additions (design system) ----
@@ -56,8 +60,8 @@ public final class UiKit {
 	public static final int MAGENTA = 0xFFE646C8;
 	public static final int LAVENDER = 0xFFB48CFF; // default hover glow of buttons (purple scheme of the concept)
 	/** Fantasy glass body: semi-transparent indigo, lighter at the top. */
-	public static final int GLASS_TOP = 0xE03A2678;
-	public static final int GLASS_BOTTOM = 0xF00E0A24;
+	public static final int GLASS_TOP = 0xB0223F70;
+	public static final int GLASS_BOTTOM = 0xCA09172E;
 
 	// ---- text ----
 	/** Component rendered with Cinzel (titles, logo line, buttons). */
@@ -187,20 +191,10 @@ public final class UiKit {
 	 * metallic frame, translucent gradient body, light sheen, inner accent line and corner gems.
 	 */
 	public static void glassPanel(GuiGraphics g, int x, int y, int w, int h, int accentRgb) {
-		g.fill(x - 1, y - 1, x + w + 1, y + h + 1, FRAME_DARK);
-		g.fill(x, y, x + w, y + h, GOLD_DARK);
-		g.fill(x + 1, y + 1, x + w - 1, y + h - 1, GOLD);
-		g.fillGradient(x + 2, y + 2, x + w - 2, y + h - 2, GLASS_TOP, GLASS_BOTTOM);
-		int ac = argb(accentRgb, 0x70);
-		g.fill(x + 3, y + 3, x + w - 3, y + 4, ac);
-		g.fill(x + 3, y + h - 4, x + w - 3, y + h - 3, ac);
-		g.fill(x + 3, y + 4, x + 4, y + h - 4, ac);
-		g.fill(x + w - 4, y + 4, x + w - 3, y + h - 4, ac);
-		g.fillGradient(x + 4, y + 4, x + w - 4, y + 4 + Math.max(4, h / 6), 0x26FFFFFF, 0x00FFFFFF);
-		gem(g, x, y, accentRgb);
-		gem(g, x + w - 1, y, accentRgb);
-		gem(g, x, y + h - 1, accentRgb);
-		gem(g, x + w - 1, y + h - 1, accentRgb);
+		glowRect(g, x, y, w, h, accentRgb, 0.12F, 3);
+		nineSlice(g, PANEL, x, y, w, h, 0, 0, 32, 32, 32, 32, 8);
+		if (w >= 40 && h >= 40)
+			ornateCorners(g, x, y, w, h);
 	}
 
 	/**
@@ -278,60 +272,13 @@ public final class UiKit {
 	// ---------------------------------------------------------------
 	//  Ornate frame pieces (Phase 4 revision: purple / gold filigree)
 	// ---------------------------------------------------------------
-	/** 18x18 pixel-art corner (top-left); mirrored for the other corners. G/L/D gold, V/B/C gem, P violet line. */
-	private static final String[] CORNER = {
-		"LLLLLLLLLLLLLLLL..",
-		"LGDGGGGGGGGGGGLLL.",
-		"LDDDDGDDDDGDDDDL..",
-		"LGDGGGDDPPLLP.....",
-		"LGDGGDGPD.L.......",
-		"LGGGDGPBPD........",
-		"LGDDGVVBBPD.......",
-		"LGDDPVVVVPD.......",
-		"LGDPDPVVPD........",
-		"LGDP.DPPD.........",
-		"LGGLL.DD..........",
-		"LGDL..............",
-		"LGDP..............",
-		"LGD...............",
-		"LLD...............",
-		"LLL...............",
-		".L................",
-		".................."
-	};
-
-	private static int cornerColor(char c) {
-		return switch (c) {
-			case 'G' -> 0xFFC9A45A;
-			case 'L' -> 0xFFFAE08C;
-			case 'D' -> 0xFF7A5A1E;
-			case 'V' -> 0xFF7850EB;
-			case 'B' -> 0xFF5A96FF;
-			case 'C' -> 0xFFBEF0FF;
-			case 'P' -> 0xFF9664E6;
-			default -> 0;
-		};
-	}
-
 	/** Draws one corner ornament with its origin at (cx, cy); sx / sy (+1 or -1) mirror it horizontally / vertically. */
 	public static void ornateCorner(GuiGraphics g, int cx, int cy, int sx, int sy) {
-		for (int row = 0; row < CORNER.length; row++) {
-			String line = CORNER[row];
-			int col = 0;
-			while (col < line.length()) {
-				char ch = line.charAt(col);
-				int run = 1;
-				while (col + run < line.length() && line.charAt(col + run) == ch)
-					run++;
-				if (ch != '.') {
-					int x0 = sx > 0 ? cx + col : cx - col - run;
-					int x1 = sx > 0 ? cx + col + run : cx - col;
-					int y0 = sy > 0 ? cy + row : cy - row - 1;
-					g.fill(x0, y0, x1, y0 + 1, cornerColor(ch));
-				}
-				col += run;
-			}
-		}
+		RenderSystem.enableBlend();
+		RenderSystem.defaultBlendFunc();
+		int u = sx > 0 ? 0 : 18, v = sy > 0 ? 0 : 18;
+		g.blit(GLASS_CORNER, sx > 0 ? cx : cx - 18, sy > 0 ? cy : cy - 18,
+				(float) u, (float) v, 18, 18, 36, 36);
 	}
 
 	/** Corner ornaments for a rectangle, centred on its frame line. */
@@ -368,7 +315,7 @@ public final class UiKit {
 
 	/** Pointed-end title plate (like the concept's WORLD SELECT banner): dark violet body, gold edge, diamond underneath. */
 	public static void banner(GuiGraphics g, int cx, int y, int w, int h) {
-		banner(g, cx, y, w, h, 0xFF38227E, 0xFF100A2A, 0.9F, true);
+		banner(g, cx, y, w, h, 0xF0243A69, 0xF00B1635, 0.9F, true);
 	}
 
 	/**
@@ -404,24 +351,12 @@ public final class UiKit {
 	 * deep violet body, sheen, inner violet lines and the corner filigree. Same look as the class selection screen.
 	 */
 	public static void richWindow(GuiGraphics g, int w, int h, int accentRgb) {
-		glowRect(g, 0, 0, w, h, accentRgb, 0.20F + 0.08F * pulse(0.2F), 5);
-		g.fill(-3, -3, w + 3, h + 3, FRAME_DARK);
-		g.fill(-2, -2, w + 2, h + 2, GOLD_DARK);
-		g.fill(-1, -1, w + 1, h + 1, GOLD);
-		g.fill(0, 0, w, h, FRAME_DARK);
-		g.fillGradient(2, 2, w - 2, h - 2, 0xFF1F1648, 0xFF0A0620);
-		g.fillGradient(2, 2, w - 2, 28, 0x30FFFFFF, 0x00FFFFFF);
-		outline(g, 3, 3, w - 6, h - 6, argb(0x9664E6, 0x90));
-		outline(g, 4, 4, w - 8, h - 8, argb(0x7850EB, 0x40));
-		ornateCorners(g, 0, 0, w, h);
+		glassPanel(g, 0, 0, w, h, accentRgb);
 	}
 
 	/** Recessed box with a violet outline and a gold hairline on top (replaces the plain dark inset). */
 	public static void insetBox(GuiGraphics g, int x, int y, int w, int h) {
-		g.fillGradient(x, y, x + w, y + h, 0x60120C2C, 0x70080518);
-		outline(g, x, y, w, h, argb(0x9664E6, 0x78));
-		g.fill(x, y, x + w, y + 1, 0x90C9A24A);
-		g.fill(x, y + h - 1, x + w, y + h, 0x50C9A24A);
+		nineSlice(g, CARD, x, y, w, h, 0, 0, 32, 32, 32, 64, 4);
 	}
 
 	// ---- 9-slice ----
@@ -430,6 +365,14 @@ public final class UiKit {
 	 * (u, v, sw, sh) is the source region inside a texture of size (tw, th); b is the border in pixels.
 	 */
 	public static void nineSlice(GuiGraphics g, ResourceLocation t, int x, int y, int w, int h, int u, int v, int sw, int sh, int tw, int th, int b) {
+		if (w <= 0 || h <= 0)
+			return;
+		RenderSystem.enableBlend();
+		RenderSystem.defaultBlendFunc();
+		if (w < 2 * b || h < 2 * b) {
+			g.blit(t, x, y, w, h, (float) u, (float) v, sw, sh, tw, th);
+			return;
+		}
 		int mw = w - 2 * b, mh = h - 2 * b;
 		int smw = sw - 2 * b, smh = sh - 2 * b;
 		// corners
@@ -444,6 +387,13 @@ public final class UiKit {
 		g.blit(t, x + w - b, y + b, b, mh, (float) (u + sw - b), (float) (v + b), b, smh, tw, th);
 		// centre
 		g.blit(t, x + b, y + b, mw, mh, (float) (u + b), (float) (v + b), smw, smh, tw, th);
+	}
+
+	/** A small branded crest for in-game windows, drawn independently of their interactive contents. */
+	public static void windowCrest(GuiGraphics g, Font font, int centerX, int top) {
+		banner(g, centerX, top, 116, 19, 0xF0243F68, 0xF00C1533, 0.85F, true);
+		Component name = title("Eldervale");
+		g.drawString(font, name, centerX - font.width(name) / 2, top + 5, TEXT_BRIGHT, true);
 	}
 
 	/** Square section tab (24x24) with its icon. state: 0 normal, 1 selected/hover, 2 disabled. icon: 0..7 (see RPG_ICONS). */
