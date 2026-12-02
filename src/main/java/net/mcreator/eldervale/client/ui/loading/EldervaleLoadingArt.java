@@ -41,7 +41,12 @@ public final class EldervaleLoadingArt {
         draw(g,false,"Loading resources",progress,EARLY_BRAND);
     }
     public static void world(GuiGraphics g,int progress){
-        draw(g,true,"Entering Eldervale",progress<0?-1F:progress/100F,EldervaleV2.BRAND);
+        g.pose().pushPose();
+        try {
+            g.pose().translate(0,0,500);
+            draw(g,true,"Entering Eldervale",progress<0?-1F:progress/100F,EldervaleV2.BRAND);
+            g.flush();
+        } finally { g.pose().popPose(); }
     }
     private static void draw(GuiGraphics g,boolean scene,String status,float progress,ResourceLocation brand){
         int w=g.guiWidth(),h=g.guiHeight();

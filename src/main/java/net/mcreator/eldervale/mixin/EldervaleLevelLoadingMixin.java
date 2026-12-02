@@ -14,8 +14,9 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(LevelLoadingScreen.class)
 public abstract class EldervaleLevelLoadingMixin {
     @Shadow @Final private StoringChunkProgressListener progressListener;
-    @Inject(method="render",at=@At("TAIL"),require=0)
+    @Inject(method="render",at=@At("HEAD"),cancellable=true,require=0)
     private void eldervale$draw(GuiGraphics g,int mouseX,int mouseY,float delta,CallbackInfo ci){
         EldervaleLoadingArt.world(g,progressListener.getProgress());
+        ci.cancel();
     }
 }

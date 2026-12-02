@@ -18,10 +18,15 @@ final class SplashPlate {
     private static final int W = 854, H = 480;
     private static final Color GOLD = new Color(155, 136, 98);
     private static final Color IVORY = new Color(230, 226, 215);
+    private final Font body;
     private final BufferedImage background;
     private final BufferedImage frame;
 
     SplashPlate(int width, int height) throws IOException {
+        try (var in = SplashPlate.class.getResourceAsStream("/eldervale-early/eldervale_body.ttf")) {
+            if (in == null) throw new IOException("Missing embedded loading font");
+            body = Font.createFont(Font.TRUETYPE_FONT, in);
+        } catch (java.awt.FontFormatException e) { throw new IOException(e); }
         background = new BufferedImage(width, height, BufferedImage.TYPE_INT_ARGB);
         frame = new BufferedImage(width, height, BufferedImage.TYPE_INT_ARGB);
         Graphics2D g = graphics(background);
@@ -54,7 +59,7 @@ final class SplashPlate {
                 if (brand == null) throw new IOException("Unreadable Eldervale brand");
                 g.drawImage(brand, 207, 27, 440, 309, null);
             }
-            g.setFont(new Font(Font.SERIF, Font.PLAIN, 25));
+            g.setFont(body.deriveFont(25f));
             g.setColor(IVORY);
             centered(g, "Initializing engine", 343);
             Path2D track = track();
@@ -85,7 +90,7 @@ final class SplashPlate {
                 int fill = Math.round(width * Math.min(progress, 1f));
                 if (fill > 0) g.fillRect(left,y,fill,h);
                 g.setColor(IVORY);
-                g.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 17));
+                g.setFont(body.deriveFont(17f));
                 g.drawString(Math.round(Math.min(progress, 1f)*100f)+"%", 659, 395);
             } else {
                 // A moving segment means FML has not supplied a measurable step count.
@@ -95,9 +100,10 @@ final class SplashPlate {
                 g.fillRect(x,y,span,h);
             }
             if (stage != null && !stage.isBlank()) {
-                g.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 13));
+                g.setFont(body.deriveFont(13f));
                 g.setColor(new Color(157, 177, 190));
                 String label = stage.replaceAll("[\\p{Cntrl}]", " ");
+                if (body.canDisplayUpTo(label) != -1) label = "Loading game resources";
                 FontMetrics metrics = g.getFontMetrics();
                 while (label.length() > 1 && metrics.stringWidth(label) > 620) label = label.substring(0,label.length()-1);
                 centered(g, label, 430);

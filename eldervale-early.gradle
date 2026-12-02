@@ -20,6 +20,8 @@ def earlyJar = tasks.register('eldervaleEarlyAgent', Jar) {
     from('src/main/resources/assets/eldervale/textures/gui/menu/brand_v2.png') {
         into 'eldervale-early'
     }
+    from('src/main/resources/assets/eldervale/font/eldervale_body.ttf') { into 'eldervale-early' }
+    from('src/main/resources/assets/eldervale/font/eldervale_body_LICENSE.txt') { into 'eldervale-early' }
     manifest {
         attributes('Premain-Class': 'net.mcreator.eldervale.bootstrap.EarlyDisplayAgent')
     }
