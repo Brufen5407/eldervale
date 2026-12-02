@@ -40,7 +40,9 @@ public class BerserkModeHud {
 
 	// ---- Settings (edit here) ----
 	private static final boolean ENABLED = true;
-	private static final int OFFSET_Y = 26;         // distance of the panel below the crosshair
+	private static final int OFFSET_X = 6;          // left margin, aligned with the party HUD
+	private static final int OFFSET_Y = 6;          // top margin (party rows start at y = 36)
+	private static final float HUD_SCALE = 0.70F;  // compact corner badge
 	private static final int W = 118;
 	private static final int H = 34;
 	private static final float FADE_IN = 0.30F;     // seconds
@@ -93,7 +95,7 @@ public class BerserkModeHud {
 
 		float sm = progress * progress * (3.0F - 2.0F * progress);
 		float scale = on ? 0.70F + 0.30F * easeOutBack(progress) : 0.88F + 0.12F * sm;
-		float sink = on ? 0.0F : (1.0F - sm) * 8.0F;
+		float sink = on ? 0.0F : (1.0F - sm) * 4.0F;
 		float a = sm;
 		int ai = (int) (255.0F * a);
 
@@ -103,13 +105,12 @@ public class BerserkModeHud {
 		float beat = UiKit.pulse(1.4F);                         // same heartbeat as BerserkModeFx
 		int accent = UiKit.lerpColor(ASH, CRIMSON, heat);
 
-		int cx = g.guiWidth() / 2;
-		int top = g.guiHeight() / 2 + OFFSET_Y;
-		top = Math.min(top, g.guiHeight() - 56 - H);            // never sink into the hotbar on small windows
-
+		// Anchor the compact panel above the party list, keeping the pop animation centred.
+		float cx = OFFSET_X + W * HUD_SCALE / 2.0F;
+		float cy = OFFSET_Y + H * HUD_SCALE / 2.0F + sink;
 		g.pose().pushPose();
-		g.pose().translate(cx, top + H / 2.0F + sink, 0.0F);
-		g.pose().scale(scale, scale, 1.0F);
+		g.pose().translate(cx, cy, 0.0F);
+		g.pose().scale(scale * HUD_SCALE, scale * HUD_SCALE, 1.0F);
 		g.pose().translate(-W / 2.0F, -H / 2.0F, 0.0F);
 
 		// ---- glow, heartbeat ----
