@@ -33,7 +33,7 @@ import net.mcreator.eldervale.stats.StatsConfig;
 
 /**
  * Eldervale RPG menu (key I, or from the pause menu).
- * Top: section tabs. Below: the selected section.
+ * Left: animated section rail. Right: selected section.
  * Functional: Character, Equipment (read-only view of the equipped vanilla slots), Inventory (read-only real item view; opens the vanilla inventory),
  * Skills, Status. Placeholders for now (no function): Quests, Map, Settings.
  * Every number is read from the existing systems (PlayerVariables, ClassProfile, ClientStatsState); nothing is simulated.
@@ -60,9 +60,9 @@ public class RpgMenuScreen extends Screen {
 	}
 
 	// ---- layout (logical units, the whole window is scaled) ----
-	private static final int PW = 520, PH = 282;
-	private static final int TAB_X = 16, TAB_Y = 32, TAB_W = 59, TAB_H = 24, TAB_GAP = 2;
-	private static final int CX = 14, CY = 60, CW = PW - 28, CH = 202;
+	private static final int PW = 630, PH = 306;
+	private static final int TAB_X = 14, TAB_Y = 32, TAB_W = 28, TAB_H = 28, TAB_GAP = 4;
+	private static final int CX = 122, CY = 32, CW = PW - CX - 14, CH = 248;
 
 	// ---- colours (muted; gold is for accents only) ----
 	private static final int RULE = 0xFF4A3E2A;
@@ -87,6 +87,8 @@ public class RpgMenuScreen extends Screen {
 
 	private final Screen parent;
 	private Tab tab;
+	private Tab previousTab;
+	private long selectedAt = 0L;
 	private final List<Hit> hits = new ArrayList<>();
 	private final long openedAt = System.nanoTime();
 	private float curScale = 1.0F;
@@ -176,6 +178,8 @@ public class RpgMenuScreen extends Screen {
 
 	private void select(Tab t) {
 		if (t != tab) {
+			previousTab = tab;
+			selectedAt = System.nanoTime();
 			tab = t;
 			PartyGfx.playUi(SoundEvents.UI_BUTTON_CLICK, 1.2F, 0.6F);
 		}
@@ -285,22 +289,23 @@ public class RpgMenuScreen extends Screen {
 	}
 
 	private void drawRail(GuiGraphics g) {
+		float p = Math.min(1.0F, (System.nanoTime() - selectedAt) / 180000000.0F);
+		float ease = 1.0F - (1.0F - p) * (1.0F - p) * (1.0F - p);
 		for (Tab t : Tab.values()) {
 			int i = t.ordinal();
-			int x = TAB_X + i * (TAB_W + TAB_GAP), y = TAB_Y;
+			int x = TAB_X, y = TAB_Y + i * (TAB_H + TAB_GAP);
 			boolean sel = t == tab;
-			boolean hov = in(mpx, mpy, x, y, TAB_W, TAB_H);
-			hits.add(new Hit(x, y, TAB_W, TAB_H, () -> select(t)));
+			float expansion = sel ? ease : t == previousTab ? 1.0F - ease : 0.0F;
+			int w = TAB_W + Math.round(72 * expansion);
+			boolean hov = in(mpx, mpy, x, y, w, TAB_H);
+			hits.add(new Hit(x, y, w, TAB_H, () -> select(t)));
 			int state = sel || hov ? 1 : (t.placeholder() ? 2 : 0);
 			if (sel || hov)
-				UiKit.glowRect(g, x, y, TAB_W, TAB_H, UiKit.CYAN, sel ? 0.20F : 0.13F, 2);
-			UiKit.nineSlice(g, UiKit.BUTTON, x, y, TAB_W, TAB_H, 0, state * 20, 48, 20, 48, 60, 6);
-			g.blit(UiKit.RPG_ICONS, x + 5, y + 6, 12, 12, i * 16.0F, state == 1 ? 16.0F : 0.0F, 16, 16, 128, 32);
-			g.pose().pushPose();
-			g.pose().translate(x + 20, y + 9, 0.0F);
-			g.pose().scale(0.80F, 0.80F, 1.0F);
-			g.drawString(this.font, t.label, 0, 0, state == 2 ? DIM : WHITE, false);
-			g.pose().popPose();
+				UiKit.glowRect(g, x, y, w, TAB_H, UiKit.CYAN, sel ? 0.20F : 0.13F, 2);
+			UiKit.nineSlice(g, UiKit.BUTTON, x, y, w, TAB_H, 0, state * 20, 48, 20, 48, 60, 6);
+			g.blit(UiKit.RPG_ICONS, x + 6, y + 6, 16, 16, i * 16.0F, state == 1 ? 16.0F : 0.0F, 16, 16, 128, 32);
+			if (w >= 32 + this.font.width(t.label))
+				g.drawString(this.font, t.label, x + 29, y + 10, state == 2 ? DIM : WHITE, false);
 			if (hov)
 				tooltip = Component.literal(t.label + (t.placeholder() ? " (coming soon)" : ""));
 		}
