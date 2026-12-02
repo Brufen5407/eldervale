@@ -24,6 +24,7 @@ import com.mojang.blaze3d.systems.RenderSystem;
 import net.mcreator.eldervale.client.party.PartyGfx;
 import net.mcreator.eldervale.client.stats.AttributesScreen;
 import net.mcreator.eldervale.client.ui.kit.UiKit;
+import net.mcreator.eldervale.client.ui.kit.EldervaleV2;
 import net.mcreator.eldervale.network.EldervaleModVariables;
 import net.mcreator.eldervale.stats.AttributeSpendPayload;
 import net.mcreator.eldervale.stats.ClassProfile;
@@ -221,11 +222,11 @@ public class RpgMenuScreen extends Screen {
 		g.pose().scale(curScale, curScale, 1.0F);
 		g.pose().translate(-PW / 2.0F, -PH / 2.0F, 0.0F);
 
-		UiKit.glassPanel(g, 0, 0, PW, PH, accent & 0xFFFFFF);
+		if (approvedSkin()) EldervaleV2.panel(g, 0, 0, PW, PH); else UiKit.glassPanel(g, 0, 0, PW, PH, accent & 0xFFFFFF);
 		drawHeader(g, player, vars, accent);
 		drawRail(g);
 
-		UiKit.insetBox(g, CX, CY, CW, CH);
+		if(approvedSkin()) EldervaleV2.inset(g,CX,CY,CW,CH); else UiKit.insetBox(g, CX, CY, CW, CH);
 		g.drawString(this.font, UiKit.title(tab.label), CX + 8, CY + 8, UiKit.TEXT_HOVER, true);
 		UiKit.divider(g, CX + 8, CX + CW - 8, CY + 22, UiKit.GOLD & 0xFFFFFF);
 
@@ -288,6 +289,8 @@ public class RpgMenuScreen extends Screen {
 			tooltip = Component.literal("Close");
 	}
 
+	private boolean approvedSkin(){return tab==Tab.STATUS || tab==Tab.SETTINGS;}
+
 	private void drawRail(GuiGraphics g) {
 		float p = Math.min(1.0F, (System.nanoTime() - selectedAt) / 180000000.0F);
 		float ease = 1.0F - (1.0F - p) * (1.0F - p) * (1.0F - p);
@@ -300,12 +303,14 @@ public class RpgMenuScreen extends Screen {
 			boolean hov = in(mpx, mpy, x, y, w, TAB_H);
 			hits.add(new Hit(x, y, w, TAB_H, () -> select(t)));
 			int state = sel || hov ? 1 : (t.placeholder() ? 2 : 0);
-			if (sel || hov)
-				UiKit.glowRect(g, x, y, w, TAB_H, UiKit.CYAN, sel ? 0.20F : 0.13F, 2);
-			UiKit.nineSlice(g, UiKit.BUTTON, x, y, w, TAB_H, 0, state * 20, 48, 20, 48, 60, 6);
+			if (approvedSkin()) EldervaleV2.button(g,x,y,w,TAB_H,sel,hov,true,false);
+            else {
+                if(sel||hov) UiKit.glowRect(g,x,y,w,TAB_H,UiKit.CYAN,sel?0.20F:0.13F,2);
+                UiKit.nineSlice(g,UiKit.BUTTON,x,y,w,TAB_H,0,state*20,48,20,48,60,6);
+            }
 			g.blit(UiKit.RPG_ICONS, x + 6, y + 6, 16, 16, i * 16.0F, state == 1 ? 16.0F : 0.0F, 16, 16, 128, 32);
 			if (w >= 32 + this.font.width(t.label))
-				g.drawString(this.font, t.label, x + 29, y + 10, state == 2 ? DIM : WHITE, false);
+				g.drawString(this.font, approvedSkin()?EldervaleV2.body(t.label):Component.literal(t.label), x + 29, y + 10, state == 2 ? DIM : WHITE, false);
 			if (hov)
 				tooltip = Component.literal(t.label + (t.placeholder() ? " (coming soon)" : ""));
 		}
@@ -593,23 +598,27 @@ public class RpgMenuScreen extends Screen {
 			return;
 		}
 		int free = (int) Math.floor(v.STAT_POINT);
-		int lw = 150;
+		int lw = (iw - 12) / 2;
+		EldervaleV2.inset(g,ix,iy,lw,ih);
+		EldervaleV2.inset(g,ix+lw+12,iy,iw-lw-12,ih);
+		ix += 8; lw -= 16; iy += 7; ih -= 14; iw -= 16;
 
-		g.drawString(this.font, "ATTRIBUTES", ix, iy, DIM, false);
-		String f = free + " free";
+		g.drawString(this.font, UiKit.title("Attributes"), ix, iy, EldervaleV2.GOLD, false);
+		String f = free + " available";
 		g.drawString(this.font, f, ix + lw - this.font.width(f), iy, free > 0 ? UiKit.TEXT_HOVER : DIM, false);
 		StatAttribute[] attrs = StatAttribute.values();
 		for (int i = 0; i < attrs.length; i++) {
 			StatAttribute a = attrs[i];
-			int y = iy + 14 + i * 16;
+			int y = iy + 17 + i * 24;
 			int pts = ClientStatsState.get(a);
 			double mult = profile.multiplier(a);
 			boolean main = mult >= 1.25;
-			g.fill(ix, y - 1, ix + 2, y + 10, main ? PartyGfx.classColor(v.PLAYER_CLASS) : 0xFF4A4452);
-			g.drawString(this.font, ATTR_NAMES[a.ordinal()], ix + 8, y, WHITE, false);
-			g.drawString(this.font, "x" + RpgFormat.num(mult, 2, 1), ix + 84, y, main ? PartyGfx.classColor(v.PLAYER_CLASS) : DIM, false);
+			EldervaleV2.row(g,ix,y-3,lw,20,false);
+			EldervaleV2.attributeIcon(g,i,ix+5,y,13);
+			g.drawString(this.font, EldervaleV2.body(ATTR_NAMES[a.ordinal()]), ix + 23, y+1, WHITE, false);
+			g.drawString(this.font, "x" + RpgFormat.num(mult, 2, 1), ix + lw - 52, y+1, main ? PartyGfx.classColor(v.PLAYER_CLASS) : DIM, false);
 			String p = pts >= StatsConfig.MAX_POINTS_PER_ATTRIBUTE ? "MAX" : String.valueOf(pts);
-			g.drawString(this.font, p, ix + lw - this.font.width(p), y, pts > 0 ? GOOD : DIM, false);
+			g.drawString(this.font, p, ix + lw - 6 - this.font.width(p), y+1, pts > 0 ? GOOD : DIM, false);
 		}
 
 		int bw = lw, bh = 22, bx = ix, by = iy + ih - bh - 2;
@@ -619,23 +628,22 @@ public class RpgMenuScreen extends Screen {
 		};
 		hits.add(new Hit(bx, by, bw, bh, open));
 		boolean hov = in(mpx, mpy, bx, by, bw, bh);
-		if (hov)
-			UiKit.glowRect(g, bx, by, bw, bh, UiKit.LAVENDER & 0xFFFFFF, 0.30F, 2);
-		UiKit.nineSlice(g, UiKit.BUTTON, bx, by, bw, bh, 0, hov ? 20 : 0, 48, 20, 48, 60, 6);
-		Component label = UiKit.title("Spend points");
+		EldervaleV2.button(g,bx,by,bw,bh,true,hov,true,false);
+		Component label = UiKit.title("Spend Points");
 		g.drawString(this.font, label, bx + (bw - this.font.width(label)) / 2, by + 7, hov ? UiKit.TEXT_HOVER : UiKit.TEXT, true);
 
 		// stats: base -> current (+ bonus from attributes / equipment)
-		int rx = ix + lw + 24, rw = iw - lw - 24;
-		g.drawString(this.font, "STATS", rx, iy, DIM, false);
+		int rx = ix + lw + 28, rw = iw - lw - 28;
+		g.drawString(this.font, UiKit.title("Stats"), rx, iy, EldervaleV2.GOLD, false);
 		double[] base = {profile.hp(), profile.def() * 100.0, profile.attSpeed(), profile.att(), profile.mana(), profile.manaRegen(), profile.speed(), StatsConfig.BASE_CRIT_CHANCE, StatsConfig.BASE_CRIT_DAMAGE / 100.0};
 		double[] cur = {v.HEALT_MAX, v.DEFENCE * 100.0, v.ATTACK_SPEED, v.ATTACK, v.MANA_MAX, v.MANA_REGEN, v.SPEED, v.CRITICAL_CHANCE, v.CRITICAL_DAMAGE / 100.0};
 		int[] dec = {1, 1, 2, 2, 1, 1, 3, 1, 2};
 		int[] minDec = {0, 0, 1, 1, 0, 0, 2, 1, 2};
 		for (int i = 0; i < 9; i++) {
-			int y = iy + 14 + i * 14;
+			int y = iy + 17 + i * 20;
 			String value = (i == 8 ? "x" : "") + RpgFormat.num(cur[i], dec[i], minDec[i]) + (i == 5 ? "/s" : i == 7 ? "%" : "");
-			g.drawString(this.font, STAT_LABELS[i], rx, y, DIM, false);
+			g.fill(rx,y+13,rx+rw,y+14,0x60455c68);
+			g.drawString(this.font, EldervaleV2.body(STAT_LABELS[i]), rx, y, EldervaleV2.MUTED, false);
 			int right = rx + rw;
 			g.drawString(this.font, value, right - this.font.width(value), y, WHITE, false);
 			double bonus = cur[i] - base[i];
@@ -651,6 +659,14 @@ public class RpgMenuScreen extends Screen {
 	// ---------------------------------------------------------------
 	private void drawPlaceholder(GuiGraphics g, Tab t, int ix, int iy, int iw, int ih) {
 		int cx = ix + iw / 2, cy = iy + ih / 2 - 16;
+        if(t==Tab.SETTINGS){
+            int size=Math.min(112,ih*55/100);
+            EldervaleV2.texture(g,EldervaleV2.LOCK,cx-size/2,cy-size/2-13,size,size,256,256);
+            EldervaleV2.heading(g,this.font,"Settings",cx,cy+size/2-4,1.3F,EldervaleV2.IVORY);
+            UiKit.divider(g,cx-45,cx+45,cy+size/2+13,EldervaleV2.GOLD);
+            EldervaleV2.heading(g,this.font,"Coming soon",cx,cy+size/2+22,0.9F,EldervaleV2.MUTED);
+            return;
+        }
 		g.pose().pushPose();
 		g.pose().translate(cx - 24, cy - 40, 0.0F);
 		g.pose().scale(3.0F, 3.0F, 1.0F);

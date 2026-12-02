@@ -11,6 +11,8 @@ credits="Created using mod maker MCreator - https://mcreator.net/about"
 authors="MCreator"
 
 # Start of user code block mod configuration
+[[mixins]]
+config="eldervale.loading.mixins.json"
 # End of user code block mod configuration
 
 [[dependencies.eldervale]]

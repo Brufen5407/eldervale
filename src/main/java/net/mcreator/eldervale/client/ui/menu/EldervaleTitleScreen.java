@@ -21,6 +21,7 @@ import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.SharedConstants;
 
 import net.mcreator.eldervale.client.ui.kit.UiKit;
+import net.mcreator.eldervale.client.ui.kit.EldervaleV2;
 import net.mcreator.eldervale.client.ui.kit.EldervaleButton;
 
 import com.mojang.blaze3d.systems.RenderSystem;
@@ -42,8 +43,8 @@ public class EldervaleTitleScreen extends Screen {
 	/** Set to false to get the vanilla title screen back without removing any code. */
 	private static final boolean ENABLED = true;
 
-	private static final net.minecraft.resources.ResourceLocation LOGO = UiKit.tex("logo_glass");
-	private static final int LOGO_W = 164, LOGO_H = 48;
+	private static final net.minecraft.resources.ResourceLocation LOGO = EldervaleV2.BRAND;
+	private static final int LOGO_W = 512, LOGO_H = 360;
 	private static final int BTN_W = 156, BTN_H = 22, BTN_GAP = 5;
 	private static final String TAGLINE = "YOUR DESTINY. YOUR CLASS. YOUR LEGEND.";
 
@@ -65,7 +66,7 @@ public class EldervaleTitleScreen extends Screen {
 	private final List<EldervaleButton> mainButtons = new ArrayList<>();
 	private final List<EldervaleButton> iconButtons = new ArrayList<>();
 	private float logoScale = 2.0F;
-	private int logoX, logoY, tagY;
+	private int logoX, logoY, panelW;
 
 	public EldervaleTitleScreen() {
 		super(Component.translatable("narrator.screen.title"));
@@ -107,7 +108,7 @@ public class EldervaleTitleScreen extends Screen {
 		mainButtons.add(main("menu.options", opt, null));
 		mainButtons.add(main("menu.quit", quit, () -> this.minecraft.stop()));
 		for (int i = 0; i < mainButtons.size(); i++)
-			mainButtons.get(i).leadingIcon(i).accent(i == 3 ? UiKit.MAGENTA : i == 1 ? UiKit.LAVENDER : UiKit.CYAN);
+			mainButtons.get(i).leadingIcon(i).reviewStyle(i == 0);
 
 		iconButtons.add(icon(lang, "options.language", 0));
 		iconButtons.add(icon(acc, "options.accessibility.title", 1));
@@ -144,31 +145,24 @@ public class EldervaleTitleScreen extends Screen {
 			return null;
 		EldervaleButton b = EldervaleButton.icon(0, 0, 20, target.getMessage(), iconIndex, btn -> target.onPress());
 		b.active = target.active;
+		b.reviewStyle(false);
 		return b;
 	}
 
 	private void layout() {
-		iconButtons.removeIf(java.util.Objects::isNull);
-		int stack = mainButtons.size() * BTN_H + Math.max(0, mainButtons.size() - 1) * BTN_GAP;
-		int tagGap = 2, tagH = 8, belowTag = 10;
-		float fitW = this.width * 0.47F / LOGO_W;
-		float fitH = (this.height - stack - tagGap - tagH - belowTag - 36.0F) / LOGO_H;
-		this.logoScale = Math.max(0.35F, Math.min(3.0F, Math.min(fitW, fitH)));
-		int blockH = Math.round(LOGO_H * logoScale) + tagGap + tagH + belowTag + stack;
-		int top = Math.max(5, (this.height - blockH - 20) / 2);
-		this.logoX = Math.round((this.width - LOGO_W * logoScale) / 2.0F);
-		this.logoY = top;
-		this.tagY = top + Math.round(LOGO_H * logoScale) + tagGap;
-		int bx = (this.width - BTN_W) / 2;
-		int by = tagY + tagH + belowTag;
-		for (int i = 0; i < mainButtons.size(); i++)
-			mainButtons.get(i).setPosition(bx, by + i * (BTN_H + BTN_GAP));
-		int ix = 8, iy = this.height - 28;
-		for (EldervaleButton b : iconButtons) {
-			b.setPosition(ix, iy);
-			ix += 24;
-		}
-	}
+        iconButtons.removeIf(java.util.Objects::isNull);
+        int stack=mainButtons.size()*BTN_H+Math.max(0,mainButtons.size()-1)*BTN_GAP;
+        panelW=Math.min(this.width-8, Math.max(BTN_W+32, Math.round(this.width*0.34F)));
+        logoScale=Math.max(0.06F, Math.min((panelW-20F)/LOGO_W,(this.height-stack-62F)/LOGO_H));
+        int logoH=Math.round(LOGO_H*logoScale);
+        int block=logoH+8+stack;
+        logoY=Math.max(7,(this.height-28-block)/2);
+        logoX=Math.round((panelW-LOGO_W*logoScale)/2F);
+        int bx=(panelW-BTN_W)/2;
+        for(int i=0;i<mainButtons.size();i++) mainButtons.get(i).setPosition(bx,logoY+logoH+8+i*(BTN_H+BTN_GAP));
+        int ix=(panelW-(iconButtons.size()*20+Math.max(0,iconButtons.size()-1)*5))/2;
+        for(EldervaleButton b:iconButtons){b.setPosition(ix,this.height-27);ix+=25;}
+    }
 
 	// ---------------------------------------------------------------
 	//  Rendering
@@ -186,64 +180,23 @@ public class EldervaleTitleScreen extends Screen {
 
 	@Override
 	public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-		float t = playIntro ? (System.nanoTime() - introStart) / 1.0E9F : 99.0F;
-
-		background.render(g, this.width, this.height, mouseX, true);
-
-		// darker base at the bottom so the footer and the icon buttons stay readable
-		g.fillGradient(0, this.height - 44, this.width, this.height, 0x00000000, 0x90060410);
-
-		// The concept keeps the landscape unobstructed; only individual controls have ornate frames.
-
-		for (int i = 0; i < mainButtons.size(); i++)
-			mainButtons.get(i).setAlpha(ease((t - 0.75F - i * 0.12F) / 0.45F));
-		for (EldervaleButton b : iconButtons)
-			b.setAlpha(ease((t - 1.3F) / 0.5F));
-
-		super.render(g, mouseX, mouseY, partialTick);
-
-		// logo glow (slow breathing), drawn behind the logo
-		float logoA = ease((t - 0.35F) / 0.8F);
-		float breath = UiKit.pulse(0.18F);
-		int lcx = this.width / 2;
-		int lcy = logoY + Math.round(LOGO_H * logoScale / 2);
-		UiKit.radialGlow(g, lcx, lcy, (int) (LOGO_W * logoScale * 0.85F), (int) (LOGO_H * logoScale * 1.35F), UiKit.VIOLET, (0.11F + 0.06F * breath) * logoA, 6);
-		UiKit.radialGlow(g, lcx, lcy, (int) (LOGO_W * logoScale * 0.55F), (int) (LOGO_H * logoScale * 0.85F), UiKit.CYAN, (0.07F + 0.04F * (1.0F - breath)) * logoA, 5);
-
-		// logo (image and identity unchanged)
-		float dy = (1.0F - logoA) * -6.0F;
-		RenderSystem.enableBlend();
-		RenderSystem.defaultBlendFunc();
-		RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, logoA);
-		g.pose().pushPose();
-		g.pose().translate(logoX, logoY + dy, 0.0F);
-		g.pose().scale(logoScale, logoScale, 1.0F);
-		g.blit(LOGO, 0, 0, 0.0F, 0.0F, LOGO_W, LOGO_H, LOGO_W, LOGO_H);
-		g.pose().popPose();
-		RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, 1.0F);
-
-		// tagline: gold -> cyan gradient, with an ornamental divider below
-		float tagA = ease((t - 0.8F) / 0.6F);
-		if (tagA > 0.02F) {
-			UiKit.drawSpacedGradient(g, this.font, TAGLINE, this.width / 2, tagY, UiKit.GOLD_LIGHT, UiKit.CYAN, 1, tagA, true);
-			// The crystal wordmark already supplies the decorative divider.
-		}
-
-		// footer (vanilla font, small and quiet)
-		float footA = ease((t - 1.3F) / 0.5F);
-		if (footA > 0.02F) {
-			String version = "Eldervale  -  Minecraft " + SharedConstants.getCurrentVersion().getName();
-			Component credits = Component.translatable("title.credits");
-			int c = UiKit.withAlpha(UiKit.TEXT_DIM, footA);
-			g.drawString(this.font, version, this.width - this.font.width(version) - 6, this.height - 22, c, true);
-			g.drawString(this.font, credits, this.width - this.font.width(credits) - 6, this.height - 11, c, true);
-		}
-
-		// intro fade from black
-		if (playIntro) {
-			float fade = 1.0F - ease(t / 0.9F);
-			if (fade > 0.004F)
-				g.fill(0, 0, this.width, this.height, ((int) (fade * 255.0F) << 24));
-		}
-	}
+        float t=playIntro?(System.nanoTime()-introStart)/1.0E9F:99F;
+        background.render(g,this.width,this.height,mouseX,false);
+        // Full-height left glass plate; the village and skyline remain visible on the right.
+        g.fillGradient(0,0,panelW,this.height,0xf0172938,0xf4081521);
+        EldervaleV2.outline(g,5,5,panelW-10,this.height-10,0x997d6b4d);
+        UiKit.gradientH(g,panelW,0,Math.min(18,this.width-panelW),this.height,0x60101b22,0x00000000);
+        for(int i=0;i<mainButtons.size();i++)mainButtons.get(i).setAlpha(ease((t-0.4F-i*0.08F)/0.38F));
+        for(EldervaleButton b:iconButtons)b.setAlpha(ease((t-0.8F)/0.5F));
+        super.render(g,mouseX,mouseY,partialTick);
+        float a=ease((t-0.12F)/0.6F);
+        RenderSystem.enableBlend();RenderSystem.defaultBlendFunc();
+        RenderSystem.setShaderColor(1F,1F,1F,a);
+        EldervaleV2.texture(g,LOGO,logoX,logoY,Math.round(LOGO_W*logoScale),Math.round(LOGO_H*logoScale),LOGO_W,LOGO_H);
+        RenderSystem.setShaderColor(1F,1F,1F,1F);
+        String version="Eldervale  |  "+SharedConstants.getCurrentVersion().getName();
+        int col=UiKit.withAlpha(EldervaleV2.MUTED,ease((t-0.9F)/0.4F));
+        g.drawString(this.font,EldervaleV2.body(version),this.width-this.font.width(EldervaleV2.body(version))-7,this.height-13,col,true);
+        if(playIntro){float fade=1F-ease(t/0.55F);if(fade>0.004F)g.fill(0,0,this.width,this.height,((int)(fade*255F)<<24));}
+    }
 }

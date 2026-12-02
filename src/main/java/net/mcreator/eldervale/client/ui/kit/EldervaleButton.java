@@ -19,6 +19,7 @@ public class EldervaleButton extends Button {
 
 	private static final int TEXT_Y_OFFSET = 0; // tweak if the Cinzel baseline looks off by a pixel
 
+	private boolean reviewSkin = false, reviewPrimary = false;
 	private int leadingIcon = -1; // optional decorative icon on a text button
 	private final int iconIndex; // -1 = text button
 	private int accentRgb = UiKit.LAVENDER & 0xFFFFFF; // colour of the hover glow (Phase 4: lets a screen tint a button, e.g. red for Quit / Delete)
@@ -54,8 +55,28 @@ public class EldervaleButton extends Button {
 		return this;
 	}
 
-	@Override
-	public void renderWidget(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+    /** New skin is explicitly enabled only for screens approved in the second review. */
+    public EldervaleButton reviewStyle(boolean primary){this.reviewSkin=true;this.reviewPrimary=primary;return this;}
+    private void renderReview(GuiGraphics g) {
+        boolean hover=this.active&&this.isHoveredOrFocused();
+        EldervaleV2.button(g,getX(),getY(),this.width,this.height,reviewPrimary,hover,this.active,false,this.alpha);
+        RenderSystem.enableBlend();RenderSystem.defaultBlendFunc();
+        RenderSystem.setShaderColor(1F,1F,1F,this.active?this.alpha:this.alpha*0.5F);
+        if(iconIndex>=0)g.blit(UiKit.ICONS,getX()+(this.width-16)/2,getY()+(this.height-16)/2,iconIndex*16F,hover?16F:0F,16,16,48,32);
+        else if(leadingIcon>=0)g.blit(UiKit.MAIN_ICONS,getX()+8,getY()+(this.height-16)/2,leadingIcon*16F,0F,16,16,64,16);
+        RenderSystem.setShaderColor(1F,1F,1F,1F);
+        if(iconIndex<0){
+            Font f=Minecraft.getInstance().font;
+            Component label=getMessage();
+            int left=leadingIcon>=0?26:0;
+            int x=getX()+left+(this.width-left-f.width(label))/2;
+            g.drawString(f,label,x,getY()+(this.height-9)/2,UiKit.withAlpha(this.active?EldervaleV2.IVORY:EldervaleV2.MUTED,this.alpha),false);
+        }
+    }
+
+    @Override
+    public void renderWidget(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+		if(reviewSkin){renderReview(g);return;}
 		long now = System.nanoTime();
 		float dt = lastNanos == 0L ? 0.016F : Math.min(0.1F, (now - lastNanos) / 1.0E9F);
 		lastNanos = now;

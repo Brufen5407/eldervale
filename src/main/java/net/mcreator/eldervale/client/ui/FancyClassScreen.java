@@ -33,6 +33,7 @@ import net.mcreator.eldervale.world.inventory.ClassselectionMenu;
 import net.mcreator.eldervale.network.EldervaleModVariables;
 import net.mcreator.eldervale.network.ClassselectionButtonMessage;
 import net.mcreator.eldervale.client.ui.kit.UiKit;
+import net.mcreator.eldervale.client.ui.kit.EldervaleV2;
 import net.mcreator.eldervale.client.ui.rpg.ClassCatalog;
 import net.mcreator.eldervale.stats.ClassProfile;
 import net.mcreator.eldervale.client.gui.ClassselectionScreen;
@@ -106,8 +107,8 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 	// ---------------------------------------------------------------
 	//  Colors and layout (logical units; the whole panel is scaled)
 	// ---------------------------------------------------------------
-	private static final int PW = 440;
-	private static final int PH = 240;
+	private static final int PW = 600;
+	private static final int PH = 306;
 
 	private static final int FRAME_DARK = 0xFF0B0810;
 	private static final int GOLD_LIGHT = 0xFFF2D27A;
@@ -119,9 +120,9 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 	private static final int BLACK = 0xFF000000;
 
 	// buttons: x, y, width, height in logical units (single source of truth for drawing and clicking)
-	private static final int[] BTN_PREV = {14, 186, 22, 18};
-	private static final int[] BTN_NEXT = {116, 186, 22, 18};
-	private static final int[] BTN_CONFIRM = {140, 210, 160, 22};
+	private static final int[] BTN_PREV = {14, 269, 22, 22};
+	private static final int[] BTN_NEXT = {118, 269, 22, 22};
+	private static final int[] BTN_CONFIRM = {330, 269, 256, 22};
 
 	// ---------------------------------------------------------------
 	//  Replaces the old MCreator screen when it opens
@@ -149,6 +150,7 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 	private boolean curInit = false;
 	private long lastNanos = 0L;
 	private int lastHover = -1;
+	private ClassCatalog.Skill hoveredSkill;
 	private boolean openSoundPlayed = false;
 	private final List<ClassButton> buttons = new ArrayList<>();
 
@@ -175,6 +177,9 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 		buttons.add(new ClassButton(0, BTN_PREV, ox, oy, s, Component.literal("Previous class")));
 		buttons.add(new ClassButton(1, BTN_NEXT, ox, oy, s, Component.literal("Next class")));
 		buttons.add(new ClassButton(2, BTN_CONFIRM, ox, oy, s, Component.literal("Select class")));
+        for(int i=0;i<CLASSES.length;i++)
+            buttons.add(new ClassButton(3+i,new int[]{14,38+i*25,126,22},ox,oy,s,Component.literal(CLASSES[i].name())));
+        buttons.add(new ClassButton(12,new int[]{PW-27,7,18,18},ox,oy,s,Component.literal("Close")));
 		for (ClassButton b : buttons)
 			this.addWidget(b);
 	}
@@ -248,8 +253,19 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 		ClassselectionButtonMessage.handleButtonAction(player, id, menuX, menuY, menuZ);
 	}
 
-	// ---------------------------------------------------------------
-	//  The three buttons
+	/** Jump using the existing bounded previous/next actions; no new class selection protocol. */
+    private void selectPage(int target) {
+        int start=readPage();
+        if(target==start)return;
+        int id=target>start?NEXT_ID:PREV_ID;
+        for(int i=0;i<Math.abs(target-start);i++){
+            PacketDistributor.sendToServer(new ClassselectionButtonMessage(id,menuX,menuY,menuZ));
+            ClassselectionButtonMessage.handleButtonAction(player,id,menuX,menuY,menuZ);
+        }
+        playUi(SoundEvents.UI_BUTTON_CLICK,1.1F,0.7F);
+    }
+    // ---------------------------------------------------------------
+    //  Class widgets
 	// ---------------------------------------------------------------
 	/**
 	 * Real widget. Its screen rectangle is the logical rectangle times the panel scale; renderWidget draws it back in
@@ -269,8 +285,10 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 
 		@Override
 		public void onClick(double mouseX, double mouseY) {
-			press(which);
-		}
+			if(which==12){if(minecraft!=null&&minecraft.player!=null)minecraft.player.closeContainer();}
+            else if(which>=3)selectPage(which-3);
+            else press(which);
+        }
 
 		@Override
 		public void playDownSound(SoundManager handler) {
@@ -283,30 +301,30 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 		}
 
 		@Override
-		protected void renderWidget(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-			boolean hov = this.isHoveredOrFocused();
-			Cls c = CLASSES[Math.max(0, page)];
-			float k = (float) this.width / (float) lw;
-			g.pose().pushPose();
-			g.pose().translate((float) getX(), (float) getY(), 0.0F);
-			g.pose().scale(k, k, 1.0F);
-			RenderSystem.enableBlend();
-			RenderSystem.defaultBlendFunc();
-
-			if (which == 2) {
-				if (hov)
-					UiKit.glowRect(g, 0, 0, lw, lh, c.color() & 0xFFFFFF, 0.40F, 3);
-				UiKit.banner(g, lw / 2, 0, lw, lh, argb(shade(c.color(), hov ? 1.0F : 0.8F), 0xFF), argb(shade(c.color(), hov ? 0.55F : 0.4F), 0xFF), 0.35F, false);
-				g.fill(4, 2, lw - 4, 3, 0x55FFFFFF);
-				outlinedC(g, "SELECT " + c.name(), lw / 2.0F, (lh - 9 * 0.95F) / 2.0F, 0.95F, WHITE, BLACK);
-			} else {
-				if (hov)
-					UiKit.glowRect(g, 0, 0, lw, lh, UiKit.LAVENDER & 0xFFFFFF, 0.30F, 2);
-				UiKit.nineSlice(g, UiKit.BUTTON, 0, 0, lw, lh, 0, hov ? 20 : 0, 48, 20, 48, 60, 6);
-				arrowGlyph(g, lw / 2, lh / 2, which == 0, hov ? WHITE : GOLD_LIGHT);
-			}
-			g.pose().popPose();
-		}
+		protected void renderWidget(GuiGraphics g,int mouseX,int mouseY,float partialTick) {
+            boolean hov=this.isHoveredOrFocused();
+            Cls c=CLASSES[Math.max(0,page)];
+            float k=(float)this.width/lw;
+            g.pose().pushPose();g.pose().translate(getX(),getY(),0);g.pose().scale(k,k,1);
+            if(which==2){
+                EldervaleV2.button(g,0,0,lw,lh,true,hov,true,false);
+                EldervaleV2.heading(g,font,"Select "+c.name(),lw/2,(lh-9)/2,1.0F,EldervaleV2.IVORY);
+            }else if(which==12){
+                EldervaleV2.button(g,0,0,lw,lh,false,hov,true,false);
+                EldervaleV2.outlinedC(g,"×",lw/2F,5,1F,EldervaleV2.IVORY,0);
+            }else if(which>=3){
+                int idx=which-3;
+                EldervaleV2.button(g,0,0,lw,lh,idx==page,hov,true,false);
+                EldervaleV2.texture(g,ICONS[idx],5,2,13,18,80,107);
+                String label=CLASSES[idx].name();
+                String name=label.substring(0,1)+label.substring(1).toLowerCase(Locale.ROOT);
+                g.drawString(font,EldervaleV2.body(name),24,7,idx==page?EldervaleV2.IVORY:EldervaleV2.MUTED,false);
+            }else{
+                EldervaleV2.button(g,0,0,lw,lh,false,hov,true,false);
+                arrowGlyph(g,lw/2,lh/2,which==0,hov?EldervaleV2.IVORY:EldervaleV2.GOLD);
+            }
+            g.pose().popPose();
+        }
 	}
 
 	private void arrowGlyph(GuiGraphics g, int cx, int cy, boolean left, int col) {
@@ -323,11 +341,9 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 	//  Rendering
 	// ---------------------------------------------------------------
 	private float panelScale() {
-		float fit = Math.min((this.width - 16.0F) / PW, (this.height - 16.0F) / PH);
-		if (fit >= 1.0F)
-			return Math.min((float) Math.floor(fit), 3.0F);
-		return Math.max(0.4F, fit);
-	}
+        float fit=Math.min((this.width-16F)/PW,(this.height-16F)/PH);
+        return Math.max(0.1F,Math.min(3F,fit*0.96F));
+    }
 
 	private int readPage() {
 		try {
@@ -392,7 +408,7 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 		drawPanel(g);
 		drawLeft(g);
 		drawStats(g);
-		drawSkills(g);
+		drawSkills(g,(mouseX-ox)/s,(mouseY-oy)/s);
 		drawDots(g);
 
 		g.pose().popPose();
@@ -400,6 +416,7 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 		// widgets are drawn in screen space (they scale themselves)
 		for (ClassButton b : buttons)
 			b.render(g, mouseX, mouseY, partialTick);
+		if(hoveredSkill!=null)g.renderTooltip(this.font,EldervaleV2.body(hoveredSkill.desc()),mouseX,mouseY);
 
 		// soft chime when the mouse moves onto a button
 		int hover = -1;
@@ -421,20 +438,13 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 	}
 
 	private void drawPanel(GuiGraphics g) {
-		int c = CLASSES[page].color();
-
-		// glow in the colour of the class, then the frame
-		UiKit.glassPanel(g, 0, 0, PW, PH, c & 0xFFFFFF);
-
-		// pointed title banner
-		UiKit.banner(g, PW / 2, 4, 220, 20, 0xF0243A69, 0xF00B1635, 0.9F, false);
-		outlinedC(g, UiKit.title("CHOOSE YOUR CLASS"), PW / 2.0F, 10, 1.1F, GOLD_LIGHT, BLACK);
-
-		// column boxes
-		box(g, 12, 32, 140, 206);
-		box(g, 148, 32, 248, 206);
-		box(g, 254, 32, 430, 206);
-	}
+        EldervaleV2.panel(g,0,0,PW,PH);
+        EldervaleV2.heading(g,this.font,"Choose Your Class",PW/2,10,1.5F,EldervaleV2.IVORY);
+        UiKit.divider(g,16,PW-16,29,EldervaleV2.GOLD);
+        EldervaleV2.inset(g,148,38,172,226);
+        EldervaleV2.inset(g,330,38,256,98);
+        EldervaleV2.inset(g,330,143,256,121);
+    }
 
 	private void box(GuiGraphics g, int x1, int y1, int x2, int y2) {
 		g.fillGradient(x1, y1, x2, y2, 0x302C4A70, 0x500B182E);
@@ -444,93 +454,48 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 	}
 
 	private void drawLeft(GuiGraphics g) {
-		Cls c = CLASSES[page];
-		float ease = 1.0F - (float) Math.pow(1.0F - anim, 3.0);
-
-		// spotlight behind the character
-		UiKit.radialGlow(g, 76, 100, 60, 64, c.color() & 0xFFFFFF, 0.40F, 8);
-		g.fill(24, 160, 128, 161, argb(c.color(), 0xA0));
-
-		// image with slide-in and a light floating motion
-		float bob = (float) Math.sin(System.currentTimeMillis() / 1000.0 * 2.0) * 1.5F;
-		float off = dir * (1.0F - ease) * 40.0F;
-		RenderSystem.enableBlend();
-		RenderSystem.defaultBlendFunc();
-		RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, ease);
-		g.pose().pushPose();
-		g.pose().translate(30.0F + off, 34.0F + bob, 0.0F);
-		g.pose().scale(1.15F, 1.15F, 1.0F);
-		g.blit(ICONS[page], 0, 0, 0.0F, 0.0F, 80, 107, 80, 107);
-		g.pose().popPose();
-		RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, 1.0F);
-
-		// name
-		int a = Math.max(8, (int) (255 * ease));
-		outlinedC(g, UiKit.title(c.name()), 76, 165, 1.3F, argb(c.color(), a), argb(0x000000, a));
-	}
+        Cls c=CLASSES[page];
+        int cx=234,cy=143;
+        UiKit.radialGlow(g,cx,cy,72,86,c.color(),0.14F,6);
+        // Existing class illustration, in a large framed portrait. The illustration stays class-specific.
+        EldervaleV2.outline(g,162,50,144,177,EldervaleV2.GOLD);
+        EldervaleV2.texture(g,ICONS[page],174,59,120,160,80,107);
+        EldervaleV2.heading(g,this.font,c.name(),cx,240,1.4F,0xff000000|c.color());
+        String hint=(page+1)+" / "+CLASSES.length;
+        EldervaleV2.outlinedC(g,hint,234,276,0.85F,EldervaleV2.MUTED,0);
+    }
 
 	private void drawStats(GuiGraphics g) {
-		double[] st = STATS[page];
-		outlined(g, UiKit.title("STATS"), 154, 36, 0.9F, GOLD_LIGHT, BLACK);
+        double[] st=STATS[page];
+        g.drawString(this.font,UiKit.title("Base Stats"),339,43,EldervaleV2.GOLD,false);
+        for(int i=0;i<7;i++){
+            int col=i/4,row=i%4,x=339+col*127,y=56+row*18;
+            EldervaleV2.plain(g,LABELS[i],x,y,0.76F,EldervaleV2.MUTED);
+            EldervaleV2.outlinedR(g,fmt(i,st[i]),x+111,y,0.77F,EldervaleV2.IVORY,0);
+            g.fill(x,y+12,x+111,y+13,0x68465c69);
+        }
+    }
 
-		for (int i = 0; i < 7; i++) {
-			int y = 48 + i * 20;
-			outlined(g, LABELS[i], 154, y, 0.7F, 0xFFD8D0E0, BLACK);
-			outlinedR(g, fmt(i, st[i]), 242, y - 0.5F, 0.8F, WHITE, BLACK);
-			bar(g, 154, y + 10, 88, 5, cur[i], argb(STAT_COLORS[i], 0xFF), argb(shade(STAT_COLORS[i], 0.5F), 0xFF));
-		}
-
-		outlinedC(g, (page + 1) + " / " + CLASSES.length, 198, 194, 0.7F, 0xFFB8AFC8, BLACK);
-	}
-
-	private void drawSkills(GuiGraphics g) {
-		Cls c = CLASSES[page];
-		outlined(g, UiKit.title("SKILLS"), 262, 36, 0.9F, GOLD_LIGHT, BLACK);
-
-		int x = 262, w = 162, top = 48, avail = 154;
-		ClassCatalog.Skill[] sk = SKILLS[page];
-		if (sk == null)
-			return;
-
-		float ds = 0.48F;
-		List<List<FormattedCharSequence>> lines = new ArrayList<>();
-		float[] cands = {0.7F, 0.66F, 0.6F, 0.54F, 0.48F};
-		for (float cand : cands) {
-			ds = cand;
-			lines.clear();
-			float total = 0;
-			for (ClassCatalog.Skill k : sk) {
-				List<FormattedCharSequence> l = this.font.split(Component.literal(k.desc()), (int) (w / ds));
-				lines.add(l);
-				total += blockHeight(k, l.size(), ds);
-			}
-			if (total <= avail)
-				break;
-		}
-
-		float y = top;
-		for (int i = 0; i < sk.length; i++) {
-			ClassCatalog.Skill k = sk[i];
-			outlined(g, KINDS[i], x, y + 1.5F, 0.6F, argb(c.color(), 0xFF), BLACK);
-			float kw = this.font.width(KINDS[i]) * 0.6F;
-			outlined(g, k.name().toUpperCase(Locale.ROOT), x + kw + 4, y, 0.85F, WHITE, BLACK);
-
-			float yy = y + 10;
-			if (!k.passive()) {
-				plain(g, k.mana() + " mana - CD " + k.cooldown() + "s", x, yy, 0.62F, 0xFF7FC8FF);
-				yy += 7;
-			}
-			for (FormattedCharSequence line : lines.get(i)) {
-				plain(g, line, x, yy, ds, 0xFFE6E0F0);
-				yy += 10 * ds;
-			}
-
-			float bh = blockHeight(k, lines.get(i).size(), ds);
-			if (i < sk.length - 1)
-				UiKit.gradientH(g, x, (int) (y + bh - 4), w, 1, argb(0xC9A24A, 0x60), argb(0xC9A24A, 0x00));
-			y += bh;
-		}
-	}
+	private void drawSkills(GuiGraphics g,float mx,float my) {
+        hoveredSkill=null;
+        g.drawString(this.font,UiKit.title("Abilities"),339,147,EldervaleV2.GOLD,false);
+        ClassCatalog.Skill[] sk=SKILLS[page];
+        if(sk==null)return;
+        for(int i=0;i<sk.length;i++){
+            ClassCatalog.Skill k=sk[i];
+            int x=336,y=160+i*33,w=244;
+            EldervaleV2.row(g,x,y,w,30,false);
+            if(k.iconTexture()!=null)EldervaleV2.texture(g,k.iconTexture(),x+3,y+3,24,24,26,26);
+            else EldervaleV2.texture(g,EldervaleV2.CREST,x+3,y+3,24,24,256,256);
+            EldervaleV2.plain(g,k.name(),x+32,y+3,0.88F,EldervaleV2.IVORY);
+            String meta=k.passive()?"Passive":k.mana()+" mana  /  "+k.cooldown()+"s CD";
+            EldervaleV2.outlinedR(g,meta,x+w-5,y+4,0.65F,EldervaleV2.CYAN,0);
+            float ds=0.70F;
+            List<FormattedCharSequence> lines=this.font.split(EldervaleV2.body(k.desc()),(int)((w-38)/ds));
+            for(int n=0;n<Math.min(2,lines.size());n++)plain(g,lines.get(n),x+32,y+13+n*8,ds,EldervaleV2.MUTED);
+            if(mx>=x&&mx<x+w&&my>=y&&my<y+30)hoveredSkill=k;
+        }
+    }
 
 	private float blockHeight(ClassCatalog.Skill k, int lineCount, float ds) {
 		float head = k.passive() ? 10 : 17;
@@ -539,17 +504,9 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 
 	/** Page dots between the two arrows. */
 	private void drawDots(GuiGraphics g) {
-		Cls c = CLASSES[page];
-		for (int i = 0; i < CLASSES.length; i++) {
-			int cx = 46 + i * 7;
-			if (i == page) {
-				diamond(g, cx, 195, 4, FRAME_DARK);
-				diamond(g, cx, 195, 3, argb(c.color(), 0xFF));
-			} else {
-				diamond(g, cx, 195, 1, GOLD_DARK);
-			}
-		}
-	}
+        // The nine visible selectable rows replace ambiguous page dots.
+        EldervaleV2.outlinedC(g,"<  >",77,276,0.85F,EldervaleV2.MUTED,0);
+    }
 
 	private void bar(GuiGraphics g, int x, int y, int w, int h, double ratio, int top, int bottom) {
 		g.fill(x - 1, y - 1, x + w + 1, y + h + 1, BLACK);

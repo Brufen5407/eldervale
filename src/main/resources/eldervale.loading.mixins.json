@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8.4",
+  "package": "net.mcreator.eldervale.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EldervaleReloadOverlayMixin",
+    "EldervaleNeoForgeOverlayMixin",
+    "EldervaleLevelLoadingMixin",
+    "EldervaleReceivingLevelMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}

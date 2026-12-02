@@ -13,6 +13,7 @@ import net.minecraft.client.gui.GuiGraphics;
 
 import net.mcreator.eldervale.client.party.PartyGfx;
 import net.mcreator.eldervale.client.ui.kit.UiKit;
+import net.mcreator.eldervale.client.ui.kit.EldervaleV2;
 import net.mcreator.eldervale.network.EldervaleModVariables;
 import net.mcreator.eldervale.stats.AttributeSpendPayload;
 import net.mcreator.eldervale.stats.ClassProfile;
@@ -84,7 +85,7 @@ public class AttributesScreen extends Screen {
 	// ---------------------------------------------------------------
 	private void updateScale() {
 		float fit = Math.min((this.width - 16.0F) / PW, (this.height - 16.0F) / PH);
-		float base = fit >= 1.0F ? Math.min((float) Math.floor(fit), 3.0F) : Math.max(0.4F, fit);
+		float base=Math.max(0.1F,Math.min(3F,fit*0.96F));
 		double open = Math.min(1.0, (System.nanoTime() - openedAt) / 1.0E9 / 0.2);
 		float ease = (float) (1.0 - Math.pow(1.0 - open, 3.0));
 		curScale = base * (0.92F + 0.08F * ease);
@@ -216,13 +217,13 @@ public class AttributesScreen extends Screen {
 		g.pose().scale(curScale, curScale, 1.0F);
 		g.pose().translate(-PW / 2.0F, -PH / 2.0F, 0.0F);
 
-		UiKit.richWindow(g, PW, PH, accent & 0xFFFFFF);
+		EldervaleV2.panel(g,0,0,PW,PH);
 		drawHeader(g, vars, accent);
-		UiKit.insetBox(g, LX, LY, LW, LH);
-		UiKit.insetBox(g, RX, LY, RW, LH);
+		EldervaleV2.inset(g,LX,LY,LW,LH);
+		EldervaleV2.inset(g,RX,LY,RW,LH);
 
 		if (profile == null) {
-			PartyGfx.outlinedC(g, "Choose a class first.", PW / 2.0F, LY + 80, 1.0F, PartyGfx.MUTED, PartyGfx.BLACK);
+			EldervaleV2.outlinedC(g, "Choose a class first.", PW / 2.0F, LY + 80, 1.0F, PartyGfx.MUTED, PartyGfx.BLACK);
 		} else {
 			int[] pts = invested();
 			int free = (int) Math.floor(vars.STAT_POINT);
@@ -247,43 +248,47 @@ public class AttributesScreen extends Screen {
 	}
 
 	private void drawHeader(GuiGraphics g, EldervaleModVariables.PlayerVariables vars, int accent) {
-		PartyGfx.icon(g, PartyGfx.ICON_SHIELD, 14, 8, 2, accent);
-		PartyGfx.outlined(g, "ATTRIBUTES", 34, 9, 1.3F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
+		EldervaleV2.texture(g,EldervaleV2.CREST,12,5,20,20,256,256);
+		g.drawString(this.font,UiKit.title("Attributes"),37,9,EldervaleV2.IVORY,false);
 		String lv = "Lv " + (int) Math.round(vars.LEVEL);
 		String cls = PartyGfx.classLabel(vars.PLAYER_CLASS);
 		String name = PartyGfx.mc().player.getGameProfile().getName();
-		float x = PW - 16;
-		PartyGfx.outlinedR(g, lv, x, 10, 1.0F, PartyGfx.GOLD, PartyGfx.BLACK);
-		x -= PartyGfx.width(lv, 1.0F) + 8;
-		PartyGfx.outlinedR(g, cls, x, 10, 1.0F, accent, PartyGfx.BLACK);
-		x -= PartyGfx.width(cls, 1.0F) + 8;
-		PartyGfx.outlinedR(g, PartyGfx.ellipsize(name, 120.0F, 1.0F), x, 10, 1.0F, PartyGfx.WHITE, PartyGfx.BLACK);
-		UiKit.divider(g, 20, PW - 20, 26, UiKit.GOLD & 0xFFFFFF);
+		float x = PW - 34;
+		EldervaleV2.outlinedR(g, lv, x, 10, 1.0F, PartyGfx.GOLD, PartyGfx.BLACK);
+		x -= EldervaleV2.width(lv, 1.0F) + 8;
+		EldervaleV2.outlinedR(g, cls, x, 10, 1.0F, accent, PartyGfx.BLACK);
+		x -= EldervaleV2.width(cls, 1.0F) + 8;
+		EldervaleV2.outlinedR(g, EldervaleV2.ellipsize(name, 120.0F, 1.0F), x, 10, 1.0F, PartyGfx.WHITE, PartyGfx.BLACK);
+		UiKit.divider(g,20,PW-20,26,EldervaleV2.GOLD);
+        boolean close=in(mpx,mpy,PW-25,5,18,18);
+        EldervaleV2.button(g,PW-25,5,18,18,false,close,true,false);
+        EldervaleV2.outlinedC(g,"×",PW-16,9,1F,EldervaleV2.IVORY,0);
+        hits.add(new Hit(PW-25,5,18,18,true,this::onClose));
 	}
 
 	private void drawFooter(GuiGraphics g) {
-		PartyGfx.plain(g, "Shift + click = spend 5 points", 14, 214, 0.65F, PartyGfx.MUTED);
+		EldervaleV2.plain(g, "Shift + click = spend 5 points", 14, 214, 0.65F, PartyGfx.MUTED);
 		String close = StatsClientEvents.OPEN.getTranslatedKeyMessage().getString() + " / ESC to close";
-		PartyGfx.plain(g, close, PW - 14 - PartyGfx.width(close, 0.65F), 214, 0.65F, PartyGfx.MUTED);
+		EldervaleV2.plain(g, close, PW - 14 - EldervaleV2.width(close, 0.65F), 214, 0.65F, PartyGfx.MUTED);
 		int[] pts = invested();
 		int spent = 0;
 		for (int p : pts)
 			spent += p;
 		String s = "Points spent: " + spent;
-		PartyGfx.plain(g, s, PW / 2.0F - PartyGfx.width(s, 0.65F) / 2.0F, 214, 0.65F, PartyGfx.GOLD);
+		EldervaleV2.plain(g, s, PW / 2.0F - EldervaleV2.width(s, 0.65F) / 2.0F, 214, 0.65F, PartyGfx.GOLD);
 	}
 
 	// ---------------------------------------------------------------
 	//  Left column: attributes
 	// ---------------------------------------------------------------
 	private void drawAttributes(GuiGraphics g, ClassProfile profile, int[] pts, int free, int accent) {
-		PartyGfx.plain(g, "ATTRIBUTE POINTS", LX + 8, LY + 6, 0.75F, PartyGfx.GOLD_LIGHT);
+		EldervaleV2.plain(g, "ATTRIBUTE POINTS", LX + 8, LY + 6, 0.75F, PartyGfx.GOLD_LIGHT);
 		String f = String.valueOf(free);
 		int fc = free > 0 ? PartyGfx.GOLD_LIGHT : PartyGfx.MUTED;
-		PartyGfx.outlinedR(g, f, LX + LW - 8, LY + 3, 1.3F, fc, PartyGfx.BLACK);
+		EldervaleV2.outlinedR(g, f, LX + LW - 8, LY + 3, 1.3F, fc, PartyGfx.BLACK);
 		if (free > 0) {
 			float pulse = 0.5F + 0.5F * (float) Math.sin(System.currentTimeMillis() / 300.0);
-			PartyGfx.diamond(g, LX + LW - 14 - (int) PartyGfx.width(f, 1.3F), LY + 9, 3, PartyGfx.fade(PartyGfx.GOLD_LIGHT, 0.4F + 0.6F * pulse));
+			PartyGfx.diamond(g, LX + LW - 14 - (int) EldervaleV2.width(f, 1.3F), LY + 9, 3, PartyGfx.fade(PartyGfx.GOLD_LIGHT, 0.4F + 0.6F * pulse));
 		}
 
 		for (StatAttribute a : StatAttribute.values()) {
@@ -298,16 +303,17 @@ public class AttributesScreen extends Screen {
 			boolean rowHover = in(mpx, mpy, x, y, w, h);
 
 			// row: glass strip, light violet when the mouse is over it, accent bar on the left for the main attributes
-			g.fillGradient(x, y, x + w, y + h, rowHover ? 0x50503A9A : 0x40000000, rowHover ? 0x40281E60 : 0x40000000);
+			EldervaleV2.row(g,x,y,w,h,rowHover);
 			g.fill(x, y + h - 1, x + w, y + h, 0x30C9A24A);
 			g.fill(x, y, x + 2, y + h, main ? accent : 0xFF4A4452);
 
-			float nx = x + 8;
-			PartyGfx.outlined(g, NAMES[i], nx, y + 3, 0.9F, PartyGfx.WHITE, PartyGfx.BLACK);
-			float tx = nx + PartyGfx.width(NAMES[i], 0.9F) + 6;
+			EldervaleV2.attributeIcon(g,i,x+6,y+4,15);
+			float nx = x + 24;
+			EldervaleV2.outlined(g, NAMES[i], nx, y + 3, 0.9F, PartyGfx.WHITE, PartyGfx.BLACK);
+			float tx = nx + EldervaleV2.width(NAMES[i], 0.9F) + 6;
 			if (main)
 				PartyGfx.diamond(g, (int) tx + 2, y + 7, mult >= 1.5 ? 3 : 2, accent);
-			PartyGfx.plain(g, "x" + num(mult, 2, 1), tx + 8, y + 5, 0.55F, main ? accent : PartyGfx.MUTED);
+			EldervaleV2.plain(g, "x" + num(mult, 2, 1), tx + 8, y + 5, 0.55F, main ? accent : PartyGfx.MUTED);
 
 			String line;
 			int lc;
@@ -318,13 +324,13 @@ public class AttributesScreen extends Screen {
 				line = DESCS[i];
 				lc = PartyGfx.MUTED;
 			}
-			PartyGfx.plain(g, line, nx, y + 14, 0.6F, lc);
+			EldervaleV2.plain(g, line, nx, y + 14, 0.6F, lc);
 
 			// invested value and [+]
 			int bw = 22, bh = 17;
 			int bx = x + w - bw - 4;
 			int by = y + 3;
-			PartyGfx.outlinedR(g, capped ? "MAX" : String.valueOf(pts[i]), bx - 6, y + 6, 1.0F, capped ? PartyGfx.GOLD_LIGHT : PartyGfx.WHITE, PartyGfx.BLACK);
+			EldervaleV2.outlinedR(g, capped ? "MAX" : String.valueOf(pts[i]), bx - 6, y + 6, 1.0F, capped ? PartyGfx.GOLD_LIGHT : PartyGfx.WHITE, PartyGfx.BLACK);
 			boolean enabled = free > 0 && !capped;
 			int idx = i;
 			hits.add(new Hit(bx, by, bw, bh, enabled, () -> requestSpend(idx)));
@@ -339,11 +345,7 @@ public class AttributesScreen extends Screen {
 
 	/** [+] button: the shared button texture (normal / hover / disabled), a lavender glow on hover and the plus icon. */
 	private void plusButton(GuiGraphics g, int x, int y, int w, int h, boolean enabled, boolean hov) {
-		if (hov)
-			UiKit.glowRect(g, x, y, w, h, UiKit.LAVENDER & 0xFFFFFF, 0.35F, 2);
-		RenderSystem.enableBlend();
-		RenderSystem.defaultBlendFunc();
-		UiKit.nineSlice(g, UiKit.BUTTON, x, y, w, h, 0, !enabled ? 40 : (hov ? 20 : 0), 48, 20, 48, 60, 6);
+		EldervaleV2.button(g,x,y,w,h,false,hov,enabled,false);
 		PartyGfx.icon(g, PartyGfx.ICON_PLUS, x + (w - 7) / 2, y + (h - 7) / 2, 1, enabled ? (hov ? PartyGfx.WHITE : PartyGfx.GOLD_LIGHT) : PartyGfx.MUTED);
 	}
 
@@ -351,7 +353,7 @@ public class AttributesScreen extends Screen {
 	//  Right column: stats
 	// ---------------------------------------------------------------
 	private void drawStats(GuiGraphics g, EldervaleModVariables.PlayerVariables vars, ClassProfile profile, int[] pts) {
-		PartyGfx.outlined(g, "STATS", RX + 8, LY + 5, 0.8F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
+		EldervaleV2.outlined(g, "STATS", RX + 8, LY + 5, 0.8F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
 
 		StatCalculator.Result cur = new StatCalculator.Result(vars.HEALT_MAX, vars.ATTACK, vars.DEFENCE, vars.ATTACK_SPEED, vars.SPEED, vars.MANA_MAX, vars.MANA_REGEN, vars.CRITICAL_CHANCE, vars.CRITICAL_DAMAGE);
 		StatCalculator.Result base = new StatCalculator.Result(profile.hp(), profile.att(), profile.def(), profile.attSpeed(), profile.speed(), profile.mana(), profile.manaRegen(), StatsConfig.BASE_CRIT_CHANCE, StatsConfig.BASE_CRIT_DAMAGE);
@@ -374,19 +376,19 @@ public class AttributesScreen extends Screen {
 			double bonus = c[i] - b[i];
 			boolean hasBar = i < 7;
 
-			PartyGfx.outlined(g, LABELS[i], x, y, 0.7F, 0xFFD8D0E0, PartyGfx.BLACK);
+			EldervaleV2.outlined(g, LABELS[i], x, y, 0.7F, 0xFFD8D0E0, PartyGfx.BLACK);
 
 			String value = fmtValue(i, c[i]);
-			PartyGfx.outlinedR(g, value, rx, y - 0.5F, 0.8F, PartyGfx.WHITE, PartyGfx.BLACK);
-			float left = rx - PartyGfx.width(value, 0.8F) - 4;
+			EldervaleV2.outlinedR(g, value, rx, y - 0.5F, 0.8F, PartyGfx.WHITE, PartyGfx.BLACK);
+			float left = rx - EldervaleV2.width(value, 0.8F) - 4;
 			if (visible(i, bonus)) {
 				String bs = "(" + fmtDelta(i, bonus) + ")";
-				PartyGfx.plain(g, bs, left - PartyGfx.width(bs, 0.62F), y + 0.5F, 0.62F, BONUS_GREEN);
-				left -= PartyGfx.width(bs, 0.62F) + 4;
+				EldervaleV2.plain(g, bs, left - EldervaleV2.width(bs, 0.62F), y + 0.5F, 0.62F, BONUS_GREEN);
+				left -= EldervaleV2.width(bs, 0.62F) + 4;
 			}
 			if (visible(i, d[i])) {
 				String ds = fmtDelta(i, d[i]);
-				PartyGfx.plain(g, ds, left - PartyGfx.width(ds, 0.7F), y + 0.5F, 0.7F, PartyGfx.GOLD_LIGHT);
+				EldervaleV2.plain(g, ds, left - EldervaleV2.width(ds, 0.7F), y + 0.5F, 0.7F, PartyGfx.GOLD_LIGHT);
 			}
 
 			if (hasBar)
@@ -399,7 +401,7 @@ public class AttributesScreen extends Screen {
 		double rc = Math.max(0.0, Math.min(1.0, cur / scale));
 		double rp = Math.max(0.0, Math.min(1.0, (cur + delta) / scale));
 		g.fill(x - 1, y - 1, x + w + 1, y + h + 1, PartyGfx.BLACK);
-		g.fill(x, y, x + w, y + h, 0xFF120D26);
+		g.fill(x, y, x + w, y + h, 0xFF0D1C28);
 		int fb = (int) Math.round(Math.min(rb, rc) * w);
 		int fc = (int) Math.round(rc * w);
 		int fp = (int) Math.round(rp * w);

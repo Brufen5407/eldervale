@@ -18,6 +18,7 @@ import net.minecraft.client.gui.GuiGraphics;
 import com.mojang.blaze3d.systems.RenderSystem;
 
 import net.mcreator.eldervale.client.ui.kit.UiKit;
+import net.mcreator.eldervale.client.ui.kit.EldervaleV2;
 import net.mcreator.eldervale.party.PartyStatePayload;
 import net.mcreator.eldervale.party.PartyClientState;
 import net.mcreator.eldervale.party.PartyActionPayload;
@@ -37,10 +38,10 @@ import net.mcreator.eldervale.party.PartyActionPayload;
 public class PartyScreen extends Screen {
 
 	private static final int PW = 400;
-	private static final int PH = 236;
+	private static final int PH = 256;
 	// content box
 	private static final int CX = 12;
-	private static final int CY = 32;
+	private static final int CY = 52;
 	private static final int CW = 376;
 	private static final int CH = 152;
 
@@ -178,7 +179,7 @@ public class PartyScreen extends Screen {
 	// ---------------------------------------------------------------
 	private void updateScale() {
 		float fit = Math.min((this.width - 16.0F) / PW, (this.height - 16.0F) / PH);
-		float base = fit >= 1.0F ? Math.min((float) Math.floor(fit), 3.0F) : Math.max(0.4F, fit);
+		float base=Math.max(0.1F,Math.min(3F,fit*0.96F));
 		double open = Math.min(1.0, (System.nanoTime() - openedAt) / 1.0E9 / 0.2);
 		float ease = (float) (1.0 - Math.pow(1.0 - open, 3.0));
 		curScale = base * (0.92F + 0.08F * ease);
@@ -323,15 +324,16 @@ public class PartyScreen extends Screen {
 		g.pose().scale(curScale, curScale, 1.0F);
 		g.pose().translate(-PW / 2.0F, -PH / 2.0F, 0.0F);
 
-		UiKit.richWindow(g, PW, PH, UiKit.VIOLET);
+		EldervaleV2.panel(g,0,0,PW,PH);
 		drawHeader(g);
-		PartyGfx.inset(g, CX, CY, CW, CH);
+		drawTabs(g);
+		EldervaleV2.inset(g,CX,CY,CW,CH);
 		drawPage(g);
 
 		// soft cross-fade when the page changes
 		float f = 1.0F - (1.0F - (float) Math.pow(1.0F - anim, 3.0));
 		if (f > 0.02F)
-			g.fill(CX + 1, CY + 1, CX + CW - 1, CY + CH - 1, PartyGfx.fade(0xFF120D26, f * 0.75F));
+			g.fill(CX + 1, CY + 1, CX + CW - 1, CY + CH - 1, PartyGfx.fade(0xFF0D1C28, f * 0.75F));
 
 		drawFooter(g);
 		g.pose().popPose();
@@ -353,39 +355,37 @@ public class PartyScreen extends Screen {
 	}
 
 	private void drawHeader(GuiGraphics g) {
-		PartyGfx.icon(g, PartyGfx.ICON_SHIELD, 14, 8, 2, PartyGfx.PURPLE);
-		PartyGfx.outlined(g, "PARTY", 34, 9, 1.3F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
-		UiKit.windowCrest(g, this.font, PW / 2, 2);
-		if (PartyClientState.inParty) {
-			String count = PartyClientState.members.size() + "/" + PartyClientState.maxMembers;
-			String name = PartyGfx.ellipsize(PartyClientState.partyName, 88.0F, 1.0F);
-			PartyGfx.outlinedR(g, count, PW - 16, 10, 1.0F, PartyGfx.GOLD, PartyGfx.BLACK);
-			PartyGfx.outlinedR(g, name, PW - 16 - PartyGfx.width(count, 1.0F) - 8, 10, 1.0F, PartyGfx.WHITE, PartyGfx.BLACK);
-		}
-		UiKit.divider(g, 24, PW - 24, 26, PartyGfx.GOLD & 0xFFFFFF);
-	}
+        EldervaleV2.texture(g,EldervaleV2.CREST,12,4,22,22,256,256);
+        EldervaleV2.heading(g,this.font,"Party",PW/2,8,1.3F,EldervaleV2.IVORY);
+        if(PartyClientState.inParty){
+            String count=PartyClientState.members.size()+"/"+PartyClientState.maxMembers;
+            EldervaleV2.outlinedR(g,count,PW-35,10,0.9F,EldervaleV2.GOLD,0);
+            String name=EldervaleV2.ellipsize(PartyClientState.partyName,100F,0.85F);
+            EldervaleV2.plain(g,name,38,10,0.85F,EldervaleV2.MUTED);
+        }
+        boolean close=in(mpx,mpy,PW-27,5,18,18);
+        EldervaleV2.button(g,PW-27,5,18,18,false,close,true,false);
+        EldervaleV2.outlinedC(g,"×",PW-18,9,1F,EldervaleV2.IVORY,0);
+        hits.add(new Hit(PW-27,5,18,18,true,this::onClose));
+        UiKit.divider(g,24,PW-24,26,EldervaleV2.GOLD);
+    }
+    private void drawTabs(GuiGraphics g){
+        String[] labels=PartyClientState.inParty?new String[]{"Members","Invite Player","Manage","Leave"}:new String[]{"Create Party","Invites"};
+        int gap=4,w=(CW-gap*(labels.length-1))/labels.length;
+        for(int i=0;i<labels.length;i++){
+            int x=CX+i*(w+gap), y=30, target=i;
+            boolean hot=in(mpx,mpy,x,y,w,18);
+            EldervaleV2.button(g,x,y,w,18,i==page,hot,true,false);
+            EldervaleV2.outlinedC(g,labels[i],x+w/2F,y+5,0.9F,EldervaleV2.IVORY,0);
+            hits.add(new Hit(x,y,w,18,true,()->{if(target!=page)goPage(target-page);}));
+        }
+    }
 
 	private void drawFooter(GuiGraphics g) {
-		int n = pageCount();
-		arrow(g, 14, 194, true);
-		arrow(g, PW - 36, 194, false);
-		PartyGfx.outlinedC(g, pageTitle(), PW / 2.0F, 191, 1.0F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
-
-		int x0 = PW / 2 - (n * 10) / 2 + 5;
-		for (int i = 0; i < n; i++) {
-			int cx = x0 + i * 10;
-			if (i == page) {
-				PartyGfx.diamond(g, cx, 208, 4, PartyGfx.FRAME_DARK);
-				PartyGfx.diamond(g, cx, 208, 3, PartyGfx.PURPLE);
-			} else {
-				PartyGfx.diamond(g, cx, 208, 1, PartyGfx.GOLD_DARK);
-			}
-		}
-
-		PartyGfx.plain(g, "< > change page", 14, 222, 0.6F, PartyGfx.MUTED);
-		String esc = "ESC to close";
-		PartyGfx.plain(g, esc, PW - 14 - PartyGfx.width(esc, 0.6F), 222, 0.6F, PartyGfx.MUTED);
-	}
+        String esc="ESC to close";
+        EldervaleV2.plain(g,"< > change page",14,PH-15,0.8F,EldervaleV2.MUTED);
+        EldervaleV2.outlinedR(g,esc,PW-14,PH-15,0.8F,EldervaleV2.MUTED,0);
+    }
 
 	/** Page arrow: the shared button texture (normal / hover) with a lavender glow and the arrow glyph. */
 	private void arrow(GuiGraphics g, int x, int y, boolean left) {
@@ -414,22 +414,12 @@ public class PartyScreen extends Screen {
 	//  Widgets
 	// ---------------------------------------------------------------
 	/** Pointed button in the colour of its role (primary violet, danger red, success green, normal blue-violet). */
-	private void button(GuiGraphics g, int x, int y, int w, int h, String label, int style, boolean enabled, Runnable action) {
-		hits.add(new Hit(x, y, w, h, enabled, action));
-		boolean hov = enabled && in(mpx, mpy, x, y, w, h);
-		int base = switch (style) {
-			case STYLE_PRIMARY -> PartyGfx.PURPLE;
-			case STYLE_DANGER -> PartyGfx.RED;
-			case STYLE_SUCCESS -> PartyGfx.GREEN;
-			default -> 0xFF6A7CE0;
-		};
-		int top = enabled ? UiKit.lerpColor(0xFF172B4E, base, hov ? 0.50F : 0.23F) | 0xE8000000 : 0xE830374B;
-		int bottom = enabled ? UiKit.lerpColor(0xFF09152B, base, hov ? 0.28F : 0.12F) | 0xF0000000 : 0xF0142032;
-		if (hov)
-			UiKit.glowRect(g, x, y, w, h, base & 0xFFFFFF, 0.35F, 2);
-		UiKit.banner(g, x + w / 2, y, w, h, top, bottom, 0.3F, false);
-		PartyGfx.outlinedC(g, label, x + w / 2.0F, y + (h - 9 * 0.9F) / 2.0F + 0.5F, 0.9F, enabled ? PartyGfx.WHITE : PartyGfx.MUTED, PartyGfx.BLACK);
-	}
+	private void button(GuiGraphics g,int x,int y,int w,int h,String label,int style,boolean enabled,Runnable action) {
+        hits.add(new Hit(x,y,w,h,enabled,action));
+        boolean hov=enabled&&in(mpx,mpy,x,y,w,h);
+        EldervaleV2.button(g,x,y,w,h,style==STYLE_PRIMARY||style==STYLE_SUCCESS,hov,enabled,style==STYLE_DANGER);
+        EldervaleV2.outlinedC(g,label,x+w/2F,y+(h-9*0.9F)/2F,0.9F,enabled?EldervaleV2.IVORY:EldervaleV2.MUTED,0);
+    }
 
 	private void drawField(GuiGraphics g, Field f, int x, int y, int w, int h) {
 		f.x = x;
@@ -438,26 +428,24 @@ public class PartyScreen extends Screen {
 		f.h = h;
 		boolean foc = focus == f;
 		g.fill(x - 1, y - 1, x + w + 1, y + h + 1, PartyGfx.FRAME_DARK);
-		g.fill(x, y, x + w, y + h, foc ? PartyGfx.PURPLE : PartyGfx.GOLD_DARK);
-		g.fillGradient(x + 1, y + 1, x + w - 1, y + h - 1, 0xD01B3154, 0xE008152C);
+		g.fill(x, y, x + w, y + h, foc ? EldervaleV2.CYAN : EldervaleV2.LINE);
+		g.fillGradient(x + 1, y + 1, x + w - 1, y + h - 1, 0xD01C3040, 0xE0081520);
 		float ty = y + (h - 9 * 0.9F) / 2.0F + 0.5F;
 		if (f.text.isEmpty() && !foc) {
-			PartyGfx.plain(g, f.hint, x + 6, ty, 0.9F, PartyGfx.MUTED);
+			EldervaleV2.plain(g, f.hint, x + 6, ty, 0.9F, PartyGfx.MUTED);
 		} else {
 			boolean caret = foc && (System.currentTimeMillis() / 450L) % 2L == 0L;
-			PartyGfx.plain(g, f.text + (caret ? "_" : ""), x + 6, ty, 0.9F, PartyGfx.WHITE);
+			EldervaleV2.plain(g, f.text + (caret ? "_" : ""), x + 6, ty, 0.9F, PartyGfx.WHITE);
 		}
 	}
 
 	private void rowBg(GuiGraphics g, int x, int y, int w, int h, int accent, boolean highlight) {
-		UiKit.insetBox(g, x, y, w, h);
-		if (highlight)
-			g.fillGradient(x + 2, y + 2, x + w - 2, y + h - 2, 0x505040A0, 0x181E4378);
+		EldervaleV2.row(g,x,y,w,h,highlight);
 		g.fill(x + 1, y + 3, x + 3, y + h - 3, accent);
 	}
 
 	private void centerNote(GuiGraphics g, String text, int y) {
-		PartyGfx.outlinedC(g, text, PW / 2.0F, y, 0.9F, PartyGfx.MUTED, PartyGfx.BLACK);
+		EldervaleV2.outlinedC(g, text, PW / 2.0F, y, 0.9F, PartyGfx.MUTED, PartyGfx.BLACK);
 	}
 
 	// ---------------------------------------------------------------
@@ -503,26 +491,26 @@ public class PartyScreen extends Screen {
 		PartyGfx.head(g, m.id(), x + 7, y + 3, 20, !on);
 
 		float nx = x + 34;
-		String name = PartyGfx.ellipsize(m.name(), 150.0F, 0.95F);
-		PartyGfx.outlined(g, name, nx, y + 3, 0.95F, on ? PartyGfx.WHITE : PartyGfx.MUTED, PartyGfx.BLACK);
-		float after = nx + PartyGfx.width(name, 0.95F) + 5.0F;
+		String name = EldervaleV2.ellipsize(m.name(), 150.0F, 0.95F);
+		EldervaleV2.outlined(g, name, nx, y + 3, 0.95F, on ? PartyGfx.WHITE : PartyGfx.MUTED, PartyGfx.BLACK);
+		float after = nx + EldervaleV2.width(name, 0.95F) + 5.0F;
 		if (leader) {
 			PartyGfx.icon(g, PartyGfx.ICON_CROWN, (int) after, y + 4, 1, PartyGfx.GOLD_LIGHT);
 			after += 14.0F;
 		}
 		if (self)
-			PartyGfx.plain(g, "YOU", after, y + 4.5F, 0.6F, PartyGfx.PURPLE);
+			EldervaleV2.plain(g, "YOU", after, y + 4.5F, 0.6F, PartyGfx.PURPLE);
 
-		PartyGfx.plain(g, PartyGfx.classLabel(m.playerClass()), nx, y + 15.5F, 0.65F, on ? cc : PartyGfx.MUTED);
-		float lvX = nx + PartyGfx.width(PartyGfx.classLabel(m.playerClass()), 0.65F) + 6.0F;
-		PartyGfx.plain(g, "Lv " + m.level(), lvX, y + 15.5F, 0.65F, PartyGfx.MUTED);
+		EldervaleV2.plain(g, PartyGfx.classLabel(m.playerClass()), nx, y + 15.5F, 0.65F, on ? cc : PartyGfx.MUTED);
+		float lvX = nx + EldervaleV2.width(PartyGfx.classLabel(m.playerClass()), 0.65F) + 6.0F;
+		EldervaleV2.plain(g, "Lv " + m.level(), lvX, y + 15.5F, 0.65F, PartyGfx.MUTED);
 
 		// role tag
 		String role = leader ? "LEADER" : "MEMBER";
-		PartyGfx.outlinedR(g, role, x + w - 8, y + 3, 0.7F, leader ? PartyGfx.GOLD_LIGHT : 0xFF7FC8FF, PartyGfx.BLACK);
+		EldervaleV2.outlinedR(g, role, x + w - 8, y + 3, 0.7F, leader ? PartyGfx.GOLD_LIGHT : 0xFF7FC8FF, PartyGfx.BLACK);
 
 		if (!on) {
-			PartyGfx.plain(g, "OFFLINE", x + w - 8 - PartyGfx.width("OFFLINE", 0.65F), y + 15.5F, 0.65F, PartyGfx.MUTED);
+			EldervaleV2.plain(g, "OFFLINE", x + w - 8 - EldervaleV2.width("OFFLINE", 0.65F), y + 15.5F, 0.65F, PartyGfx.MUTED);
 			return;
 		}
 		// distance, hp bar, mana bar
@@ -530,7 +518,7 @@ public class PartyScreen extends Screen {
 		int bx = x + w - 8 - barW;
 		if (m.distance() >= 0.0F && !self) {
 			String d = (int) m.distance() + " m";
-			PartyGfx.plain(g, d, bx - 6 - PartyGfx.width(d, 0.6F), y + 14.0F, 0.6F, PartyGfx.MUTED);
+			EldervaleV2.plain(g, d, bx - 6 - EldervaleV2.width(d, 0.6F), y + 14.0F, 0.6F, PartyGfx.MUTED);
 		}
 		float hp = m.hpMax() <= 0 ? 0 : Math.max(0.0F, Math.min(1.0F, m.hp() / m.hpMax()));
 		float mana = m.manaMax() <= 0 ? 0 : Math.max(0.0F, Math.min(1.0F, m.mana() / m.manaMax()));
@@ -539,13 +527,13 @@ public class PartyScreen extends Screen {
 	}
 
 	private void emptySlot(GuiGraphics g, int x, int y, int w, int h) {
-		int c = 0x509664E6;
+		int c = 0x80516a79;
 		g.fill(x, y, x + w, y + 1, c);
 		g.fill(x, y + h - 1, x + w, y + h, c);
 		g.fill(x, y, x + 1, y + h, c);
 		g.fill(x + w - 1, y, x + w, y + h, c);
-		PartyGfx.icon(g, PartyGfx.ICON_PLUS, x + 12, y + 9, 1, 0xFF5A5468);
-		PartyGfx.plain(g, "Free slot", x + 34, y + 9, 0.8F, 0xFF5A5468);
+		PartyGfx.icon(g, PartyGfx.ICON_PLUS, x + 12, y + 9, 1, 0xff81949e);
+		EldervaleV2.plain(g, "Free slot", x + 34, y + 9, 0.8F, 0xff81949e);
 	}
 
 	// ---- INVITE PLAYER ----
@@ -585,9 +573,9 @@ public class PartyScreen extends Screen {
 
 		List<PlayerInfo> list = candidates();
 		String count = list.size() + " online";
-		PartyGfx.plain(g, count, CX + CW - 10 - PartyGfx.width(count, 0.75F), CY + 14, 0.75F, PartyGfx.MUTED);
+		EldervaleV2.plain(g, count, CX + CW - 10 - EldervaleV2.width(count, 0.75F), CY + 14, 0.75F, PartyGfx.MUTED);
 		if (full)
-			PartyGfx.plain(g, "The party is full.", CX + 10, CY + 32, 0.7F, PartyGfx.RED);
+			EldervaleV2.plain(g, "The party is full.", CX + 10, CY + 32, 0.7F, PartyGfx.RED);
 
 		if (list.isEmpty()) {
 			centerNote(g, "No players found.", CY + 80);
@@ -602,12 +590,12 @@ public class PartyScreen extends Screen {
 			int w = CW - 8;
 			rowBg(g, x, y, w, 24, PartyGfx.GREEN, false);
 			PartyGfx.head(g, info.getProfile().getId(), x + 7, y + 3, 18, false);
-			PartyGfx.outlined(g, PartyGfx.ellipsize(name, 170.0F, 0.95F), x + 32, y + 3, 0.95F, PartyGfx.WHITE, PartyGfx.BLACK);
-			PartyGfx.plain(g, "ONLINE", x + 32, y + 14.5F, 0.6F, PartyGfx.GREEN);
+			EldervaleV2.outlined(g, EldervaleV2.ellipsize(name, 170.0F, 0.95F), x + 32, y + 3, 0.95F, PartyGfx.WHITE, PartyGfx.BLACK);
+			EldervaleV2.plain(g, "ONLINE", x + 32, y + 14.5F, 0.6F, PartyGfx.GREEN);
 			button(g, x + w - 70, y + 3, 62, 18, full ? "Full" : "Invite", STYLE_PRIMARY, !full, () -> send(PartyActionPayload.INVITE, name));
 		}
 		if (list.size() > rows)
-			PartyGfx.plain(g, "+" + (list.size() - rows) + " more: type to narrow the list", CX + 10, CY + CH - 10, 0.65F, PartyGfx.MUTED);
+			EldervaleV2.plain(g, "+" + (list.size() - rows) + " more: type to narrow the list", CX + 10, CY + CH - 10, 0.65F, PartyGfx.MUTED);
 	}
 
 	// ---- MANAGE ----
@@ -619,8 +607,8 @@ public class PartyScreen extends Screen {
 				if (m.id().equals(PartyClientState.leader))
 					leaderName = m.name();
 			PartyGfx.icon(g, PartyGfx.ICON_CROWN, PW / 2 - 18, CY + 26, 4, PartyGfx.GOLD_LIGHT);
-			PartyGfx.outlinedC(g, PartyClientState.partyName, PW / 2.0F, CY + 58, 1.3F, PartyGfx.WHITE, PartyGfx.BLACK);
-			PartyGfx.outlinedC(g, "Leader: " + leaderName, PW / 2.0F, CY + 76, 0.9F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
+			EldervaleV2.outlinedC(g, PartyClientState.partyName, PW / 2.0F, CY + 58, 1.3F, PartyGfx.WHITE, PartyGfx.BLACK);
+			EldervaleV2.outlinedC(g, "Leader: " + leaderName, PW / 2.0F, CY + 76, 0.9F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
 			centerNote(g, "Only the leader can manage the party.", CY + 100);
 			return;
 		}
@@ -640,8 +628,8 @@ public class PartyScreen extends Screen {
 				break;
 			rowBg(g, x, y, w, 25, m.online() ? PartyGfx.classColor(m.playerClass()) : 0xFF4A4452, false);
 			PartyGfx.head(g, m.id(), x + 7, y + 3, 19, !m.online());
-			PartyGfx.outlined(g, PartyGfx.ellipsize(m.name(), 140.0F, 0.95F), x + 33, y + 3, 0.95F, m.online() ? PartyGfx.WHITE : PartyGfx.MUTED, PartyGfx.BLACK);
-			PartyGfx.plain(g, PartyGfx.classLabel(m.playerClass()) + "  Lv " + m.level(), x + 33, y + 15, 0.6F, PartyGfx.MUTED);
+			EldervaleV2.outlined(g, EldervaleV2.ellipsize(m.name(), 140.0F, 0.95F), x + 33, y + 3, 0.95F, m.online() ? PartyGfx.WHITE : PartyGfx.MUTED, PartyGfx.BLACK);
+			EldervaleV2.plain(g, PartyGfx.classLabel(m.playerClass()) + "  Lv " + m.level(), x + 33, y + 15, 0.6F, PartyGfx.MUTED);
 			String name = m.name();
 			button(g, x + w - 140, y + 3, 70, 19, "Leader", STYLE_NORMAL, true, () -> send(PartyActionPayload.LEADER, name));
 			button(g, x + w - 66, y + 3, 58, 19, "Remove", STYLE_DANGER, true, () -> send(PartyActionPayload.KICK, name));
@@ -656,7 +644,7 @@ public class PartyScreen extends Screen {
 		UUID me = PartyGfx.mc().player.getUUID();
 		boolean leader = PartyClientState.isLeader(me);
 		PartyGfx.icon(g, PartyGfx.ICON_CROSS, PW / 2 - 14, CY + 14, 4, PartyGfx.shade(PartyGfx.RED, 0.8F));
-		PartyGfx.outlinedC(g, "Leave the party?", PW / 2.0F, CY + 50, 1.2F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
+		EldervaleV2.outlinedC(g, "Leave the party?", PW / 2.0F, CY + 50, 1.2F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
 
 		String note = "You can be invited again by the leader.";
 		if (leader && PartyClientState.members.size() > 1) {
@@ -670,7 +658,7 @@ public class PartyScreen extends Screen {
 		} else if (leader) {
 			note = "You are alone: the party will be disbanded.";
 		}
-		PartyGfx.plain(g, note, PW / 2.0F - PartyGfx.width(note, 0.75F) / 2.0F, CY + 68, 0.75F, PartyGfx.TEXT);
+		EldervaleV2.plain(g, note, PW / 2.0F - EldervaleV2.width(note, 0.75F) / 2.0F, CY + 68, 0.75F, PartyGfx.TEXT);
 
 		button(g, PW / 2 - 80, CY + 86, 160, 22, confirmLeave ? "Click again to confirm" : "Leave party", STYLE_DANGER, true, () -> {
 			if (!confirmLeave)
@@ -690,35 +678,35 @@ public class PartyScreen extends Screen {
 	// ---- CREATE PARTY (no party) ----
 	private void createPage(GuiGraphics g) {
 		PartyGfx.icon(g, PartyGfx.ICON_SHIELD, PW / 2 - 17, CY + 8, 5, PartyGfx.PURPLE);
-		PartyGfx.outlinedC(g, "Create your party", PW / 2.0F, CY + 54, 1.2F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
+		EldervaleV2.outlinedC(g, "Create your party", PW / 2.0F, CY + 54, 1.2F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
 		String sub = "Up to " + PartyClientState.maxMembers + " players. Only the leader can invite.";
-		PartyGfx.plain(g, sub, PW / 2.0F - PartyGfx.width(sub, 0.75F) / 2.0F, CY + 70, 0.75F, PartyGfx.TEXT);
+		EldervaleV2.plain(g, sub, PW / 2.0F - EldervaleV2.width(sub, 0.75F) / 2.0F, CY + 70, 0.75F, PartyGfx.TEXT);
 
 		drawField(g, createField, PW / 2 - 100, CY + 86, 200, 22);
 		button(g, PW / 2 - 50, CY + 114, 100, 22, "Create", STYLE_SUCCESS, createField.text.trim().length() >= 3, this::createParty);
 
 		String hint = "3 to 16 characters: letters, numbers, spaces.";
-		PartyGfx.plain(g, hint, PW / 2.0F - PartyGfx.width(hint, 0.6F) / 2.0F, CY + 142, 0.6F, PartyGfx.MUTED);
+		EldervaleV2.plain(g, hint, PW / 2.0F - EldervaleV2.width(hint, 0.6F) / 2.0F, CY + 142, 0.6F, PartyGfx.MUTED);
 	}
 
 	// ---- INVITES (no party) ----
 	private void invitesPage(GuiGraphics g) {
 		if (!PartyClientState.hasInvite()) {
-			PartyGfx.icon(g, PartyGfx.ICON_MAIL, PW / 2 - 18, CY + 30, 4, 0xFF5A5468);
+			PartyGfx.icon(g, PartyGfx.ICON_MAIL, PW / 2 - 18, CY + 30, 4, 0xff81949e);
 			centerNote(g, "No pending invites.", CY + 66);
 			String hint = "When a leader invites you, a notification appears here.";
-			PartyGfx.plain(g, hint, PW / 2.0F - PartyGfx.width(hint, 0.65F) / 2.0F, CY + 82, 0.65F, PartyGfx.MUTED);
+			EldervaleV2.plain(g, hint, PW / 2.0F - EldervaleV2.width(hint, 0.65F) / 2.0F, CY + 82, 0.65F, PartyGfx.MUTED);
 			return;
 		}
 		PartyGfx.inset(g, PW / 2 - 130, CY + 8, 260, 134);
 		PartyGfx.icon(g, PartyGfx.ICON_MAIL, PW / 2 - 13, CY + 16, 3, PartyGfx.GOLD_LIGHT);
-		PartyGfx.outlinedC(g, PartyClientState.inviteFrom + " invited you to", PW / 2.0F, CY + 46, 0.85F, PartyGfx.TEXT, PartyGfx.BLACK);
-		PartyGfx.outlinedC(g, PartyGfx.ellipsize(PartyClientState.inviteParty, 230.0F, 1.2F), PW / 2.0F, CY + 60, 1.2F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
+		EldervaleV2.outlinedC(g, PartyClientState.inviteFrom + " invited you to", PW / 2.0F, CY + 46, 0.85F, PartyGfx.TEXT, PartyGfx.BLACK);
+		EldervaleV2.outlinedC(g, EldervaleV2.ellipsize(PartyClientState.inviteParty, 230.0F, 1.2F), PW / 2.0F, CY + 60, 1.2F, PartyGfx.GOLD_LIGHT, PartyGfx.BLACK);
 
 		long leftMs = Math.max(0L, PartyClientState.inviteDeadlineMs - System.currentTimeMillis());
 		PartyGfx.bar(g, PW / 2 - 100, CY + 84, 200, 5, leftMs / 60000.0, PartyGfx.PURPLE, PartyGfx.shade(PartyGfx.PURPLE, 0.5F));
 		String left = "Expires in " + (leftMs / 1000L + 1L) + "s";
-		PartyGfx.plain(g, left, PW / 2.0F - PartyGfx.width(left, 0.65F) / 2.0F, CY + 94, 0.65F, PartyGfx.MUTED);
+		EldervaleV2.plain(g, left, PW / 2.0F - EldervaleV2.width(left, 0.65F) / 2.0F, CY + 94, 0.65F, PartyGfx.MUTED);
 
 		button(g, PW / 2 - 106, CY + 110, 100, 22, "Accept", STYLE_SUCCESS, true, () -> send(PartyActionPayload.ACCEPT, ""));
 		button(g, PW / 2 + 6, CY + 110, 100, 22, "Decline", STYLE_DANGER, true, () -> send(PartyActionPayload.DECLINE, ""));
