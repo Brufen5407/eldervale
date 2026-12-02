@@ -424,7 +424,7 @@ public class FancyClassScreen extends AbstractContainerScreen<ClassselectionMenu
 		int c = CLASSES[page].color();
 
 		// glow in the colour of the class, then the frame
-		UiKit.glassPanel(g, 0, 0, PW, PH, c.color() & 0xFFFFFF);
+		UiKit.glassPanel(g, 0, 0, PW, PH, c & 0xFFFFFF);
 
 		// pointed title banner
 		UiKit.banner(g, PW / 2, 4, 220, 20, 0xF0243A69, 0xF00B1635, 0.9F, false);
