@@ -1,0 +1,15 @@
+VALIDAZIONE STRUTTURALE & RENDERING • ELDERVALE
+
+iron_sword: PASS | 46 elements | 256x256 | UV, texture, format, display, renders, icon
+iron_shield: PASS | 116 elements | 512x512 | UV, texture, format, display, renders, icon
+iron_cleaver: PASS | 43 elements | 256x256 | UV, texture, format, display, renders, icon
+ashwood_bow: PASS | 39 elements | 256x256 | UV, texture, format, display, renders, icon
+apprentice_staff: PASS | 32 elements | 256x256 | UV, texture, format, display, renders, icon
+twin_fangs: PASS | 30 elements | 128x128 | UV, texture, format, display, renders, icon
+fighters_wraps: PASS | 47 elements | 256x256 | UV, texture, format, display, renders, icon
+feral_claws: PASS | 39 elements | 256x256 | UV, texture, format, display, renders, icon
+brewcaster: PASS | 39 elements | 256x256 | UV, texture, format, display, renders, icon
+runic_saber: PASS | 21 elements | 128x128 | UV, texture, format, display, renders, icon
+
+PASS: tipi, coordinate, rotazioni, 6 UV, texture embed esatta, riferimenti, display, 4 render, icona.
+Non eseguita: apertura in Blockbench e test runtime Minecraft/MCreator.

@@ -1,5 +1,7 @@
 package net.mcreator.eldervale.client.hud;
 
+import net.mcreator.eldervale.client.ui.settings.RpgPreferences;
+
 import net.neoforged.neoforge.client.gui.VanillaGuiLayers;
 import net.neoforged.neoforge.client.event.RenderGuiLayerEvent;
 import net.neoforged.neoforge.client.event.RenderGuiEvent;
@@ -116,8 +118,15 @@ public class PlayerHudOutlinedText {
 		int hpX = cx - 82;
 		int manaX = cx + 16;
 
+		float hs=RpgPreferences.hudScale();
+		g.pose().pushPose();
+		g.pose().translate(cx,h-25,0);
+		g.pose().scale(hs,hs,1);
+		g.pose().translate(-cx,-h+25,0);
 		drawBar(g, hpX, barY, BAR_W, BAR_H, HP.main, HP.trail, HP_TOP, HP_BOTTOM, HP_TRAIL, HP_GEM, num(hp, true) + "/" + num(maxHp, true), HP.main < 0.25 && maxHp > 0, true, true);
 		drawBar(g, manaX, barY, BAR_W, BAR_H, MANA.main, MANA.trail, MANA_TOP, MANA_BOTTOM, MANA_TRAIL, MANA_GEM, num(mana, true) + "/" + num(maxMana, true), false, true, true);
+
+		g.pose().popPose();
 
 		// ---- Badge livello + XP, a destra della hotbar ----
 		int bs = BADGE_SIZE;
@@ -128,6 +137,11 @@ public class PlayerHudOutlinedText {
 		int xpW = Math.max(30, Math.min(XP_MAX_W, w - 10 - xpX));
 		int xpY = by + bs / 2 - XP_H / 2;
 
+		float xs=Math.min(hs,Math.max(0.55F,(w-5F-bx)/(xpX+xpW-bx+5F)));
+		g.pose().pushPose();
+		g.pose().translate(bx,h-6,0);
+		g.pose().scale(xs,xs,1);
+		g.pose().translate(-bx,-h+6,0);
 		drawBar(g, xpX, xpY, xpW, XP_H, XP.main, XP.main, XP_TOP, XP_BOTTOM, 0, XP_GEM, num(xp, false) + " / " + num(maxXp, false), false, false, true);
 
 		chamfer(g, bx - 2, by - 2, bs + 4, bs + 4, 5, FRAME_DARK);
@@ -144,6 +158,7 @@ public class PlayerHudOutlinedText {
 		float areaH = bs - 9;
 		float lvlY = areaTop + (areaH - 7 * lvlScale) / 2.0F;
 		drawCentered(g, lvl, bx + bs / 2.0F, lvlY, TEXT_ORANGE, OUTLINE_BROWN, lvlScale);
+		g.pose().popPose();
 	}
 
 	// ---- Utilità ----

@@ -33,7 +33,8 @@ public class RpgMenuClientEvents {
 		while (OPEN.consumeClick()) {
 			if (mc.player == null || mc.screen != null)
 				continue;
-			mc.setScreen(new RpgMenuScreen(null, RpgMenuScreen.Tab.CHARACTER));
+			mc.setScreen(new RpgMenuScreen(null, null));
 		}
 	}
 }
+

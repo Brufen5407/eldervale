@@ -1,0 +1,3928 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "Iron Cleaver",
+  "model_identifier": "iron_cleaver",
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "resolution": {
+    "width": 256,
+    "height": 256
+  },
+  "elements": [
+    {
+      "name": "Oak haft",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.34,
+        -4.7,
+        7.29
+      ],
+      "to": [
+        6.76,
+        19.4,
+        8.71
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        7.35,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            2,
+            18,
+            103
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            22,
+            2,
+            28,
+            103
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            8,
+            103
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            2,
+            38,
+            103
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            215,
+            154,
+            221,
+            160
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            205,
+            154,
+            211,
+            160
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "99630d99-0203-5d13-858c-93252cba764e"
+    },
+    {
+      "name": "Iron pommel",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.975,
+        -5.175,
+        6.925
+      ],
+      "to": [
+        7.125,
+        -3.625,
+        9.075
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        -4.4,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            67,
+            142,
+            76,
+            149
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            142,
+            89,
+            149
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            54,
+            142,
+            63,
+            149
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            93,
+            142,
+            102,
+            149
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            230,
+            107,
+            239,
+            116
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            217,
+            107,
+            226,
+            116
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "966ed19d-2cd4-51e4-a286-08eb8cfa1940"
+    },
+    {
+      "name": "Pommel rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.71,
+        -4.74,
+        6.775
+      ],
+      "to": [
+        6.39,
+        -4.06,
+        6.985
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        -4.4,
+        6.88
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            52,
+            192,
+            55,
+            195
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            59,
+            192,
+            62,
+            195
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            164,
+            192,
+            166,
+            195
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            170,
+            192,
+            172,
+            195
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            29,
+            212,
+            32,
+            214
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            22,
+            212,
+            25,
+            214
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "cb90558b-4ac3-50b1-a6ee-2c78c84aff3c"
+    },
+    {
+      "name": "Pommel rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.71,
+        -4.74,
+        9.015
+      ],
+      "to": [
+        6.39,
+        -4.06,
+        9.225
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        -4.4,
+        9.12
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            66,
+            192,
+            69,
+            195
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            73,
+            192,
+            76,
+            195
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            176,
+            192,
+            178,
+            195
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            182,
+            192,
+            184,
+            195
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            43,
+            212,
+            46,
+            214
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            36,
+            212,
+            39,
+            214
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c23ffed7-9dfe-548f-8702-b2780adcb1f9"
+    },
+    {
+      "name": "Red leather binding",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.22,
+        -1.59,
+        7.175
+      ],
+      "to": [
+        6.88,
+        -1.01,
+        8.825
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        -1.3,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            143,
+            199,
+            150,
+            201
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            154,
+            199,
+            161,
+            201
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            132,
+            199,
+            139,
+            201
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            165,
+            199,
+            172,
+            201
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            117,
+            142,
+            124,
+            149
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            106,
+            142,
+            113,
+            149
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "30133aba-cb7a-5c07-b2b6-277d53de29c7"
+    },
+    {
+      "name": "Red leather binding",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.22,
+        -0.87,
+        7.175
+      ],
+      "to": [
+        6.88,
+        -0.29,
+        8.825
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        -0.58,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            187,
+            199,
+            194,
+            201
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            198,
+            199,
+            205,
+            201
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            176,
+            199,
+            183,
+            201
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            209,
+            199,
+            216,
+            201
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            139,
+            142,
+            146,
+            149
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            128,
+            142,
+            135,
+            149
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d77a8624-b998-56a3-80cb-287f3e252d02"
+    },
+    {
+      "name": "Red leather binding",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.22,
+        -0.15,
+        7.175
+      ],
+      "to": [
+        6.88,
+        0.43,
+        8.825
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        0.14,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            231,
+            199,
+            238,
+            201
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            242,
+            199,
+            249,
+            201
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            220,
+            199,
+            227,
+            201
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            206,
+            9,
+            208
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            161,
+            142,
+            168,
+            149
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            150,
+            142,
+            157,
+            149
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "5a02d531-df9c-536b-8122-1b295abb96e1"
+    },
+    {
+      "name": "Red leather binding",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.22,
+        0.57,
+        7.175
+      ],
+      "to": [
+        6.88,
+        1.15,
+        8.825
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        0.86,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            24,
+            206,
+            31,
+            208
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            35,
+            206,
+            42,
+            208
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            13,
+            206,
+            20,
+            208
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            46,
+            206,
+            53,
+            208
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            183,
+            142,
+            190,
+            149
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            172,
+            142,
+            179,
+            149
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e0c00a6c-a429-5003-9e77-a7930c6f2051"
+    },
+    {
+      "name": "Red leather binding",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.22,
+        1.29,
+        7.175
+      ],
+      "to": [
+        6.88,
+        1.87,
+        8.825
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        1.58,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            68,
+            206,
+            75,
+            208
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            79,
+            206,
+            86,
+            208
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            57,
+            206,
+            64,
+            208
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            90,
+            206,
+            97,
+            208
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            205,
+            142,
+            212,
+            149
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            194,
+            142,
+            201,
+            149
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e5d87680-8919-5893-99c8-d6918df6f6ea"
+    },
+    {
+      "name": "Red leather binding",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.22,
+        2.01,
+        7.175
+      ],
+      "to": [
+        6.88,
+        2.59,
+        8.825
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        2.3,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            112,
+            206,
+            119,
+            208
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            123,
+            206,
+            130,
+            208
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            101,
+            206,
+            108,
+            208
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            134,
+            206,
+            141,
+            208
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            227,
+            142,
+            234,
+            149
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            216,
+            142,
+            223,
+            149
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6731a0dc-3397-582d-b615-bb3ee436afdc"
+    },
+    {
+      "name": "Red leather binding",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.22,
+        2.73,
+        7.175
+      ],
+      "to": [
+        6.88,
+        3.31,
+        8.825
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        3.02,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            156,
+            206,
+            163,
+            208
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            167,
+            206,
+            174,
+            208
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            145,
+            206,
+            152,
+            208
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            178,
+            206,
+            185,
+            208
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            154,
+            9,
+            161
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            238,
+            142,
+            245,
+            149
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "00517463-466d-59f8-94bc-6281c5ccc46a"
+    },
+    {
+      "name": "Red leather binding",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.22,
+        3.45,
+        7.175
+      ],
+      "to": [
+        6.88,
+        4.03,
+        8.825
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        3.74,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            200,
+            206,
+            207,
+            208
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            211,
+            206,
+            218,
+            208
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            189,
+            206,
+            196,
+            208
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            222,
+            206,
+            229,
+            208
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            24,
+            154,
+            31,
+            161
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            13,
+            154,
+            20,
+            161
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c04cbefa-2171-58a8-8671-181bbef7534f"
+    },
+    {
+      "name": "Loose red wrap A",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.87,
+        -1.85,
+        8.19
+      ],
+      "to": [
+        5.33,
+        0.15,
+        8.41
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.1,
+        -0.85,
+        8.3
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            36,
+            142,
+            38,
+            150
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            42,
+            142,
+            44,
+            150
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            30,
+            142,
+            32,
+            150
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            142,
+            50,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            140,
+            212,
+            142,
+            214
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            134,
+            212,
+            136,
+            214
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "3e1df452-62d7-5789-b945-3a76a682b894"
+    },
+    {
+      "name": "Loose red wrap B",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.71,
+        -2.075,
+        8.135
+      ],
+      "to": [
+        7.19,
+        -0.425,
+        8.365
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.95,
+        -1.25,
+        8.25
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            41,
+            154,
+            43,
+            161
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            47,
+            154,
+            49,
+            161
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            35,
+            154,
+            37,
+            161
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            53,
+            154,
+            55,
+            161
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            152,
+            212,
+            154,
+            214
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            146,
+            212,
+            148,
+            214
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b2f7d2e7-74b7-50ed-b88f-c9f40b463196"
+    },
+    {
+      "name": "Haft head collar",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.725,
+        11.9,
+        6.725
+      ],
+      "to": [
+        7.375,
+        20.1,
+        9.275
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        16.0,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            57,
+            2,
+            68,
+            36
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            72,
+            2,
+            83,
+            36
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            42,
+            2,
+            53,
+            36
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            87,
+            2,
+            98,
+            36
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            62,
+            107,
+            73,
+            118
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            47,
+            107,
+            58,
+            118
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b9dc34a4-657f-5a04-8b22-a862d6ad963e"
+    },
+    {
+      "name": "Iron collar top",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.625,
+        19.6,
+        6.65
+      ],
+      "to": [
+        7.475,
+        20.5,
+        9.35
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        20.05,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            184,
+            14,
+            188
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            18,
+            184,
+            30,
+            188
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            34,
+            184,
+            45,
+            188
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            49,
+            184,
+            60,
+            188
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            31,
+            107,
+            43,
+            118
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            15,
+            107,
+            27,
+            118
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "4dc348fc-dd13-51e6-bb62-82ac3fa2ec86"
+    },
+    {
+      "name": "Iron collar bottom",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.69,
+        11.44,
+        6.64
+      ],
+      "to": [
+        7.41,
+        12.36,
+        9.36
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        11.9,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            79,
+            184,
+            90,
+            188
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            94,
+            184,
+            105,
+            188
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            64,
+            184,
+            75,
+            188
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            109,
+            184,
+            120,
+            188
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            92,
+            107,
+            103,
+            118
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            77,
+            107,
+            88,
+            118
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "4053db4a-d171-5984-a84a-43eeb6907aaa"
+    },
+    {
+      "name": "Counterweight",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        2.875,
+        15.45,
+        6.74
+      ],
+      "to": [
+        4.925,
+        19.85,
+        9.26
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        3.9,
+        17.65,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            240,
+            2,
+            249,
+            20
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            107,
+            11,
+            125
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            210,
+            2,
+            221,
+            20
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            225,
+            2,
+            236,
+            20
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            120,
+            107,
+            129,
+            118
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            107,
+            107,
+            116,
+            118
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "490a1288-78c5-52db-bb18-388782ba3d28"
+    },
+    {
+      "name": "Counterweight cheek",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        2.49,
+        15.375,
+        6.66
+      ],
+      "to": [
+        3.21,
+        19.925,
+        9.34
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        2.85,
+        17.65,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            196,
+            2,
+            199,
+            21
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            203,
+            2,
+            206,
+            21
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            166,
+            2,
+            177,
+            21
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            181,
+            2,
+            192,
+            21
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            140,
+            107,
+            143,
+            118
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            133,
+            107,
+            136,
+            118
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "752527d8-b611-5e43-9c94-d2885bcf0c89"
+    },
+    {
+      "name": "Cleaver iron cheek",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.25,
+        10.0,
+        7.38
+      ],
+      "to": [
+        10.38,
+        11.35,
+        8.62
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.815,
+        10.675,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            171,
+            154,
+            184,
+            160
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            188,
+            154,
+            201,
+            160
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            225,
+            154,
+            230,
+            160
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            234,
+            154,
+            239,
+            160
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            236,
+            175,
+            249,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            219,
+            175,
+            232,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "35f2258a-34db-5f14-81f8-770de60f6f50"
+    },
+    {
+      "name": "Cleaver cutting edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.38,
+        10.0,
+        7.55
+      ],
+      "to": [
+        11.0,
+        11.35,
+        8.45
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.69,
+        10.675,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            77,
+            165,
+            80,
+            171
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            84,
+            165,
+            87,
+            171
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            29,
+            165,
+            33,
+            171
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            37,
+            165,
+            41,
+            171
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            131,
+            184,
+            134,
+            188
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            124,
+            184,
+            127,
+            188
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7c7a4ea7-ed50-57bf-9038-4569b7193541"
+    },
+    {
+      "name": "Cleaver iron cheek",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.25,
+        11.35,
+        7.38
+      ],
+      "to": [
+        12.18,
+        12.7,
+        8.62
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.715,
+        12.025,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            121,
+            154,
+            142,
+            160
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            146,
+            154,
+            167,
+            160
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            243,
+            154,
+            248,
+            160
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            165,
+            7,
+            171
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            194,
+            175,
+            215,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            169,
+            175,
+            190,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "127e23a1-3fe2-5aa0-8c77-f9749fc8a7a3"
+    },
+    {
+      "name": "Cleaver cutting edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        12.18,
+        11.35,
+        7.55
+      ],
+      "to": [
+        12.8,
+        12.7,
+        8.45
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        12.49,
+        12.025,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            91,
+            165,
+            94,
+            171
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            98,
+            165,
+            101,
+            171
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            45,
+            165,
+            49,
+            171
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            53,
+            165,
+            57,
+            171
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            145,
+            184,
+            148,
+            188
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            138,
+            184,
+            141,
+            188
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "1bbb4964-9ed7-5501-9dd4-612b38df909a"
+    },
+    {
+      "name": "Cleaver iron cheek",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.25,
+        12.7,
+        7.38
+      ],
+      "to": [
+        13.58,
+        14.1,
+        8.62
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.415,
+        13.4,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            59,
+            154,
+            86,
+            160
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            90,
+            154,
+            117,
+            160
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            11,
+            165,
+            16,
+            171
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            20,
+            165,
+            25,
+            171
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            138,
+            175,
+            165,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            107,
+            175,
+            134,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b02d1284-bce1-5df2-863b-483808aacc7f"
+    },
+    {
+      "name": "Cleaver cutting edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        13.58,
+        12.7,
+        7.55
+      ],
+      "to": [
+        14.2,
+        14.1,
+        8.45
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        13.89,
+        13.4,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            105,
+            165,
+            108,
+            171
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            112,
+            165,
+            115,
+            171
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            61,
+            165,
+            65,
+            171
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            69,
+            165,
+            73,
+            171
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            159,
+            184,
+            162,
+            188
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            152,
+            184,
+            155,
+            188
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e532faa3-ba08-5aec-8bf1-e0abd61bb0a4"
+    },
+    {
+      "name": "Cleaver iron cheek",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.25,
+        14.1,
+        7.38
+      ],
+      "to": [
+        14.58,
+        16.0,
+        8.62
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.915,
+        15.05,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            115,
+            129,
+            146,
+            137
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            150,
+            129,
+            181,
+            137
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            185,
+            129,
+            190,
+            137
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            194,
+            129,
+            199,
+            137
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            175,
+            33,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            193,
+            165,
+            224,
+            170
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d03f6d5b-cff6-58ce-aa1e-346bc0c29909"
+    },
+    {
+      "name": "Cleaver cutting edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        14.58,
+        14.1,
+        7.55
+      ],
+      "to": [
+        15.2,
+        16.0,
+        8.45
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        14.89,
+        15.05,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            142,
+            5,
+            150
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            9,
+            142,
+            12,
+            150
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            221,
+            129,
+            225,
+            137
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            229,
+            129,
+            233,
+            137
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            173,
+            184,
+            176,
+            188
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            166,
+            184,
+            169,
+            188
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c1c01007-e06a-571e-9115-886cc6b94512"
+    },
+    {
+      "name": "Cleaver iron cheek",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.25,
+        16.0,
+        7.38
+      ],
+      "to": [
+        15.08,
+        18.0,
+        8.62
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.165,
+        17.0,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            41,
+            129,
+            74,
+            137
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            78,
+            129,
+            111,
+            137
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            203,
+            129,
+            208,
+            137
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            212,
+            129,
+            217,
+            137
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            156,
+            165,
+            189,
+            170
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            119,
+            165,
+            152,
+            170
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "1bcc70a8-ca5d-516b-a727-d8fe6afe9e52"
+    },
+    {
+      "name": "Cleaver cutting edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        15.08,
+        16.0,
+        7.55
+      ],
+      "to": [
+        15.7,
+        18.0,
+        8.45
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        15.39,
+        17.0,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            142,
+            19,
+            150
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            23,
+            142,
+            26,
+            150
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            237,
+            129,
+            241,
+            137
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            245,
+            129,
+            249,
+            137
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            187,
+            184,
+            190,
+            188
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            180,
+            184,
+            183,
+            188
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "2e402a9f-d469-53cc-ad65-d9029481b6ae"
+    },
+    {
+      "name": "Cleaver iron cheek",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.25,
+        18.0,
+        7.38
+      ],
+      "to": [
+        14.73,
+        20.15,
+        8.62
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.99,
+        19.075,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            147,
+            107,
+            178,
+            116
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            182,
+            107,
+            213,
+            116
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            243,
+            107,
+            248,
+            116
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            129,
+            7,
+            138
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            72,
+            175,
+            103,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            37,
+            175,
+            68,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "caee5424-f26f-5d57-9ef7-f8d4cb2e1019"
+    },
+    {
+      "name": "Cleaver cutting edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        14.73,
+        18.0,
+        7.55
+      ],
+      "to": [
+        15.35,
+        20.15,
+        8.45
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        15.04,
+        19.075,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            27,
+            129,
+            30,
+            138
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            34,
+            129,
+            37,
+            138
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            11,
+            129,
+            15,
+            138
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            19,
+            129,
+            23,
+            138
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            201,
+            184,
+            204,
+            188
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            194,
+            184,
+            197,
+            188
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d97d3d82-c888-50b6-a3fc-948ab793c32e"
+    },
+    {
+      "name": "Socket reinforcement",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.325,
+        12.825,
+        6.49
+      ],
+      "to": [
+        6.775,
+        19.275,
+        6.71
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        16.05,
+        6.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            102,
+            2,
+            108,
+            29
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            112,
+            2,
+            118,
+            29
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            142,
+            2,
+            144,
+            29
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            148,
+            2,
+            150,
+            29
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            243,
+            206,
+            249,
+            208
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            233,
+            206,
+            239,
+            208
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b9aaae8a-4267-54c2-83cd-c99912154ad0"
+    },
+    {
+      "name": "Socket rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.74,
+        13.39,
+        6.26
+      ],
+      "to": [
+        6.36,
+        14.01,
+        6.52
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        13.7,
+        6.39
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            192,
+            83,
+            195
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            87,
+            192,
+            90,
+            195
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            188,
+            192,
+            190,
+            195
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            194,
+            192,
+            196,
+            195
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            57,
+            212,
+            60,
+            214
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            50,
+            212,
+            53,
+            214
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c7b4eb92-2c1a-58d7-af53-3e7ad91b68c4"
+    },
+    {
+      "name": "Socket rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.74,
+        17.59,
+        6.26
+      ],
+      "to": [
+        6.36,
+        18.21,
+        6.52
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        17.9,
+        6.39
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            94,
+            192,
+            97,
+            195
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            101,
+            192,
+            104,
+            195
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            200,
+            192,
+            202,
+            195
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            206,
+            192,
+            208,
+            195
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            71,
+            212,
+            74,
+            214
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            64,
+            212,
+            67,
+            214
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "99da827e-8a87-59bf-8d68-7cdcbd3ad561"
+    },
+    {
+      "name": "Blade shoulder reinforcement",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.275,
+        18.19,
+        7.13
+      ],
+      "to": [
+        12.325,
+        19.01,
+        7.35
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.8,
+        18.6,
+        7.24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            208,
+            184,
+            229,
+            187
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            233,
+            184,
+            254,
+            187
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            212,
+            192,
+            214,
+            195
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            218,
+            192,
+            220,
+            195
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            57,
+            199,
+            78,
+            201
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            199,
+            53,
+            201
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "bee436fb-1c3f-5c52-ac9b-3f0c02f79ba8"
+    },
+    {
+      "name": "Shoulder rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        11.36,
+        18.31,
+        6.955
+      ],
+      "to": [
+        11.94,
+        18.89,
+        7.165
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.65,
+        18.6,
+        7.06
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            170,
+            212,
+            172,
+            214
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            176,
+            212,
+            178,
+            214
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            164,
+            212,
+            166,
+            214
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            188,
+            212,
+            190,
+            214
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            182,
+            212,
+            184,
+            214
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            158,
+            212,
+            160,
+            214
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f21c9a83-dcaf-5ee2-bacf-4eb2c514c19b"
+    },
+    {
+      "name": "Blade lower rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.79,
+        13.16,
+        7.115
+      ],
+      "to": [
+        9.41,
+        13.78,
+        7.325
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.1,
+        13.47,
+        7.22
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            108,
+            192,
+            111,
+            195
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            115,
+            192,
+            118,
+            195
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            224,
+            192,
+            226,
+            195
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            230,
+            192,
+            232,
+            195
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            85,
+            212,
+            88,
+            214
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            78,
+            212,
+            81,
+            214
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "52793b32-13be-5700-8799-739bdec61c5e"
+    },
+    {
+      "name": "Socket reinforcement",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.325,
+        12.825,
+        9.29
+      ],
+      "to": [
+        6.775,
+        19.275,
+        9.51
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        16.05,
+        9.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            122,
+            2,
+            128,
+            29
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            132,
+            2,
+            138,
+            29
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            154,
+            2,
+            156,
+            29
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            160,
+            2,
+            162,
+            29
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            12,
+            212,
+            18,
+            214
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            212,
+            8,
+            214
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "31d95035-64f9-5c86-b9a1-320d2291fdab"
+    },
+    {
+      "name": "Socket rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.74,
+        13.39,
+        9.48
+      ],
+      "to": [
+        6.36,
+        14.01,
+        9.74
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        13.7,
+        9.61
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            122,
+            192,
+            125,
+            195
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            129,
+            192,
+            132,
+            195
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            236,
+            192,
+            238,
+            195
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            242,
+            192,
+            244,
+            195
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            99,
+            212,
+            102,
+            214
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            92,
+            212,
+            95,
+            214
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "4ceb5262-6b51-5053-8cc8-cf94dda94313"
+    },
+    {
+      "name": "Socket rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.74,
+        17.59,
+        9.48
+      ],
+      "to": [
+        6.36,
+        18.21,
+        9.74
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.05,
+        17.9,
+        9.61
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            136,
+            192,
+            139,
+            195
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            143,
+            192,
+            146,
+            195
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            248,
+            192,
+            250,
+            195
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            199,
+            4,
+            202
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            113,
+            212,
+            116,
+            214
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            106,
+            212,
+            109,
+            214
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "fa41e171-bc8b-51b2-962b-275960714742"
+    },
+    {
+      "name": "Blade shoulder reinforcement",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.275,
+        18.19,
+        8.65
+      ],
+      "to": [
+        12.325,
+        19.01,
+        8.87
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.8,
+        18.6,
+        8.76
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            192,
+            23,
+            195
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            27,
+            192,
+            48,
+            195
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8,
+            199,
+            10,
+            202
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            14,
+            199,
+            16,
+            202
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            107,
+            199,
+            128,
+            201
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            82,
+            199,
+            103,
+            201
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "0f7aa39a-f4cb-57c9-92c1-6cd21c3bdeae"
+    },
+    {
+      "name": "Shoulder rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        11.36,
+        18.31,
+        8.835
+      ],
+      "to": [
+        11.94,
+        18.89,
+        9.045
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.65,
+        18.6,
+        8.94
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            206,
+            212,
+            208,
+            214
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            212,
+            212,
+            214,
+            214
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            200,
+            212,
+            202,
+            214
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            224,
+            212,
+            226,
+            214
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            218,
+            212,
+            220,
+            214
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            194,
+            212,
+            196,
+            214
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8d19c4d7-5b6d-5859-af22-d3382c35d748"
+    },
+    {
+      "name": "Blade lower rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.79,
+        13.16,
+        8.675
+      ],
+      "to": [
+        9.41,
+        13.78,
+        8.885
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.1,
+        13.47,
+        8.78
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            150,
+            192,
+            153,
+            195
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            157,
+            192,
+            160,
+            195
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            20,
+            199,
+            22,
+            202
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            26,
+            199,
+            28,
+            202
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            127,
+            212,
+            130,
+            214
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            120,
+            212,
+            123,
+            214
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "beb8aa69-a6c6-5dce-ba82-82decbd54f66"
+    }
+  ],
+  "outliner": [
+    "99630d99-0203-5d13-858c-93252cba764e",
+    "966ed19d-2cd4-51e4-a286-08eb8cfa1940",
+    "cb90558b-4ac3-50b1-a6ee-2c78c84aff3c",
+    "c23ffed7-9dfe-548f-8702-b2780adcb1f9",
+    "30133aba-cb7a-5c07-b2b6-277d53de29c7",
+    "d77a8624-b998-56a3-80cb-287f3e252d02",
+    "5a02d531-df9c-536b-8122-1b295abb96e1",
+    "e0c00a6c-a429-5003-9e77-a7930c6f2051",
+    "e5d87680-8919-5893-99c8-d6918df6f6ea",
+    "6731a0dc-3397-582d-b615-bb3ee436afdc",
+    "00517463-466d-59f8-94bc-6281c5ccc46a",
+    "c04cbefa-2171-58a8-8671-181bbef7534f",
+    "3e1df452-62d7-5789-b945-3a76a682b894",
+    "b2f7d2e7-74b7-50ed-b88f-c9f40b463196",
+    "b9dc34a4-657f-5a04-8b22-a862d6ad963e",
+    "4dc348fc-dd13-51e6-bb62-82ac3fa2ec86",
+    "4053db4a-d171-5984-a84a-43eeb6907aaa",
+    "490a1288-78c5-52db-bb18-388782ba3d28",
+    "752527d8-b611-5e43-9c94-d2885bcf0c89",
+    "35f2258a-34db-5f14-81f8-770de60f6f50",
+    "7c7a4ea7-ed50-57bf-9038-4569b7193541",
+    "127e23a1-3fe2-5aa0-8c77-f9749fc8a7a3",
+    "1bbb4964-9ed7-5501-9dd4-612b38df909a",
+    "b02d1284-bce1-5df2-863b-483808aacc7f",
+    "e532faa3-ba08-5aec-8bf1-e0abd61bb0a4",
+    "d03f6d5b-cff6-58ce-aa1e-346bc0c29909",
+    "c1c01007-e06a-571e-9115-886cc6b94512",
+    "1bcc70a8-ca5d-516b-a727-d8fe6afe9e52",
+    "2e402a9f-d469-53cc-ad65-d9029481b6ae",
+    "caee5424-f26f-5d57-9ef7-f8d4cb2e1019",
+    "d97d3d82-c888-50b6-a3fc-948ab793c32e",
+    "b9aaae8a-4267-54c2-83cd-c99912154ad0",
+    "c7b4eb92-2c1a-58d7-af53-3e7ad91b68c4",
+    "99da827e-8a87-59bf-8d68-7cdcbd3ad561",
+    "bee436fb-1c3f-5c52-ac9b-3f0c02f79ba8",
+    "f21c9a83-dcaf-5ee2-bacf-4eb2c514c19b",
+    "52793b32-13be-5700-8799-739bdec61c5e",
+    "31d95035-64f9-5c86-b9a1-320d2291fdab",
+    "4ceb5262-6b51-5053-8cc8-cf94dda94313",
+    "fa41e171-bc8b-51b2-962b-275960714742",
+    "0f7aa39a-f4cb-57c9-92c1-6cd21c3bdeae",
+    "8d19c4d7-5b6d-5859-af22-d3382c35d748",
+    "beb8aa69-a6c6-5dce-ba82-82decbd54f66"
+  ],
+  "textures": [
+    {
+      "path": "",
+      "name": "iron_cleaver.png",
+      "folder": "item",
+      "namespace": "eldervale",
+      "id": "0",
+      "particle": true,
+      "render_mode": "normal",
+      "render_sides": "auto",
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "57a1694d-77c2-502e-ac92-e34f7937729a",
+      "source": "data:image/png;base64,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",
+      "mode": "bitmap",
+      "width": 256,
+      "height": 256,
+      "uv_width": 256,
+      "uv_height": 256
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        22.0,
+        -28.0,
+        -35.0
+      ],
+      "translation": [
+        -0.6998,
+        -0.6408,
+        0.0
+      ],
+      "scale": [
+        0.5897,
+        0.5897,
+        0.5897
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        10.0
+      ],
+      "translation": [
+        -0.8127,
+        4.6089,
+        1.521
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        -10.0
+      ],
+      "translation": [
+        0.8127,
+        4.6089,
+        -1.521
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        10.0
+      ],
+      "translation": [
+        -0.6908,
+        4.9176,
+        1.2929
+      ],
+      "scale": [
+        0.663,
+        0.663,
+        0.663
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        -10.0
+      ],
+      "translation": [
+        0.6908,
+        4.9176,
+        -1.2929
+      ],
+      "scale": [
+        0.663,
+        0.663,
+        0.663
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "scale": [
+        0.4718,
+        0.4718,
+        0.4718
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.5453,
+        0.5453,
+        0.5453
+      ]
+    },
+    "head": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.5897,
+        0.5897,
+        0.5897
+      ]
+    }
+  }
+}

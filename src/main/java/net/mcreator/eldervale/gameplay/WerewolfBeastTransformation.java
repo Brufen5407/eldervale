@@ -20,6 +20,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.core.Holder;
 
 import net.mcreator.eldervale.network.EldervaleModVariables;
+import net.mcreator.eldervale.animation.SkillMotionSignals;
 
 /**
  * Werewolf skill 1: BEAST TRANSFORMATION.
@@ -78,8 +79,10 @@ public class WerewolfBeastTransformation {
 		REMAINING.put(id, left);
 		if ((DURATION_TICKS - left) % REGEN_INTERVAL == 0)
 			player.heal(REGEN_AMOUNT);
-		if (left <= 0)
+		if (left <= 0) {
 			stop(player, v);
+			SkillMotionSignals.send(player, SkillMotionSignals.WEREWOLF_EXIT, 0);
+		}
 	}
 
 	private static void start(ServerPlayer player, EldervaleModVariables.PlayerVariables v) {
@@ -88,6 +91,7 @@ public class WerewolfBeastTransformation {
 		setModifier(player, Attributes.MOVEMENT_SPEED, MOVE_SPEED_ID, MOVE_SPEED_BONUS);
 		v.werewolf_mode = true;
 		v.markSyncDirty();
+		SkillMotionSignals.send(player, SkillMotionSignals.WEREWOLF_ENTER, 0);
 	}
 
 	private static void stop(ServerPlayer player, EldervaleModVariables.PlayerVariables v) {

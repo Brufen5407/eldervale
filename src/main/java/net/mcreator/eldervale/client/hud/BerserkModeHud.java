@@ -1,5 +1,7 @@
 package net.mcreator.eldervale.client.hud;
 
+import net.mcreator.eldervale.client.ui.settings.RpgPreferences;
+
 import net.neoforged.neoforge.client.event.RenderGuiEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -106,11 +108,12 @@ public class BerserkModeHud {
 		int accent = UiKit.lerpColor(ASH, CRIMSON, heat);
 
 		// Anchor the compact panel above the party list, keeping the pop animation centred.
-		float cx = OFFSET_X + W * HUD_SCALE / 2.0F;
-		float cy = OFFSET_Y + H * HUD_SCALE / 2.0F + sink;
+		float hs=HUD_SCALE*RpgPreferences.hudScale();
+		float cx = OFFSET_X + W * hs / 2.0F;
+		float cy = OFFSET_Y + H * hs / 2.0F + sink;
 		g.pose().pushPose();
 		g.pose().translate(cx, cy, 0.0F);
-		g.pose().scale(scale * HUD_SCALE, scale * HUD_SCALE, 1.0F);
+		g.pose().scale(scale * hs, scale * hs, 1.0F);
 		g.pose().translate(-W / 2.0F, -H / 2.0F, 0.0F);
 
 		// ---- glow, heartbeat ----
@@ -255,3 +258,4 @@ public class BerserkModeHud {
 		return x - Math.floor(x);
 	}
 }
+

@@ -1,0 +1,4276 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "Fighter’s Wraps",
+  "model_identifier": "fighters_wraps",
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "resolution": {
+    "width": 256,
+    "height": 256
+  },
+  "elements": [
+    {
+      "name": "Leather fist body",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.875,
+        4.625,
+        5.875
+      ],
+      "to": [
+        10.125,
+        8.875,
+        10.125
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        6.75,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            76,
+            26,
+            94,
+            44
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            98,
+            26,
+            116,
+            44
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            54,
+            26,
+            72,
+            44
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            142,
+            26,
+            160,
+            44
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            120,
+            26,
+            138,
+            44
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            26,
+            50,
+            44
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e9840949-2b5d-599b-8f1a-8e9f564879a7"
+    },
+    {
+      "name": "Padded fist beneath wraps",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.79,
+        4.765,
+        5.92
+      ],
+      "to": [
+        10.21,
+        7.715,
+        10.42
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        6.24,
+        8.17
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            231,
+            26,
+            250,
+            38
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            49,
+            21,
+            61
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            208,
+            26,
+            227,
+            38
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            25,
+            49,
+            44,
+            61
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            145,
+            2,
+            164,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            122,
+            2,
+            141,
+            21
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "33ab4304-2bd6-54b0-a6cf-d91488e759f4"
+    },
+    {
+      "name": "Hollow cuff side",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.735,
+        8.84,
+        5.74
+      ],
+      "to": [
+        6.205,
+        11.26,
+        10.26
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.97,
+        10.05,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            216,
+            49,
+            218,
+            59
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            222,
+            49,
+            224,
+            59
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            49,
+            67,
+            59
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            71,
+            49,
+            90,
+            59
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            174,
+            2,
+            176,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            168,
+            2,
+            170,
+            21
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "906fe596-3b9a-586d-99d3-9158d7291edb"
+    },
+    {
+      "name": "Hollow cuff face",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.19,
+        8.84,
+        5.735
+      ],
+      "to": [
+        9.81,
+        11.26,
+        6.205
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        10.05,
+        5.97
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            140,
+            49,
+            155,
+            59
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            159,
+            49,
+            174,
+            59
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            228,
+            49,
+            230,
+            59
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            234,
+            49,
+            236,
+            59
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            21,
+            164,
+            36,
+            166
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            164,
+            17,
+            166
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "713cc609-885d-5ac4-b69c-49d9344bdecd"
+    },
+    {
+      "name": "Hollow cuff side",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.795,
+        8.84,
+        5.74
+      ],
+      "to": [
+        10.265,
+        11.26,
+        10.26
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.03,
+        10.05,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            240,
+            49,
+            242,
+            59
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            246,
+            49,
+            248,
+            59
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            94,
+            49,
+            113,
+            59
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            117,
+            49,
+            136,
+            59
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            186,
+            2,
+            188,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            180,
+            2,
+            182,
+            21
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f835f554-072d-55ed-aa0a-9e59a148e2e5"
+    },
+    {
+      "name": "Hollow cuff face",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.19,
+        8.84,
+        9.795
+      ],
+      "to": [
+        9.81,
+        11.26,
+        10.265
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        10.05,
+        10.03
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            178,
+            49,
+            193,
+            59
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            197,
+            49,
+            212,
+            59
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            252,
+            49,
+            254,
+            59
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            65,
+            4,
+            75
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            59,
+            164,
+            74,
+            166
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            40,
+            164,
+            55,
+            166
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "cd26e19d-784b-5e08-bb2a-f6b07c0f650b"
+    },
+    {
+      "name": "Cuff rim side",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.64,
+        10.94,
+        5.65
+      ],
+      "to": [
+        6.12,
+        11.36,
+        10.35
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.88,
+        11.15,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            78,
+            164,
+            80,
+            166
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            84,
+            164,
+            86,
+            166
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            152,
+            128,
+            172,
+            130
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            176,
+            128,
+            196,
+            130
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8,
+            2,
+            10,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            4,
+            22
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "3a4ff6fb-d4fb-59e7-b7f0-1b4e2df80816"
+    },
+    {
+      "name": "Cuff rim face",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.11,
+        10.94,
+        5.64
+      ],
+      "to": [
+        9.89,
+        11.36,
+        6.12
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        11.15,
+        5.88
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            110,
+            158,
+            126,
+            160
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            130,
+            158,
+            146,
+            160
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            90,
+            164,
+            92,
+            166
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            96,
+            164,
+            98,
+            166
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            150,
+            158,
+            166,
+            160
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            90,
+            158,
+            106,
+            160
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "1b432fef-62a1-53af-85c5-cbb342bad2df"
+    },
+    {
+      "name": "Cuff rim side",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.88,
+        10.94,
+        5.65
+      ],
+      "to": [
+        10.36,
+        11.36,
+        10.35
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.12,
+        11.15,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            102,
+            164,
+            104,
+            166
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            108,
+            164,
+            110,
+            166
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            200,
+            128,
+            220,
+            130
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            224,
+            128,
+            244,
+            130
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            20,
+            2,
+            22,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            14,
+            2,
+            16,
+            22
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6f467777-5401-5f75-b9cd-7ea920d07656"
+    },
+    {
+      "name": "Cuff rim face",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.11,
+        10.94,
+        9.88
+      ],
+      "to": [
+        9.89,
+        11.36,
+        10.36
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        11.15,
+        10.12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            190,
+            158,
+            206,
+            160
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            210,
+            158,
+            226,
+            160
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            114,
+            164,
+            116,
+            166
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            120,
+            164,
+            122,
+            166
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            230,
+            158,
+            246,
+            160
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            170,
+            158,
+            186,
+            160
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8797fc35-ae8d-5c56-a66c-ef337066b119"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.58,
+        10.225,
+        5.71
+      ],
+      "to": [
+        5.86,
+        10.915,
+        10.29
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.72,
+        10.57,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            71,
+            114,
+            73,
+            117
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            77,
+            114,
+            79,
+            117
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            194,
+            100,
+            213,
+            103
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            217,
+            100,
+            236,
+            103
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            198,
+            2,
+            200,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            192,
+            2,
+            194,
+            21
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a7178f44-86f1-5dde-a628-7630b5c93a66"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.66,
+        10.225,
+        5.585
+      ],
+      "to": [
+        10.34,
+        10.915,
+        5.855
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        10.57,
+        5.72
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            65,
+            28,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            65,
+            52,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            83,
+            114,
+            85,
+            117
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            89,
+            114,
+            91,
+            117
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            26,
+            134,
+            46,
+            136
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            134,
+            22,
+            136
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c33ca1eb-ca04-5531-8669-e6e7281ec2a3"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.14,
+        10.225,
+        5.71
+      ],
+      "to": [
+        10.42,
+        10.915,
+        10.29
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.28,
+        10.57,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            95,
+            114,
+            97,
+            117
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            101,
+            114,
+            103,
+            117
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            107,
+            21,
+            110
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            25,
+            107,
+            44,
+            110
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            210,
+            2,
+            212,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            204,
+            2,
+            206,
+            21
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "189f0f37-7dd3-5fad-b0fd-2f24dc69f47a"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.66,
+        10.225,
+        10.145
+      ],
+      "to": [
+        10.34,
+        10.915,
+        10.415
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        10.57,
+        10.28
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            56,
+            65,
+            76,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            65,
+            100,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            107,
+            114,
+            109,
+            117
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            113,
+            114,
+            115,
+            117
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            74,
+            134,
+            94,
+            136
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            50,
+            134,
+            70,
+            136
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "3ea046d2-a19c-53ff-8d6d-f0db46ddcd41"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.58,
+        9.455,
+        5.71
+      ],
+      "to": [
+        5.86,
+        10.145,
+        10.29
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.72,
+        9.8,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            119,
+            114,
+            121,
+            117
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            125,
+            114,
+            127,
+            117
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            107,
+            67,
+            110
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            71,
+            107,
+            90,
+            110
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            222,
+            2,
+            224,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            216,
+            2,
+            218,
+            21
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "fbd495d4-9c37-5525-a645-342ebc2f3ce8"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.66,
+        9.455,
+        5.585
+      ],
+      "to": [
+        10.34,
+        10.145,
+        5.855
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        9.8,
+        5.72
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            104,
+            65,
+            124,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            128,
+            65,
+            148,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            131,
+            114,
+            133,
+            117
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            137,
+            114,
+            139,
+            117
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            122,
+            134,
+            142,
+            136
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            98,
+            134,
+            118,
+            136
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "71c09795-eaeb-5308-ac31-f2350b052e1e"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.14,
+        9.455,
+        5.71
+      ],
+      "to": [
+        10.42,
+        10.145,
+        10.29
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.28,
+        9.8,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            143,
+            114,
+            145,
+            117
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            149,
+            114,
+            151,
+            117
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            94,
+            107,
+            113,
+            110
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            117,
+            107,
+            136,
+            110
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            234,
+            2,
+            236,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            228,
+            2,
+            230,
+            21
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "46a72a48-8474-5fee-9e7f-0b9f0ef6516e"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.66,
+        9.455,
+        10.145
+      ],
+      "to": [
+        10.34,
+        10.145,
+        10.415
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        9.8,
+        10.28
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            152,
+            65,
+            172,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            176,
+            65,
+            196,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            155,
+            114,
+            157,
+            117
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            161,
+            114,
+            163,
+            117
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            170,
+            134,
+            190,
+            136
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            146,
+            134,
+            166,
+            136
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "bfbf4d46-2d5e-522b-9ea7-0a12c319c938"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.58,
+        8.715,
+        5.71
+      ],
+      "to": [
+        5.86,
+        9.405,
+        10.29
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.72,
+        9.06,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            167,
+            114,
+            169,
+            117
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            173,
+            114,
+            175,
+            117
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            140,
+            107,
+            159,
+            110
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            163,
+            107,
+            182,
+            110
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            246,
+            2,
+            248,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            240,
+            2,
+            242,
+            21
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7d4e08fc-ce0d-52f0-b876-b0781eccc250"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.66,
+        8.715,
+        5.585
+      ],
+      "to": [
+        10.34,
+        9.405,
+        5.855
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        9.06,
+        5.72
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            200,
+            65,
+            220,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            224,
+            65,
+            244,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            179,
+            114,
+            181,
+            117
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            185,
+            114,
+            187,
+            117
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            218,
+            134,
+            238,
+            136
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            194,
+            134,
+            214,
+            136
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6278c602-fe5e-5c04-88a8-f288ff7f73ee"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.14,
+        8.715,
+        5.71
+      ],
+      "to": [
+        10.42,
+        9.405,
+        10.29
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.28,
+        9.06,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            191,
+            114,
+            193,
+            117
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            197,
+            114,
+            199,
+            117
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            186,
+            107,
+            205,
+            110
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            209,
+            107,
+            228,
+            110
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            26,
+            4,
+            45
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            252,
+            2,
+            254,
+            21
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "517963ea-5b10-5e3b-834f-395add04c6ee"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.66,
+        8.715,
+        10.145
+      ],
+      "to": [
+        10.34,
+        9.405,
+        10.415
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        9.06,
+        10.28
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            79,
+            22,
+            82
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            26,
+            79,
+            46,
+            82
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            203,
+            114,
+            205,
+            117
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            209,
+            114,
+            211,
+            117
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            26,
+            140,
+            46,
+            142
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            140,
+            22,
+            142
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "951891c3-1584-52c6-8a4c-65346066b3ce"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.58,
+        7.955,
+        5.71
+      ],
+      "to": [
+        5.86,
+        8.645,
+        10.29
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.72,
+        8.3,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            215,
+            114,
+            217,
+            117
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            221,
+            114,
+            223,
+            117
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            232,
+            107,
+            251,
+            110
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            114,
+            21,
+            117
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            14,
+            26,
+            16,
+            45
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            26,
+            10,
+            45
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "20b33f51-76d5-53ff-964a-b9aad808e814"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.66,
+        7.955,
+        5.585
+      ],
+      "to": [
+        10.34,
+        8.645,
+        5.855
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        8.3,
+        5.72
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            50,
+            79,
+            70,
+            82
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            74,
+            79,
+            94,
+            82
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            227,
+            114,
+            229,
+            117
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            233,
+            114,
+            235,
+            117
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            74,
+            140,
+            94,
+            142
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            50,
+            140,
+            70,
+            142
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d9fc34a1-9961-58ae-9c7f-b2ce3825f940"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.14,
+        7.955,
+        5.71
+      ],
+      "to": [
+        10.42,
+        8.645,
+        10.29
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.28,
+        8.3,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            239,
+            114,
+            241,
+            117
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            245,
+            114,
+            247,
+            117
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            25,
+            114,
+            44,
+            117
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            114,
+            67,
+            117
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            26,
+            26,
+            28,
+            45
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            20,
+            26,
+            22,
+            45
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "4abd4ab9-562b-509e-ab8c-9f3347a006f8"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.66,
+        7.955,
+        10.145
+      ],
+      "to": [
+        10.34,
+        8.645,
+        10.415
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        8.3,
+        10.28
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            98,
+            79,
+            118,
+            82
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            122,
+            79,
+            142,
+            82
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            251,
+            114,
+            253,
+            117
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            121,
+            4,
+            124
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            122,
+            140,
+            142,
+            142
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            98,
+            140,
+            118,
+            142
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "979009e1-a4fa-5961-a5ee-c85ac9cfaebb"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.48,
+        7.195,
+        5.75
+      ],
+      "to": [
+        5.76,
+        7.885,
+        10.53
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.62,
+        7.54,
+        8.14
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            121,
+            10,
+            124
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            14,
+            121,
+            16,
+            124
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            146,
+            79,
+            166,
+            82
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            170,
+            79,
+            190,
+            82
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            2,
+            34,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            26,
+            2,
+            28,
+            22
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "57076d7b-37a9-5c8f-88a6-5fc36b490f41"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.56,
+        7.195,
+        5.625
+      ],
+      "to": [
+        10.44,
+        7.885,
+        5.895
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        7.54,
+        5.76
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            194,
+            79,
+            214,
+            82
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            218,
+            79,
+            238,
+            82
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            20,
+            121,
+            22,
+            124
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            26,
+            121,
+            28,
+            124
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            170,
+            140,
+            190,
+            142
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            146,
+            140,
+            166,
+            142
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6efc537b-a245-5353-b2bd-5338c28afb90"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.24,
+        7.195,
+        5.75
+      ],
+      "to": [
+        10.52,
+        7.885,
+        10.53
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.38,
+        7.54,
+        8.14
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            121,
+            34,
+            124
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            38,
+            121,
+            40,
+            124
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            86,
+            22,
+            89
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            26,
+            86,
+            46,
+            89
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            44,
+            2,
+            46,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            38,
+            2,
+            40,
+            22
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e82d0303-e317-59ec-8289-f3788f7c344f"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.56,
+        7.195,
+        10.385
+      ],
+      "to": [
+        10.44,
+        7.885,
+        10.655
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        7.54,
+        10.52
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            50,
+            86,
+            70,
+            89
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            74,
+            86,
+            94,
+            89
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            44,
+            121,
+            46,
+            124
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            50,
+            121,
+            52,
+            124
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            218,
+            140,
+            238,
+            142
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            194,
+            140,
+            214,
+            142
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f50d53e8-46af-5c84-a4f7-297914f1993e"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.48,
+        6.435,
+        5.75
+      ],
+      "to": [
+        5.76,
+        7.125,
+        10.53
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.62,
+        6.78,
+        8.14
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            56,
+            121,
+            58,
+            124
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            62,
+            121,
+            64,
+            124
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            98,
+            86,
+            118,
+            89
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            122,
+            86,
+            142,
+            89
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            56,
+            2,
+            58,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            50,
+            2,
+            52,
+            22
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a8b8a662-c7f3-565b-b2f2-8708ed16b14d"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.56,
+        6.435,
+        5.625
+      ],
+      "to": [
+        10.44,
+        7.125,
+        5.895
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        6.78,
+        5.76
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            146,
+            86,
+            166,
+            89
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            170,
+            86,
+            190,
+            89
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            68,
+            121,
+            70,
+            124
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            74,
+            121,
+            76,
+            124
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            26,
+            146,
+            46,
+            148
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            146,
+            22,
+            148
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "14cf41fc-ee4d-5d8a-ba68-9d0ba9cf7d78"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.24,
+        6.435,
+        5.75
+      ],
+      "to": [
+        10.52,
+        7.125,
+        10.53
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.38,
+        6.78,
+        8.14
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            121,
+            82,
+            124
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            86,
+            121,
+            88,
+            124
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            194,
+            86,
+            214,
+            89
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            218,
+            86,
+            238,
+            89
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            68,
+            2,
+            70,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            62,
+            2,
+            64,
+            22
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "90191483-878c-53a2-a463-763e8f452728"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.56,
+        6.435,
+        10.385
+      ],
+      "to": [
+        10.44,
+        7.125,
+        10.655
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        6.78,
+        10.52
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            93,
+            22,
+            96
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            26,
+            93,
+            46,
+            96
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            92,
+            121,
+            94,
+            124
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            98,
+            121,
+            100,
+            124
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            74,
+            146,
+            94,
+            148
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            50,
+            146,
+            70,
+            148
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "fbbad9a6-d22f-57aa-8d93-ff1129d4030c"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.48,
+        5.675,
+        5.75
+      ],
+      "to": [
+        5.76,
+        6.365,
+        10.53
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.62,
+        6.02,
+        8.14
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            104,
+            121,
+            106,
+            124
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            110,
+            121,
+            112,
+            124
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            50,
+            93,
+            70,
+            96
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            74,
+            93,
+            94,
+            96
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            80,
+            2,
+            82,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            74,
+            2,
+            76,
+            22
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "1ff9a0cc-3f77-5f8c-8238-664ce4765da3"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.56,
+        5.675,
+        5.625
+      ],
+      "to": [
+        10.44,
+        6.365,
+        5.895
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        6.02,
+        5.76
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            98,
+            93,
+            118,
+            96
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            122,
+            93,
+            142,
+            96
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            116,
+            121,
+            118,
+            124
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            122,
+            121,
+            124,
+            124
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            122,
+            146,
+            142,
+            148
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            98,
+            146,
+            118,
+            148
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "2d84c337-f1d3-5497-9c0c-28f83c9de384"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.24,
+        5.675,
+        5.75
+      ],
+      "to": [
+        10.52,
+        6.365,
+        10.53
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.38,
+        6.02,
+        8.14
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            128,
+            121,
+            130,
+            124
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            134,
+            121,
+            136,
+            124
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            146,
+            93,
+            166,
+            96
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            170,
+            93,
+            190,
+            96
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            92,
+            2,
+            94,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            86,
+            2,
+            88,
+            22
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "13cfde48-9383-5132-a406-0cf98d8f89a1"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.56,
+        5.675,
+        10.385
+      ],
+      "to": [
+        10.44,
+        6.365,
+        10.655
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        6.02,
+        10.52
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            194,
+            93,
+            214,
+            96
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            218,
+            93,
+            238,
+            96
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            140,
+            121,
+            142,
+            124
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            146,
+            121,
+            148,
+            124
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            170,
+            146,
+            190,
+            148
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            146,
+            146,
+            166,
+            148
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b23fb4ce-1f3d-5c51-8b5b-d9931d7b8cc8"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.48,
+        4.915,
+        5.75
+      ],
+      "to": [
+        5.76,
+        5.605,
+        10.53
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.62,
+        5.26,
+        8.14
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            152,
+            121,
+            154,
+            124
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            158,
+            121,
+            160,
+            124
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            100,
+            22,
+            103
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            26,
+            100,
+            46,
+            103
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            104,
+            2,
+            106,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            98,
+            2,
+            100,
+            22
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c6f1ada3-e445-5cd1-8589-c41ff19780dc"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.56,
+        4.915,
+        5.625
+      ],
+      "to": [
+        10.44,
+        5.605,
+        5.895
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        5.26,
+        5.76
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            50,
+            100,
+            70,
+            103
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            74,
+            100,
+            94,
+            103
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            164,
+            121,
+            166,
+            124
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            170,
+            121,
+            172,
+            124
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            218,
+            146,
+            238,
+            148
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            194,
+            146,
+            214,
+            148
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "47f557ba-1e2f-588b-94f9-346bfe7a89fe"
+    },
+    {
+      "name": "Overlapping side linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.24,
+        4.915,
+        5.75
+      ],
+      "to": [
+        10.52,
+        5.605,
+        10.53
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.38,
+        5.26,
+        8.14
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            176,
+            121,
+            178,
+            124
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            182,
+            121,
+            184,
+            124
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            98,
+            100,
+            118,
+            103
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            122,
+            100,
+            142,
+            103
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            116,
+            2,
+            118,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            110,
+            2,
+            112,
+            22
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c50f7f19-5e70-5a76-8207-1ced9c9450cf"
+    },
+    {
+      "name": "Overlapping face linen band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.56,
+        4.915,
+        10.385
+      ],
+      "to": [
+        10.44,
+        5.605,
+        10.655
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        5.26,
+        10.52
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            146,
+            100,
+            166,
+            103
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            170,
+            100,
+            190,
+            103
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            188,
+            121,
+            190,
+            124
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            194,
+            121,
+            196,
+            124
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            26,
+            152,
+            46,
+            154
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            152,
+            22,
+            154
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "9061c3df-3e42-52a0-8fa9-f4949df40d5b"
+    },
+    {
+      "name": "Crossed diagonal outer wrap",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.56,
+        8.475,
+        5.4
+      ],
+      "to": [
+        10.44,
+        9.025,
+        5.62
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        8.75,
+        5.51
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            74,
+            152,
+            94,
+            154
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            98,
+            152,
+            118,
+            154
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            126,
+            164,
+            128,
+            166
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            132,
+            164,
+            134,
+            166
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            122,
+            152,
+            142,
+            154
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            50,
+            152,
+            70,
+            154
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "85fa07bd-b319-52e6-82d5-04f1614d2811"
+    },
+    {
+      "name": "Lower diagonal outer wrap",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.55,
+        7.265,
+        5.39
+      ],
+      "to": [
+        10.45,
+        7.835,
+        5.61
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        7.55,
+        5.5
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            225,
+            121,
+            246,
+            123
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            128,
+            23,
+            130
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            138,
+            164,
+            140,
+            166
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            144,
+            164,
+            146,
+            166
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            27,
+            128,
+            48,
+            130
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            200,
+            121,
+            221,
+            123
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "88f4a57c-966f-54aa-8212-2e06e89efc63"
+    },
+    {
+      "name": "Crossed diagonal outer wrap",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.56,
+        8.475,
+        10.38
+      ],
+      "to": [
+        10.44,
+        9.025,
+        10.6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        8.75,
+        10.49
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            170,
+            152,
+            190,
+            154
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            194,
+            152,
+            214,
+            154
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            150,
+            164,
+            152,
+            166
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            156,
+            164,
+            158,
+            166
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            218,
+            152,
+            238,
+            154
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            146,
+            152,
+            166,
+            154
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "9a1212ff-32d9-5be2-b0a9-8f110eefe90c"
+    },
+    {
+      "name": "Lower diagonal outer wrap",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.55,
+        7.265,
+        10.39
+      ],
+      "to": [
+        10.45,
+        7.835,
+        10.61
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        7.55,
+        10.5
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            77,
+            128,
+            98,
+            130
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            102,
+            128,
+            123,
+            130
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            162,
+            164,
+            164,
+            166
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            168,
+            164,
+            170,
+            166
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            127,
+            128,
+            148,
+            130
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            52,
+            128,
+            73,
+            130
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "18e823c8-8fad-5bd3-9330-a5801d09a9b6"
+    },
+    {
+      "name": "Wrapped knuckle bottom",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.83,
+        4.56,
+        5.85
+      ],
+      "to": [
+        10.17,
+        4.82,
+        10.15
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        4.69,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            24,
+            158,
+            42,
+            160
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            46,
+            158,
+            64,
+            160
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            158,
+            20,
+            160
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            68,
+            158,
+            86,
+            160
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            186,
+            26,
+            204,
+            44
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            164,
+            26,
+            182,
+            44
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7ee1f476-3837-5175-86a8-fa64e623bbf5"
+    }
+  ],
+  "outliner": [
+    "e9840949-2b5d-599b-8f1a-8e9f564879a7",
+    "33ab4304-2bd6-54b0-a6cf-d91488e759f4",
+    "906fe596-3b9a-586d-99d3-9158d7291edb",
+    "713cc609-885d-5ac4-b69c-49d9344bdecd",
+    "f835f554-072d-55ed-aa0a-9e59a148e2e5",
+    "cd26e19d-784b-5e08-bb2a-f6b07c0f650b",
+    "3a4ff6fb-d4fb-59e7-b7f0-1b4e2df80816",
+    "1b432fef-62a1-53af-85c5-cbb342bad2df",
+    "6f467777-5401-5f75-b9cd-7ea920d07656",
+    "8797fc35-ae8d-5c56-a66c-ef337066b119",
+    "a7178f44-86f1-5dde-a628-7630b5c93a66",
+    "c33ca1eb-ca04-5531-8669-e6e7281ec2a3",
+    "189f0f37-7dd3-5fad-b0fd-2f24dc69f47a",
+    "3ea046d2-a19c-53ff-8d6d-f0db46ddcd41",
+    "fbd495d4-9c37-5525-a645-342ebc2f3ce8",
+    "71c09795-eaeb-5308-ac31-f2350b052e1e",
+    "46a72a48-8474-5fee-9e7f-0b9f0ef6516e",
+    "bfbf4d46-2d5e-522b-9ea7-0a12c319c938",
+    "7d4e08fc-ce0d-52f0-b876-b0781eccc250",
+    "6278c602-fe5e-5c04-88a8-f288ff7f73ee",
+    "517963ea-5b10-5e3b-834f-395add04c6ee",
+    "951891c3-1584-52c6-8a4c-65346066b3ce",
+    "20b33f51-76d5-53ff-964a-b9aad808e814",
+    "d9fc34a1-9961-58ae-9c7f-b2ce3825f940",
+    "4abd4ab9-562b-509e-ab8c-9f3347a006f8",
+    "979009e1-a4fa-5961-a5ee-c85ac9cfaebb",
+    "57076d7b-37a9-5c8f-88a6-5fc36b490f41",
+    "6efc537b-a245-5353-b2bd-5338c28afb90",
+    "e82d0303-e317-59ec-8289-f3788f7c344f",
+    "f50d53e8-46af-5c84-a4f7-297914f1993e",
+    "a8b8a662-c7f3-565b-b2f2-8708ed16b14d",
+    "14cf41fc-ee4d-5d8a-ba68-9d0ba9cf7d78",
+    "90191483-878c-53a2-a463-763e8f452728",
+    "fbbad9a6-d22f-57aa-8d93-ff1129d4030c",
+    "1ff9a0cc-3f77-5f8c-8238-664ce4765da3",
+    "2d84c337-f1d3-5497-9c0c-28f83c9de384",
+    "13cfde48-9383-5132-a406-0cf98d8f89a1",
+    "b23fb4ce-1f3d-5c51-8b5b-d9931d7b8cc8",
+    "c6f1ada3-e445-5cd1-8589-c41ff19780dc",
+    "47f557ba-1e2f-588b-94f9-346bfe7a89fe",
+    "c50f7f19-5e70-5a76-8207-1ced9c9450cf",
+    "9061c3df-3e42-52a0-8fa9-f4949df40d5b",
+    "85fa07bd-b319-52e6-82d5-04f1614d2811",
+    "88f4a57c-966f-54aa-8212-2e06e89efc63",
+    "9a1212ff-32d9-5be2-b0a9-8f110eefe90c",
+    "18e823c8-8fad-5bd3-9330-a5801d09a9b6",
+    "7ee1f476-3837-5175-86a8-fa64e623bbf5"
+  ],
+  "textures": [
+    {
+      "path": "",
+      "name": "fighters_wraps.png",
+      "folder": "item",
+      "namespace": "eldervale",
+      "id": "0",
+      "particle": true,
+      "render_mode": "normal",
+      "render_sides": "auto",
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "ebd0bf50-8c62-5be2-bfb0-92079ae1827a",
+      "source": "data:image/png;base64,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",
+      "mode": "bitmap",
+      "width": 256,
+      "height": 256,
+      "uv_width": 256,
+      "uv_height": 256
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        22.0,
+        -28.0,
+        -10.0
+      ],
+      "translation": [
+        0.062,
+        -0.0104,
+        0.0
+      ],
+      "scale": [
+        1.6842,
+        1.6842,
+        1.6842
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -0.0,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        -0.0,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "scale": [
+        0.7395,
+        0.7395,
+        0.7395
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "scale": [
+        0.7395,
+        0.7395,
+        0.7395
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.7,
+        1.7,
+        1.7
+      ]
+    },
+    "head": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    }
+  }
+}

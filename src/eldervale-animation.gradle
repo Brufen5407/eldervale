@@ -1,0 +1,20 @@
+// Eldervale Player Motion: Minecraft 1.21.1 / NeoForge 21.1.232.
+// Use the exact official assembled NeoForge release of PAL 1.1.6.
+// Its Maven development metadata requests Minecraft libraries at incompatible
+// versions. The release includes the PAL core and its packaged dependencies;
+// retain the versions of common libraries provided by Minecraft/NeoForge.
+repositories {
+    maven {
+        name = "Eldervale PAL Modrinth"
+        url = uri("https://api.modrinth.com/maven")
+        content {
+            includeModule("maven.modrinth", "ha1mEyJS")
+        }
+    }
+}
+
+dependencies {
+    implementation("maven.modrinth:ha1mEyJS:yjxtkvnD") {
+        transitive = false
+    }
+}

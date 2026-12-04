@@ -1,6 +1,8 @@
 package net.mcreator.eldervale.client.renderer;
 
 import net.neoforged.neoforge.client.event.RenderPlayerEvent;
+import com.zigythebird.playeranimcore.api.firstPerson.FirstPersonMode;
+import net.minecraft.client.Minecraft;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.api.distmarker.Dist;
@@ -17,7 +19,7 @@ import com.mojang.blaze3d.vertex.VertexConsumer;
 /**
  * Draws the werewolf beast model INSTEAD of the player while PlayerVariables.werewolf_mode is true
  * (the flag is set/cleared on the server by WerewolfBeastTransformation and synced to every client).
- * Third person and other players only: the first-person hand is a separate vanilla render.
+ * Third person and other players only: the PAL first-person arm pass stays independent.
  * While transformed, armor, held items and the nameplate are not drawn (the vanilla render is skipped).
  * Reuses ShieldrenderProcedure.renderEntity for the pose / rotation setup.
  */
@@ -31,6 +33,10 @@ public class WerewolfFormRenderer {
 		if (WerewolfFormModelSetup.model == null)
 			return;
 		Player player = event.getEntity();
+        // During PAL's dedicated first-person pass render only the animated
+        // humanoid arms/items. Never draw the entire beast over the camera.
+        if (FirstPersonMode.isFirstPersonPass() && player == Minecraft.getInstance().player)
+            return;
 		if (player.isInvisible() || player.isSpectator())
 			return;
 		if (!player.getData(EldervaleModVariables.PLAYER_VARIABLES).werewolf_mode)
@@ -41,3 +47,4 @@ public class WerewolfFormRenderer {
 		ShieldrenderProcedure.renderEntity(event, WerewolfFormModelSetup.model, consumer);
 	}
 }
+

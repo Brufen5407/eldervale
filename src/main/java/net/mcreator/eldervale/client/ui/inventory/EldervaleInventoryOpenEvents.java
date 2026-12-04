@@ -1,39 +1,55 @@
 package net.mcreator.eldervale.client.ui.inventory;
 
-import net.neoforged.neoforge.client.event.ScreenEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.api.distmarker.Dist;
-
-import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.client.gui.screens.inventory.InventoryScreen;
+import net.mcreator.eldervale.inventory.BackpackOpenPayload;
+import net.mcreator.eldervale.inventory.BackpackRegistry;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.gui.screens.inventory.InventoryScreen;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
+import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
+import net.neoforged.neoforge.client.event.ScreenEvent;
+import net.neoforged.neoforge.network.PacketDistributor;
 
-/**
- * Replaces the vanilla {@link InventoryScreen} with {@link EldervaleInventoryScreen}, same pattern as
- * EldervalePauseScreen. The normal inventory key (and its rebinding) keeps working: Minecraft opens the vanilla
- * screen, and this hook swaps it before it is shown. Any other code that calls setScreen(new InventoryScreen(...))
- * (for example the "Open inventory" button of the RPG menu) is swapped the same way.
- *
- * Creative and spectator keep the vanilla behaviour.
- */
-@EventBusSubscriber(value = Dist.CLIENT)
-public class EldervaleInventoryOpenEvents {
+@EventBusSubscriber(modid = "eldervale", value = Dist.CLIENT)
+public final class EldervaleInventoryOpenEvents {
+    public static final boolean ENABLED = true;
+    private static Screen returnScreen;
 
-	/** Set to false to get the vanilla inventory back without removing any code. */
-	public static final boolean ENABLED = true;
+    @SubscribeEvent public static void register(RegisterMenuScreensEvent event) {
+        event.register(BackpackRegistry.MENU, EldervaleInventoryScreen::new);
+    }
 
-	@SubscribeEvent
-	public static void onOpening(ScreenEvent.Opening event) {
-		if (!ENABLED || !(event.getNewScreen() instanceof InventoryScreen))
-			return;
-		Minecraft mc = Minecraft.getInstance();
-		LocalPlayer player = mc.player;
-		if (player == null || mc.gameMode == null)
-			return;
-		// creative: vanilla InventoryScreen turns itself into the creative screen; spectator: untouched
-		if (mc.gameMode.hasInfiniteItems() || player.isSpectator())
-			return;
-		event.setNewScreen(new EldervaleInventoryScreen(player));
-	}
+    private static boolean canRequest() {
+        Minecraft mc = Minecraft.getInstance();
+        return ENABLED && mc.player != null && mc.player.isAlive()
+                && mc.gameMode != null && !mc.gameMode.hasInfiniteItems()
+                && !mc.player.isSpectator() && mc.getConnection() != null
+                && mc.player.containerMenu == mc.player.inventoryMenu;
+    }
+
+    public static void request(Screen parent) {
+        if (!canRequest()) return;
+        returnScreen = parent;
+        PacketDistributor.sendToServer(new BackpackOpenPayload());
+    }
+
+    static Screen takeReturnScreen() {
+        Screen parent = returnScreen;
+        returnScreen = null;
+        return parent;
+    }
+
+    @SubscribeEvent public static void onOpening(ScreenEvent.Opening event) {
+        if (!(event.getNewScreen() instanceof InventoryScreen) || !canRequest()) return;
+        // A real server menu must be opened by the server, not by setScreen().
+        event.setCanceled(true);
+        request(null);
+    }
+
+    @SubscribeEvent public static void logout(ClientPlayerNetworkEvent.LoggingOut event) {
+        returnScreen = null;
+    }
 }

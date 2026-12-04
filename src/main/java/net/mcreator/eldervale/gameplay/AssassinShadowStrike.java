@@ -19,6 +19,7 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.level.ServerLevel;
 
 import net.mcreator.eldervale.network.EldervaleModVariables;
+import net.mcreator.eldervale.animation.SkillMotionSignals;
 import net.mcreator.eldervale.vfx.VfxIds;
 import net.mcreator.eldervale.vfx.VfxServer;
 
@@ -120,6 +121,7 @@ public class AssassinShadowStrike {
 		player.addEffect(new MobEffectInstance(MobEffects.INVISIBILITY, INVISIBILITY_TICKS, 0, false, false));
 		double mult = lookingAtPlayer ? DAMAGE_MULT : BONUS_MULT;
 		target.hurt(level.damageSources().playerAttack(player), (float) (v.ATTACK * mult));
+		SkillMotionSignals.send(player, SkillMotionSignals.ASSASSIN_STRIKE, 0);
 
 		// VFX: the dash (from -> landing) and the hit on the target. Only a packet, nothing changes in the gameplay.
 		double dx = tx - fromX, dy = ty - fromY, dz = tz - fromZ;

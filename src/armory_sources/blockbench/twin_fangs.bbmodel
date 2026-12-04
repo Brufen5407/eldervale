@@ -1,0 +1,2797 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "Twin Fangs",
+  "model_identifier": "twin_fangs",
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "resolution": {
+    "width": 128,
+    "height": 128
+  },
+  "elements": [
+    {
+      "name": "Square pommel",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.26,
+        0.61,
+        7.29
+      ],
+      "to": [
+        8.74,
+        1.79,
+        8.71
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        1.2,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            112,
+            62,
+            118,
+            67
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            72,
+            8,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            102,
+            62,
+            108,
+            67
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            12,
+            72,
+            18,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            78,
+            32,
+            84,
+            38
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            68,
+            32,
+            74,
+            38
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "076fda34-69e1-5598-8fef-9d33c3579c37"
+    },
+    {
+      "name": "Pommel iron stud",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.75,
+        0.95,
+        7.15
+      ],
+      "to": [
+        8.25,
+        1.45,
+        7.33
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        1.2,
+        7.24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            88,
+            104,
+            90,
+            106
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            94,
+            104,
+            96,
+            106
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            82,
+            104,
+            84,
+            106
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            106,
+            104,
+            108,
+            106
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            100,
+            104,
+            102,
+            106
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            76,
+            104,
+            78,
+            106
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "0d656260-bdef-5873-ae0d-977021c252c4"
+    },
+    {
+      "name": "Pommel iron stud",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.75,
+        0.95,
+        8.67
+      ],
+      "to": [
+        8.25,
+        1.45,
+        8.85
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        1.2,
+        8.76
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            124,
+            104,
+            126,
+            106
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            110,
+            4,
+            112
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            118,
+            104,
+            120,
+            106
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            14,
+            110,
+            16,
+            112
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8,
+            110,
+            10,
+            112
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            112,
+            104,
+            114,
+            106
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "26373053-dfed-51b2-b5fa-4f47db79582f"
+    },
+    {
+      "name": "Walnut handle core",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.53,
+        1.67,
+        7.56
+      ],
+      "to": [
+        8.47,
+        4.77,
+        8.44
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        3.22,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            22,
+            32,
+            26,
+            45
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            30,
+            32,
+            34,
+            45
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            14,
+            32,
+            18,
+            45
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            38,
+            32,
+            42,
+            45
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            58,
+            81,
+            62,
+            85
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            50,
+            81,
+            54,
+            85
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6816f186-ae1f-563f-bc08-5beb3cf374bc"
+    },
+    {
+      "name": "Carved handle block",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.465,
+        1.88,
+        7.505
+      ],
+      "to": [
+        8.535,
+        2.3,
+        8.495
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        2.09,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            100,
+            97,
+            104,
+            99
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            108,
+            97,
+            112,
+            99
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            92,
+            97,
+            96,
+            99
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            116,
+            97,
+            120,
+            99
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            74,
+            81,
+            78,
+            85
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            66,
+            81,
+            70,
+            85
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "ceb64306-44f4-5903-b6ab-5be1a2c51aca"
+    },
+    {
+      "name": "Carved handle block",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.465,
+        4.12,
+        7.505
+      ],
+      "to": [
+        8.535,
+        4.54,
+        8.495
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        4.33,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            104,
+            14,
+            106
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            18,
+            104,
+            22,
+            106
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            104,
+            6,
+            106
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            26,
+            104,
+            30,
+            106
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            90,
+            81,
+            94,
+            85
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            82,
+            81,
+            86,
+            85
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "1b4c4941-8241-5516-a677-3a7188436d25"
+    },
+    {
+      "name": "Center guard",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.8,
+        4.62,
+        7.39
+      ],
+      "to": [
+        9.2,
+        5.26,
+        8.61
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        4.94,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            98,
+            81,
+            108,
+            84
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            112,
+            81,
+            122,
+            84
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            50,
+            90,
+            55,
+            93
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            59,
+            90,
+            64,
+            93
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            88,
+            62,
+            98,
+            67
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            74,
+            62,
+            84,
+            67
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "72b2ce3c-d515-5ebb-866c-e7ee032ddd0e"
+    },
+    {
+      "name": "Swept guard terminal",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.21,
+        4.525,
+        7.4
+      ],
+      "to": [
+        7.03,
+        5.115,
+        8.6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.62,
+        4.82,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            34,
+            104,
+            37,
+            106
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            41,
+            104,
+            44,
+            106
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            56,
+            97,
+            61,
+            99
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            65,
+            97,
+            70,
+            99
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            47,
+            72,
+            50,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            40,
+            72,
+            43,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a1dc2867-03fc-500e-8077-d1401c7e9b9a"
+    },
+    {
+      "name": "Swept guard terminal",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.97,
+        4.525,
+        7.4
+      ],
+      "to": [
+        9.79,
+        5.115,
+        8.6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.38,
+        4.82,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            104,
+            51,
+            106
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            55,
+            104,
+            58,
+            106
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            74,
+            97,
+            79,
+            99
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            83,
+            97,
+            88,
+            99
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            61,
+            72,
+            64,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            54,
+            72,
+            57,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "66955971-c614-5ed1-9fdd-161a9e061f0c"
+    },
+    {
+      "name": "Blade 1 core",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.97,
+        5.24,
+        7.64
+      ],
+      "to": [
+        9.03,
+        11.5,
+        8.36
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        8.37,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            11,
+            28
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            15,
+            2,
+            24,
+            28
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            28,
+            2,
+            31,
+            28
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            35,
+            2,
+            38,
+            28
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            15,
+            90,
+            24,
+            93
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            90,
+            11,
+            93
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f45800c6-bfeb-5956-bfff-e2c4c8fe0cbc"
+    },
+    {
+      "name": "Blade 1 left edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.63,
+        5.24,
+        7.7408
+      ],
+      "to": [
+        6.97,
+        11.5,
+        8.2592
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.8,
+        8.37,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            2,
+            50,
+            28
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            54,
+            2,
+            56,
+            28
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            42,
+            2,
+            44,
+            28
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            60,
+            2,
+            62,
+            28
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            26,
+            110,
+            28,
+            112
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            20,
+            110,
+            22,
+            112
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "5d647fec-785d-5441-aa41-3abe2a2b56a2"
+    },
+    {
+      "name": "Blade 1 right edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.03,
+        5.24,
+        7.7408
+      ],
+      "to": [
+        9.37,
+        11.5,
+        8.2592
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.2,
+        8.37,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            72,
+            2,
+            74,
+            28
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            78,
+            2,
+            80,
+            28
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            66,
+            2,
+            68,
+            28
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            84,
+            2,
+            86,
+            28
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            38,
+            110,
+            40,
+            112
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            110,
+            34,
+            112
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "0307dcfa-7cfc-5a0c-8456-e94206b0ae64"
+    },
+    {
+      "name": "Blade 1 fuller -1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.8,
+        5.24,
+        7.605
+      ],
+      "to": [
+        8.2,
+        11.5,
+        7.64
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        8.37,
+        7.6225
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            96,
+            2,
+            98,
+            28
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            102,
+            2,
+            104,
+            28
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            90,
+            2,
+            92,
+            28
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            108,
+            2,
+            110,
+            28
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            50,
+            110,
+            52,
+            112
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            44,
+            110,
+            46,
+            112
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "47c4b6f5-1574-5f55-913b-4fbd4641afe1"
+    },
+    {
+      "name": "Blade 1 fuller 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.8,
+        5.24,
+        8.36
+      ],
+      "to": [
+        8.2,
+        11.5,
+        8.395
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        8.37,
+        8.3775
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            120,
+            2,
+            122,
+            28
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            32,
+            4,
+            58
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            114,
+            2,
+            116,
+            28
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8,
+            32,
+            10,
+            58
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            62,
+            110,
+            64,
+            112
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            56,
+            110,
+            58,
+            112
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a155ec52-860e-5041-a6f5-dd058a5ad59f"
+    },
+    {
+      "name": "Blade 2 core",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.21,
+        11.5,
+        7.64
+      ],
+      "to": [
+        8.79,
+        12.85,
+        8.36
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        12.175,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            46,
+            32,
+            53,
+            38
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            57,
+            32,
+            64,
+            38
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            88,
+            32,
+            91,
+            38
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            95,
+            32,
+            98,
+            38
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            39,
+            90,
+            46,
+            93
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            28,
+            90,
+            35,
+            93
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8c812354-a11b-563c-8aea-3bbd7736c1d1"
+    },
+    {
+      "name": "Blade 2 left edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.87,
+        11.5,
+        7.7408
+      ],
+      "to": [
+        7.21,
+        12.85,
+        8.2592
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.04,
+        12.175,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            108,
+            32,
+            110,
+            38
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            114,
+            32,
+            116,
+            38
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            102,
+            32,
+            104,
+            38
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            120,
+            32,
+            122,
+            38
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            74,
+            110,
+            76,
+            112
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            68,
+            110,
+            70,
+            112
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "3aed5cb9-2c2c-558d-a12a-75a3564774a4"
+    },
+    {
+      "name": "Blade 2 right edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.79,
+        11.5,
+        7.7408
+      ],
+      "to": [
+        9.13,
+        12.85,
+        8.2592
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.96,
+        12.175,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            62,
+            10,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            14,
+            62,
+            16,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            62,
+            4,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            20,
+            62,
+            22,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            86,
+            110,
+            88,
+            112
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            80,
+            110,
+            82,
+            112
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "ca00d3cc-6fae-58f0-8c26-49e1d54d1126"
+    },
+    {
+      "name": "Blade 2 fuller -1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.8,
+        11.5,
+        7.605
+      ],
+      "to": [
+        8.2,
+        12.85,
+        7.64
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        12.175,
+        7.6225
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            62,
+            34,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            38,
+            62,
+            40,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            26,
+            62,
+            28,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            44,
+            62,
+            46,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            98,
+            110,
+            100,
+            112
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            92,
+            110,
+            94,
+            112
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "2b44c7b4-498a-5733-be2b-197e74ce1d32"
+    },
+    {
+      "name": "Blade 2 fuller 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.8,
+        11.5,
+        8.36
+      ],
+      "to": [
+        8.2,
+        12.85,
+        8.395
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        12.175,
+        8.3775
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            56,
+            62,
+            58,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            62,
+            62,
+            64,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            50,
+            62,
+            52,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            68,
+            62,
+            70,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            110,
+            110,
+            112,
+            112
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            104,
+            110,
+            106,
+            112
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "61dd7594-f9a1-5a8b-b61e-6a94a6d354c2"
+    },
+    {
+      "name": "Blade 3 core",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.46,
+        12.85,
+        7.64
+      ],
+      "to": [
+        8.54,
+        13.95,
+        8.36
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        13.4,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            22,
+            72,
+            27,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            31,
+            72,
+            36,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            68,
+            72,
+            71,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            75,
+            72,
+            78,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            77,
+            90,
+            82,
+            93
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            68,
+            90,
+            73,
+            93
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "54077066-21c2-5f3a-a567-148ac4f8624d"
+    },
+    {
+      "name": "Blade 3 left edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.12,
+        12.85,
+        7.7408
+      ],
+      "to": [
+        7.46,
+        13.95,
+        8.2592
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.29,
+        13.4,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            88,
+            72,
+            90,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            94,
+            72,
+            96,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            82,
+            72,
+            84,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            100,
+            72,
+            102,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            122,
+            110,
+            124,
+            112
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            116,
+            110,
+            118,
+            112
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b245c081-9daa-5fc4-8676-4f5057acfc06"
+    },
+    {
+      "name": "Blade 3 right edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.54,
+        12.85,
+        7.7408
+      ],
+      "to": [
+        8.88,
+        13.95,
+        8.2592
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.71,
+        13.4,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            112,
+            72,
+            114,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            118,
+            72,
+            120,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            106,
+            72,
+            108,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            124,
+            72,
+            126,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8,
+            116,
+            10,
+            118
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            116,
+            4,
+            118
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "66a6aed9-b3a3-5aec-b2ff-f36f7e0016ba"
+    },
+    {
+      "name": "Blade 3 fuller -1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.8,
+        12.85,
+        7.605
+      ],
+      "to": [
+        8.2,
+        13.95,
+        7.64
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        13.4,
+        7.6225
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            81,
+            10,
+            86
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            14,
+            81,
+            16,
+            86
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            81,
+            4,
+            86
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            20,
+            81,
+            22,
+            86
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            20,
+            116,
+            22,
+            118
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            14,
+            116,
+            16,
+            118
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "fbe58d88-546a-5937-bce7-0214956c6a03"
+    },
+    {
+      "name": "Blade 3 fuller 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.8,
+        12.85,
+        8.36
+      ],
+      "to": [
+        8.2,
+        13.95,
+        8.395
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        13.4,
+        8.3775
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            81,
+            34,
+            86
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            38,
+            81,
+            40,
+            86
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            26,
+            81,
+            28,
+            86
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            44,
+            81,
+            46,
+            86
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            116,
+            34,
+            118
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            26,
+            116,
+            28,
+            118
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "46091c7a-2afa-520b-a219-5f1af2790907"
+    },
+    {
+      "name": "Blade 4 core",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.7456,
+        13.95,
+        7.64
+      ],
+      "to": [
+        8.2544,
+        14.75,
+        8.36
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        14.35,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            106,
+            90,
+            108,
+            93
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            112,
+            90,
+            114,
+            93
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            86,
+            90,
+            89,
+            93
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            93,
+            90,
+            96,
+            93
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            118,
+            90,
+            120,
+            93
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            100,
+            90,
+            102,
+            93
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "68f9ad15-a913-5ed4-855d-a851f128c10f"
+    },
+    {
+      "name": "Blade 4 left edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.47,
+        13.95,
+        7.7408
+      ],
+      "to": [
+        7.7456,
+        14.75,
+        8.2592
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.6078,
+        14.35,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            97,
+            4,
+            100
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            8,
+            97,
+            10,
+            100
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            124,
+            90,
+            126,
+            93
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            14,
+            97,
+            16,
+            100
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            44,
+            116,
+            46,
+            118
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            38,
+            116,
+            40,
+            118
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "005102bf-1a65-5de5-a282-4fe3d2b02597"
+    },
+    {
+      "name": "Blade 4 right edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.2544,
+        13.95,
+        7.7408
+      ],
+      "to": [
+        8.53,
+        14.75,
+        8.2592
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.3922,
+        14.35,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            26,
+            97,
+            28,
+            100
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            97,
+            34,
+            100
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            20,
+            97,
+            22,
+            100
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            38,
+            97,
+            40,
+            100
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            56,
+            116,
+            58,
+            118
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            50,
+            116,
+            52,
+            118
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "3f2b3a2f-d93b-5a3c-9bad-24ad2e68eeb0"
+    },
+    {
+      "name": "Blade 5 core",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.88,
+        14.75,
+        7.64
+      ],
+      "to": [
+        8.12,
+        15.2,
+        8.36
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        14.975,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            62,
+            116,
+            64,
+            118
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            68,
+            116,
+            70,
+            118
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            62,
+            104,
+            65,
+            106
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            69,
+            104,
+            72,
+            106
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            50,
+            97,
+            52,
+            100
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            44,
+            97,
+            46,
+            100
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "1c162c63-9de0-5154-a8f6-8ef6369d4d40"
+    },
+    {
+      "name": "Blade 5 left edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.75,
+        14.75,
+        7.7408
+      ],
+      "to": [
+        7.88,
+        15.2,
+        8.2592
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.815,
+        14.975,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            86,
+            116,
+            88,
+            118
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            92,
+            116,
+            94,
+            118
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            116,
+            82,
+            118
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            104,
+            116,
+            106,
+            118
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            98,
+            116,
+            100,
+            118
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            74,
+            116,
+            76,
+            118
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6922aac6-a0e4-5b24-8d40-780da3068ff5"
+    },
+    {
+      "name": "Blade 5 right edge",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.12,
+        14.75,
+        7.7408
+      ],
+      "to": [
+        8.25,
+        15.2,
+        8.2592
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.185,
+        14.975,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            122,
+            116,
+            124,
+            118
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            122,
+            4,
+            124
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            116,
+            116,
+            118,
+            118
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            14,
+            122,
+            16,
+            124
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8,
+            122,
+            10,
+            124
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            110,
+            116,
+            112,
+            118
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "aa627700-143c-52c6-88f9-30456783f232"
+    }
+  ],
+  "outliner": [
+    "076fda34-69e1-5598-8fef-9d33c3579c37",
+    "0d656260-bdef-5873-ae0d-977021c252c4",
+    "26373053-dfed-51b2-b5fa-4f47db79582f",
+    "6816f186-ae1f-563f-bc08-5beb3cf374bc",
+    "ceb64306-44f4-5903-b6ab-5be1a2c51aca",
+    "1b4c4941-8241-5516-a677-3a7188436d25",
+    "72b2ce3c-d515-5ebb-866c-e7ee032ddd0e",
+    "a1dc2867-03fc-500e-8077-d1401c7e9b9a",
+    "66955971-c614-5ed1-9fdd-161a9e061f0c",
+    "f45800c6-bfeb-5956-bfff-e2c4c8fe0cbc",
+    "5d647fec-785d-5441-aa41-3abe2a2b56a2",
+    "0307dcfa-7cfc-5a0c-8456-e94206b0ae64",
+    "47c4b6f5-1574-5f55-913b-4fbd4641afe1",
+    "a155ec52-860e-5041-a6f5-dd058a5ad59f",
+    "8c812354-a11b-563c-8aea-3bbd7736c1d1",
+    "3aed5cb9-2c2c-558d-a12a-75a3564774a4",
+    "ca00d3cc-6fae-58f0-8c26-49e1d54d1126",
+    "2b44c7b4-498a-5733-be2b-197e74ce1d32",
+    "61dd7594-f9a1-5a8b-b61e-6a94a6d354c2",
+    "54077066-21c2-5f3a-a567-148ac4f8624d",
+    "b245c081-9daa-5fc4-8676-4f5057acfc06",
+    "66a6aed9-b3a3-5aec-b2ff-f36f7e0016ba",
+    "fbe58d88-546a-5937-bce7-0214956c6a03",
+    "46091c7a-2afa-520b-a219-5f1af2790907",
+    "68f9ad15-a913-5ed4-855d-a851f128c10f",
+    "005102bf-1a65-5de5-a282-4fe3d2b02597",
+    "3f2b3a2f-d93b-5a3c-9bad-24ad2e68eeb0",
+    "1c162c63-9de0-5154-a8f6-8ef6369d4d40",
+    "6922aac6-a0e4-5b24-8d40-780da3068ff5",
+    "aa627700-143c-52c6-88f9-30456783f232"
+  ],
+  "textures": [
+    {
+      "path": "",
+      "name": "twin_fangs.png",
+      "folder": "item",
+      "namespace": "eldervale",
+      "id": "0",
+      "particle": true,
+      "render_mode": "normal",
+      "render_sides": "auto",
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "99f2e017-7af5-596e-96d3-b934cca0b331",
+      "source": "data:image/png;base64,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",
+      "mode": "bitmap",
+      "width": 128,
+      "height": 128,
+      "uv_width": 128,
+      "uv_height": 128
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        22.0,
+        -28.0,
+        -35.0
+      ],
+      "translation": [
+        0.3562,
+        0.2369,
+        0.0
+      ],
+      "scale": [
+        1.0832,
+        1.0832,
+        1.0832
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        10.0
+      ],
+      "translation": [
+        -0.5727,
+        3.2481,
+        -0.0
+      ],
+      "scale": [
+        0.69,
+        0.69,
+        0.69
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        -10.0
+      ],
+      "translation": [
+        0.5727,
+        3.2481,
+        -0.0
+      ],
+      "scale": [
+        0.69,
+        0.69,
+        0.69
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        10.0
+      ],
+      "translation": [
+        -0.4868,
+        3.7609,
+        -0.0
+      ],
+      "scale": [
+        0.5865,
+        0.5865,
+        0.5865
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        -10.0
+      ],
+      "translation": [
+        0.4868,
+        3.7609,
+        -0.0
+      ],
+      "scale": [
+        0.5865,
+        0.5865,
+        0.5865
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.9596,
+        0.9596,
+        0.9596
+      ]
+    },
+    "head": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    }
+  }
+}

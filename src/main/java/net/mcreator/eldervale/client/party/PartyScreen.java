@@ -18,6 +18,9 @@ import net.minecraft.client.gui.GuiGraphics;
 import com.mojang.blaze3d.systems.RenderSystem;
 
 import net.mcreator.eldervale.client.ui.kit.UiKit;
+import net.mcreator.eldervale.client.ui.kit.FantasyUi;
+import net.mcreator.eldervale.client.ui.settings.RpgPreferences;
+import net.mcreator.eldervale.client.ui.rpg.RpgMenuScreen;
 import net.mcreator.eldervale.client.ui.kit.EldervaleV2;
 import net.mcreator.eldervale.party.PartyStatePayload;
 import net.mcreator.eldervale.party.PartyClientState;
@@ -37,13 +40,13 @@ import net.mcreator.eldervale.party.PartyActionPayload;
  */
 public class PartyScreen extends Screen {
 
-	private static final int PW = 400;
-	private static final int PH = 256;
+	private static final int PW = 520;
+	private static final int PH = 286;
 	// content box
 	private static final int CX = 12;
 	private static final int CY = 52;
-	private static final int CW = 376;
-	private static final int CH = 152;
+	private static final int CW = 496;
+	private static final int CH = 204;
 
 	private static final int STYLE_NORMAL = 0;
 	private static final int STYLE_PRIMARY = 1;
@@ -98,6 +101,8 @@ public class PartyScreen extends Screen {
 	private Field focus = null;
 
 	private int page = 0;
+    private int memberOffset=0, inviteOffset=0, manageOffset=0;
+    private final Screen parent;
 	private int dir = 1;
 	private float anim = 1.0F;
 	private boolean confirmLeave = false;
@@ -109,8 +114,11 @@ public class PartyScreen extends Screen {
 	private double mpx, mpy; // mouse in panel coordinates
 	private float curScale = 1.0F;
 
-	public PartyScreen() {
+	public PartyScreen() { this(null); }
+
+    public PartyScreen(Screen parent) {
 		super(Component.literal("Party"));
+        this.parent=parent;
 		lastInParty = PartyClientState.inParty;
 		if (!lastInParty && PartyClientState.hasInvite())
 			page = 1; // open straight on the invite
@@ -126,6 +134,8 @@ public class PartyScreen extends Screen {
 	public void removed() {
 		PartyClientState.listener = null;
 	}
+
+	@Override public void onClose(){this.minecraft.setScreen(parent);}
 
 	@Override
 	public boolean isPauseScreen() {
@@ -180,7 +190,7 @@ public class PartyScreen extends Screen {
 	private void updateScale() {
 		float fit = Math.min((this.width - 16.0F) / PW, (this.height - 16.0F) / PH);
 		float base=Math.max(0.1F,Math.min(3F,fit*0.96F));
-		double open = Math.min(1.0, (System.nanoTime() - openedAt) / 1.0E9 / 0.2);
+		double open = RpgPreferences.animations()?Math.min(1.0, (System.nanoTime() - openedAt) / 1.0E9 / 0.2):1.0;
 		float ease = (float) (1.0 - Math.pow(1.0 - open, 3.0));
 		curScale = base * (0.92F + 0.08F * ease);
 	}
@@ -232,6 +242,7 @@ public class PartyScreen extends Screen {
 	@Override
 	public boolean charTyped(char c, int mods) {
 		if (focus != null) {
+			if(focus==searchField)inviteOffset=0;
 			if (focus.type(c))
 				PartyGfx.playUi(SoundEvents.UI_BUTTON_CLICK, 1.6F, 0.15F);
 			return true;
@@ -248,6 +259,7 @@ public class PartyScreen extends Screen {
 			}
 			if (key == 259) { // backspace
 				focus.backspace();
+                if(focus==searchField)inviteOffset=0;
 				return true;
 			}
 			if (key == 257 || key == 335) { // enter
@@ -256,6 +268,7 @@ public class PartyScreen extends Screen {
 			}
 			if (Screen.hasControlDown() && key == 86) { // ctrl + V
 				focus.paste(PartyGfx.mc().keyboardHandler.getClipboard());
+                if(focus==searchField)inviteOffset=0;
 				return true;
 			}
 			return true; // keep other keys (arrows...) inside the field
@@ -324,15 +337,15 @@ public class PartyScreen extends Screen {
 		g.pose().scale(curScale, curScale, 1.0F);
 		g.pose().translate(-PW / 2.0F, -PH / 2.0F, 0.0F);
 
-		EldervaleV2.panel(g,0,0,PW,PH);
+		FantasyUi.panel(g,0,0,PW,PH,FantasyUi.VIOLET);
 		drawHeader(g);
 		drawTabs(g);
-		EldervaleV2.inset(g,CX,CY,CW,CH);
+		FantasyUi.inset(g,CX,CY,CW,CH);
 		drawPage(g);
 
 		// soft cross-fade when the page changes
 		float f = 1.0F - (1.0F - (float) Math.pow(1.0F - anim, 3.0));
-		if (f > 0.02F)
+		if (RpgPreferences.animations() && f > 0.02F)
 			g.fill(CX + 1, CY + 1, CX + CW - 1, CY + CH - 1, PartyGfx.fade(0xFF0D1C28, f * 0.75F));
 
 		drawFooter(g);
@@ -355,13 +368,13 @@ public class PartyScreen extends Screen {
 	}
 
 	private void drawHeader(GuiGraphics g) {
-        EldervaleV2.texture(g,EldervaleV2.CREST,12,4,22,22,256,256);
+        button(g,12,5,50,18,"Home",STYLE_NORMAL,true,()->minecraft.setScreen(parent!=null?parent:new RpgMenuScreen(null,null)));
         EldervaleV2.heading(g,this.font,"Party",PW/2,8,1.3F,EldervaleV2.IVORY);
         if(PartyClientState.inParty){
             String count=PartyClientState.members.size()+"/"+PartyClientState.maxMembers;
             EldervaleV2.outlinedR(g,count,PW-35,10,0.9F,EldervaleV2.GOLD,0);
             String name=EldervaleV2.ellipsize(PartyClientState.partyName,100F,0.85F);
-            EldervaleV2.plain(g,name,38,10,0.85F,EldervaleV2.MUTED);
+            EldervaleV2.plain(g,name,69,10,0.85F,EldervaleV2.MUTED);
         }
         boolean close=in(mpx,mpy,PW-27,5,18,18);
         EldervaleV2.button(g,PW-27,5,18,18,false,close,true,false);
@@ -375,7 +388,7 @@ public class PartyScreen extends Screen {
         for(int i=0;i<labels.length;i++){
             int x=CX+i*(w+gap), y=30, target=i;
             boolean hot=in(mpx,mpy,x,y,w,18);
-            EldervaleV2.button(g,x,y,w,18,i==page,hot,true,false);
+            FantasyUi.card(g,x,y,w,18,FantasyUi.CYAN,i==page||hot);
             EldervaleV2.outlinedC(g,labels[i],x+w/2F,y+5,0.9F,EldervaleV2.IVORY,0);
             hits.add(new Hit(x,y,w,18,true,()->{if(target!=page)goPage(target-page);}));
         }
@@ -417,7 +430,7 @@ public class PartyScreen extends Screen {
 	private void button(GuiGraphics g,int x,int y,int w,int h,String label,int style,boolean enabled,Runnable action) {
         hits.add(new Hit(x,y,w,h,enabled,action));
         boolean hov=enabled&&in(mpx,mpy,x,y,w,h);
-        EldervaleV2.button(g,x,y,w,h,style==STYLE_PRIMARY||style==STYLE_SUCCESS,hov,enabled,style==STYLE_DANGER);
+        FantasyUi.card(g,x,y,w,h,style==STYLE_DANGER?FantasyUi.RED:style==STYLE_SUCCESS?FantasyUi.GREEN:FantasyUi.CYAN,enabled&&(style==STYLE_PRIMARY||style==STYLE_SUCCESS||hov));
         EldervaleV2.outlinedC(g,label,x+w/2F,y+(h-9*0.9F)/2F,0.9F,enabled?EldervaleV2.IVORY:EldervaleV2.MUTED,0);
     }
 
@@ -467,19 +480,45 @@ public class PartyScreen extends Screen {
 	}
 
 	// ---- MEMBERS ----
-	private void memberPage(GuiGraphics g) {
-		List<PartyStatePayload.MemberInfo> list = PartyClientState.members;
-		UUID me = PartyGfx.mc().player.getUUID();
-		for (int i = 0; i < PartyClientState.maxMembers; i++) {
-			int x = CX + 4;
-			int y = CY + 4 + i * 29;
-			int w = CW - 8;
-			if (i < list.size())
-				memberRow(g, list.get(i), me, x, y, w, 26);
-			else
-				emptySlot(g, x, y, w, 26);
-		}
-	}
+    private void memberPage(GuiGraphics g){
+        List<PartyStatePayload.MemberInfo> list=PartyClientState.members;
+        UUID me=PartyGfx.mc().player.getUUID();
+        PartyStatePayload.MemberInfo leader=null;
+        List<PartyStatePayload.MemberInfo> others=new ArrayList<>();
+        for(var member:list){if(member.id().equals(PartyClientState.leader))leader=member;else others.add(member);}
+        int cx=PW/2;
+        FantasyUi.gem(g,cx,CY+100,47,FantasyUi.VIOLET);
+        if(leader!=null)shrineCard(g,leader,me,cx-62,CY+31,124,145,true);
+        else FantasyUi.center(g,font,"Waiting for server",cx,CY+91,0.85F,FantasyUi.MUTED);
+        int slots=Math.max(0,PartyClientState.maxMembers-1);
+        memberOffset=Math.max(0,Math.min(memberOffset,Math.max(0,slots-4)));
+        for(int i=0;i<Math.min(4,slots-memberOffset);i++){
+            int index=memberOffset+i,x=i%2==0?CX+8:CX+CW-143,y=CY+8+(i/2)*93;
+            if(index<others.size())shrineCard(g,others.get(index),me,x,y,135,86,false);
+            else {FantasyUi.card(g,x,y,135,86,FantasyUi.VIOLET,false);FantasyUi.gem(g,x+67,y+33,12,0xFF68628D);FantasyUi.center(g,font,"Free slot",x+67,y+57,0.9F,FantasyUi.MUTED);}
+        }
+        if(slots>4){
+            button(g,cx-60,CY+181,55,18,"Previous",STYLE_NORMAL,memberOffset>0,()->memberOffset=Math.max(0,memberOffset-4));
+            button(g,cx+5,CY+181,55,18,"Next",STYLE_NORMAL,memberOffset+4<slots,()->memberOffset+=4);
+        }
+    }
+    private void shrineCard(GuiGraphics g,PartyStatePayload.MemberInfo m,UUID me,int x,int y,int w,int h,boolean leader){
+        int col=m.online()?PartyGfx.classColor(m.playerClass()):0xFF777390;
+        FantasyUi.card(g,x,y,w,h,col,leader||m.id().equals(me));
+        int size=leader?45:24,mid=x+w/2;
+        PartyGfx.head(g,m.id(),mid-size/2,y+5,size,!m.online());
+        if(leader)PartyGfx.icon(g,PartyGfx.ICON_CROWN,mid-9,y+size+7,2,FantasyUi.GOLD);
+        int ty=y+size+(leader?24:8);
+        FantasyUi.center(g,font,FantasyUi.fit(font,m.name(),w-8),mid,ty,0.95F,FantasyUi.IVORY);
+        FantasyUi.center(g,font,PartyGfx.classLabel(m.playerClass())+" Lv "+m.level(),mid,ty+11,0.78F,col);
+        if(m.online()){
+            int barY=ty+25,barW=w-16;
+            FantasyUi.bar(g,x+8,barY,barW,5,m.hpMax()<=0?0:m.hp()/m.hpMax(),0xFFE95265);
+            FantasyUi.bar(g,x+8,barY+9,barW,4,m.manaMax()<=0?0:m.mana()/m.manaMax(),0xFF45BFFF);
+        }
+        String info=!m.online()?"OFFLINE":m.id().equals(me)?"YOU":m.distance()>=0?(int)m.distance()+" m":"ONLINE";
+        FantasyUi.center(g,font,leader?"LEADER • "+info:info,mid,y+h-12,0.72F,leader?FantasyUi.GOLD:FantasyUi.MUTED);
+    }
 
 	private void memberRow(GuiGraphics g, PartyStatePayload.MemberInfo m, UUID me, int x, int y, int w, int h) {
 		boolean on = m.online();
@@ -581,9 +620,10 @@ public class PartyScreen extends Screen {
 			centerNote(g, "No players found.", CY + 80);
 			return;
 		}
-		int rows = Math.min(4, list.size());
+		inviteOffset=Math.max(0,Math.min(inviteOffset,Math.max(0,list.size()-5)));
+        int rows = Math.min(5, list.size()-inviteOffset);
 		for (int i = 0; i < rows; i++) {
-			PlayerInfo info = list.get(i);
+			PlayerInfo info = list.get(i+inviteOffset);
 			String name = info.getProfile().getName();
 			int x = CX + 4;
 			int y = CY + 42 + i * 27;
@@ -594,8 +634,7 @@ public class PartyScreen extends Screen {
 			EldervaleV2.plain(g, "ONLINE", x + 32, y + 14.5F, 0.6F, PartyGfx.GREEN);
 			button(g, x + w - 70, y + 3, 62, 18, full ? "Full" : "Invite", STYLE_PRIMARY, !full, () -> send(PartyActionPayload.INVITE, name));
 		}
-		if (list.size() > rows)
-			EldervaleV2.plain(g, "+" + (list.size() - rows) + " more: type to narrow the list", CX + 10, CY + CH - 10, 0.65F, PartyGfx.MUTED);
+		if(list.size()>5){button(g,CX+8,CY+CH-23,60,18,"Previous",STYLE_NORMAL,inviteOffset>0,()->inviteOffset=Math.max(0,inviteOffset-5));button(g,CX+72,CY+CH-23,60,18,"Next",STYLE_NORMAL,inviteOffset+5<list.size(),()->inviteOffset+=5);}
 	}
 
 	// ---- MANAGE ----
@@ -618,13 +657,13 @@ public class PartyScreen extends Screen {
 		button(g, CX + 266, CY + 9, 98, 18, "Rename", STYLE_PRIMARY, newName.length() >= 3, this::renameParty);
 
 		int row = 0;
-		for (PartyStatePayload.MemberInfo m : PartyClientState.members) {
-			if (m.id().equals(me))
-				continue;
+        var managed=PartyClientState.members.stream().filter(m->!m.id().equals(me)).toList();
+        manageOffset=Math.max(0,Math.min(manageOffset,Math.max(0,managed.size()-5)));
+        for (PartyStatePayload.MemberInfo m : managed.subList(manageOffset,managed.size())) {
 			int x = CX + 4;
 			int y = CY + 36 + row * 28;
 			int w = CW - 8;
-			if (row >= 4)
+			if (row >= 5)
 				break;
 			rowBg(g, x, y, w, 25, m.online() ? PartyGfx.classColor(m.playerClass()) : 0xFF4A4452, false);
 			PartyGfx.head(g, m.id(), x + 7, y + 3, 19, !m.online());
@@ -635,8 +674,8 @@ public class PartyScreen extends Screen {
 			button(g, x + w - 66, y + 3, 58, 19, "Remove", STYLE_DANGER, true, () -> send(PartyActionPayload.KICK, name));
 			row++;
 		}
-		if (row == 0)
-			centerNote(g, "No other members yet. Invite players from the previous page.", CY + 80);
+		if (row == 0) centerNote(g, "No other members yet. Invite players from the previous page.", CY + 80);
+        if(managed.size()>5){button(g,CX+8,CY+CH-23,60,18,"Previous",STYLE_NORMAL,manageOffset>0,()->manageOffset=Math.max(0,manageOffset-5));button(g,CX+72,CY+CH-23,60,18,"Next",STYLE_NORMAL,manageOffset+5<managed.size(),()->manageOffset+=5);}
 	}
 
 	// ---- LEAVE ----
@@ -712,3 +751,4 @@ public class PartyScreen extends Screen {
 		button(g, PW / 2 + 6, CY + 110, 100, 22, "Decline", STYLE_DANGER, true, () -> send(PartyActionPayload.DECLINE, ""));
 	}
 }
+

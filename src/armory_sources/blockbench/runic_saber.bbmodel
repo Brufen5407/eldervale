@@ -1,0 +1,2014 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "Runic Saber",
+  "model_identifier": "runic_saber",
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "resolution": {
+    "width": 128,
+    "height": 128
+  },
+  "elements": [
+    {
+      "name": "Iron pommel",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.375,
+        -4.375,
+        7.38
+      ],
+      "to": [
+        8.625,
+        -3.625,
+        8.62
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        -4.0,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            91,
+            82,
+            96,
+            85
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            100,
+            82,
+            105,
+            85
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            82,
+            82,
+            87,
+            85
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            109,
+            82,
+            114,
+            85
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            73,
+            7,
+            78
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            120,
+            62,
+            125,
+            67
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "32ed2dd7-9847-542a-a433-127a1bf5d624"
+    },
+    {
+      "name": "Bare wooden grip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.48,
+        -3.695,
+        7.49
+      ],
+      "to": [
+        8.52,
+        1.155,
+        8.51
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        -1.27,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            2,
+            14,
+            22
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            18,
+            2,
+            22,
+            22
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            6,
+            22
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            26,
+            2,
+            30,
+            22
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            19,
+            73,
+            23,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            11,
+            73,
+            15,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "76caef0a-3100-58dc-bef6-7eeb8ad951fb"
+    },
+    {
+      "name": "Plain worn crossguard",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.3,
+        1.2,
+        7.35
+      ],
+      "to": [
+        9.7,
+        1.8,
+        8.65
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        1.5,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            27,
+            73,
+            41,
+            76
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            45,
+            73,
+            59,
+            76
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            118,
+            82,
+            123,
+            85
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            89,
+            7,
+            92
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            102,
+            62,
+            116,
+            67
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            84,
+            62,
+            98,
+            67
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7c2ecdbb-a4fd-577e-9e2e-ae402123aa90"
+    },
+    {
+      "name": "Simple guard tip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.205,
+        1.135,
+        7.315
+      ],
+      "to": [
+        6.655,
+        1.865,
+        8.685
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.43,
+        1.5,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            55,
+            89,
+            57,
+            92
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            61,
+            89,
+            63,
+            92
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            107,
+            73,
+            113,
+            76
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            117,
+            73,
+            123,
+            76
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            42,
+            62,
+            44,
+            68
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            36,
+            62,
+            38,
+            68
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "05f2fe00-8d80-5b7c-9747-e2a5e56f0f71"
+    },
+    {
+      "name": "Simple guard tip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.345,
+        1.135,
+        7.315
+      ],
+      "to": [
+        9.795,
+        1.865,
+        8.685
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.57,
+        1.5,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            67,
+            89,
+            69,
+            92
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            73,
+            89,
+            75,
+            92
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            82,
+            8,
+            85
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            12,
+            82,
+            18,
+            85
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            54,
+            62,
+            56,
+            68
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            48,
+            62,
+            50,
+            68
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "16ff1b22-434f-5b11-a8f4-16fc918d570a"
+    },
+    {
+      "name": "Worn iron blade segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.06,
+        1.8,
+        7.6
+      ],
+      "to": [
+        8.63,
+        5.3,
+        8.4
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.845,
+        3.55,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            26,
+            26,
+            33,
+            41
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            37,
+            26,
+            44,
+            41
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            26,
+            51,
+            41
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            55,
+            26,
+            58,
+            41
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            74,
+            73,
+            81,
+            76
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            63,
+            73,
+            70,
+            76
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d972fc8b-2189-5c22-b14e-d6ac2b9187d4"
+    },
+    {
+      "name": "Oxidized edge segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.63,
+        1.8,
+        7.72
+      ],
+      "to": [
+        8.98,
+        5.3,
+        8.28
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.805,
+        3.55,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            68,
+            26,
+            70,
+            41
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            74,
+            26,
+            76,
+            41
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            62,
+            26,
+            64,
+            41
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            26,
+            82,
+            41
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8,
+            96,
+            10,
+            98
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            96,
+            4,
+            98
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7efee166-81d7-5656-b590-e498cf00df06"
+    },
+    {
+      "name": "Worn iron blade segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.09,
+        5.3,
+        7.6
+      ],
+      "to": [
+        8.65,
+        9.2,
+        8.4
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.87,
+        7.25,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            92,
+            2,
+            99,
+            18
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            103,
+            2,
+            110,
+            18
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            114,
+            2,
+            117,
+            18
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            121,
+            2,
+            124,
+            18
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            96,
+            73,
+            103,
+            76
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            85,
+            73,
+            92,
+            76
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "cc1d0793-f404-5459-b7b7-8089ff15be4e"
+    },
+    {
+      "name": "Oxidized edge segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.65,
+        5.3,
+        7.72
+      ],
+      "to": [
+        9.0,
+        9.2,
+        8.28
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.825,
+        7.25,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            26,
+            10,
+            42
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            14,
+            26,
+            16,
+            42
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            26,
+            4,
+            42
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            20,
+            26,
+            22,
+            42
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            20,
+            96,
+            22,
+            98
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            14,
+            96,
+            16,
+            98
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a94b8ce1-ddb4-5211-a367-78d612c7b605"
+    },
+    {
+      "name": "Worn iron blade segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.25,
+        9.2,
+        7.6
+      ],
+      "to": [
+        8.79,
+        13.2,
+        8.4
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.02,
+        11.2,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            34,
+            2,
+            40,
+            19
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            44,
+            2,
+            50,
+            19
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            54,
+            2,
+            57,
+            19
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            61,
+            2,
+            64,
+            19
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            82,
+            38,
+            85
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            22,
+            82,
+            28,
+            85
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e3690f18-46a7-55a0-8c8f-b79841e442b9"
+    },
+    {
+      "name": "Oxidized edge segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.79,
+        9.2,
+        7.72
+      ],
+      "to": [
+        9.14,
+        13.2,
+        8.28
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.965,
+        11.2,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            74,
+            2,
+            76,
+            19
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            2,
+            82,
+            19
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            68,
+            2,
+            70,
+            19
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            86,
+            2,
+            88,
+            19
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            96,
+            34,
+            98
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            26,
+            96,
+            28,
+            98
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c710f4cb-b796-5465-a31a-9a7f60cfc45f"
+    },
+    {
+      "name": "Worn iron blade segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.7,
+        13.2,
+        7.6
+      ],
+      "to": [
+        9.16,
+        16.0,
+        8.4
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.43,
+        14.6,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            86,
+            26,
+            92,
+            38
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            96,
+            26,
+            102,
+            38
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            106,
+            26,
+            109,
+            38
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            113,
+            26,
+            116,
+            38
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            52,
+            82,
+            58,
+            85
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            42,
+            82,
+            48,
+            85
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "874c38bc-cf2e-58a4-91c3-31be7acf084e"
+    },
+    {
+      "name": "Oxidized edge segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.16,
+        13.2,
+        7.72
+      ],
+      "to": [
+        9.51,
+        16.0,
+        8.28
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.335,
+        14.6,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            46,
+            4,
+            58
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            8,
+            46,
+            10,
+            58
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            120,
+            26,
+            122,
+            38
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            14,
+            46,
+            16,
+            58
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            44,
+            96,
+            46,
+            98
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            38,
+            96,
+            40,
+            98
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "dfc4cbd0-adfc-5554-a946-96c89ac48409"
+    },
+    {
+      "name": "Worn iron blade segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.24,
+        16.0,
+        7.6
+      ],
+      "to": [
+        9.57,
+        18.0,
+        8.4
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.905,
+        17.0,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            20,
+            46,
+            26,
+            54
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            30,
+            46,
+            36,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            40,
+            46,
+            43,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            47,
+            46,
+            50,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            72,
+            82,
+            78,
+            85
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            62,
+            82,
+            68,
+            85
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "9bf9e3b7-8ee9-5fc9-a16b-4fb3c93ade01"
+    },
+    {
+      "name": "Oxidized edge segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.57,
+        16.0,
+        7.72
+      ],
+      "to": [
+        9.92,
+        18.0,
+        8.28
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.745,
+        17.0,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            60,
+            46,
+            62,
+            54
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            66,
+            46,
+            68,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            54,
+            46,
+            56,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            72,
+            46,
+            74,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            56,
+            96,
+            58,
+            98
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            50,
+            96,
+            52,
+            98
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "29292a1c-0d00-5479-bcdc-3b427fb10532"
+    },
+    {
+      "name": "Worn iron blade segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.77,
+        18.0,
+        7.6
+      ],
+      "to": [
+        9.84,
+        19.65,
+        8.4
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.305,
+        18.825,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            78,
+            46,
+            82,
+            53
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            86,
+            46,
+            90,
+            53
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            94,
+            46,
+            97,
+            53
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            101,
+            46,
+            104,
+            53
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            19,
+            89,
+            23,
+            92
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            11,
+            89,
+            15,
+            92
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "28262cb1-d0c4-5268-8c23-10a2f9a27203"
+    },
+    {
+      "name": "Oxidized edge segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.84,
+        18.0,
+        7.72
+      ],
+      "to": [
+        10.19,
+        19.65,
+        8.28
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.015,
+        18.825,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            114,
+            46,
+            116,
+            53
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            120,
+            46,
+            122,
+            53
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            108,
+            46,
+            110,
+            53
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            62,
+            4,
+            69
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            68,
+            96,
+            70,
+            98
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            62,
+            96,
+            64,
+            98
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "4e1325e2-52af-54ce-b757-7c23da5089c2"
+    },
+    {
+      "name": "Worn iron blade segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.33,
+        19.65,
+        7.6
+      ],
+      "to": [
+        9.95,
+        21.0,
+        8.4
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.64,
+        20.325,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            15,
+            62,
+            18,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            22,
+            62,
+            25,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8,
+            62,
+            11,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            29,
+            62,
+            32,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            34,
+            89,
+            37,
+            92
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            27,
+            89,
+            30,
+            92
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "15a458a7-49f7-5f0c-991b-350686182c38"
+    },
+    {
+      "name": "Oxidized edge segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.95,
+        19.65,
+        7.72
+      ],
+      "to": [
+        10.3,
+        21.0,
+        8.28
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.125,
+        20.325,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            66,
+            62,
+            68,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            72,
+            62,
+            74,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            60,
+            62,
+            62,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            78,
+            62,
+            80,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            80,
+            96,
+            82,
+            98
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            74,
+            96,
+            76,
+            98
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d57484fb-9f87-5552-acb0-9470ac0f31b8"
+    },
+    {
+      "name": "Worn iron blade segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.89,
+        21.0,
+        7.6
+      ],
+      "to": [
+        10.136,
+        21.7,
+        8.4
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.013,
+        21.35,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            85,
+            89,
+            87,
+            92
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            91,
+            89,
+            93,
+            92
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            41,
+            89,
+            44,
+            92
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            89,
+            51,
+            92
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            97,
+            89,
+            99,
+            92
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            79,
+            89,
+            81,
+            92
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "30e7ee1f-61ee-59ff-85c2-286740d9a07a"
+    },
+    {
+      "name": "Oxidized edge segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.136,
+        21.0,
+        7.72
+      ],
+      "to": [
+        10.3,
+        21.7,
+        8.28
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.218,
+        21.35,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            109,
+            89,
+            111,
+            92
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            115,
+            89,
+            117,
+            92
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            103,
+            89,
+            105,
+            92
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            121,
+            89,
+            123,
+            92
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            92,
+            96,
+            94,
+            98
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            86,
+            96,
+            88,
+            98
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "104bc4d8-e63e-5a1c-a5bb-5600404b9071"
+    }
+  ],
+  "outliner": [
+    "32ed2dd7-9847-542a-a433-127a1bf5d624",
+    "76caef0a-3100-58dc-bef6-7eeb8ad951fb",
+    "7c2ecdbb-a4fd-577e-9e2e-ae402123aa90",
+    "05f2fe00-8d80-5b7c-9747-e2a5e56f0f71",
+    "16ff1b22-434f-5b11-a8f4-16fc918d570a",
+    "d972fc8b-2189-5c22-b14e-d6ac2b9187d4",
+    "7efee166-81d7-5656-b590-e498cf00df06",
+    "cc1d0793-f404-5459-b7b7-8089ff15be4e",
+    "a94b8ce1-ddb4-5211-a367-78d612c7b605",
+    "e3690f18-46a7-55a0-8c8f-b79841e442b9",
+    "c710f4cb-b796-5465-a31a-9a7f60cfc45f",
+    "874c38bc-cf2e-58a4-91c3-31be7acf084e",
+    "dfc4cbd0-adfc-5554-a946-96c89ac48409",
+    "9bf9e3b7-8ee9-5fc9-a16b-4fb3c93ade01",
+    "29292a1c-0d00-5479-bcdc-3b427fb10532",
+    "28262cb1-d0c4-5268-8c23-10a2f9a27203",
+    "4e1325e2-52af-54ce-b757-7c23da5089c2",
+    "15a458a7-49f7-5f0c-991b-350686182c38",
+    "d57484fb-9f87-5552-acb0-9470ac0f31b8",
+    "30e7ee1f-61ee-59ff-85c2-286740d9a07a",
+    "104bc4d8-e63e-5a1c-a5bb-5600404b9071"
+  ],
+  "textures": [
+    {
+      "path": "",
+      "name": "runic_saber.png",
+      "folder": "item",
+      "namespace": "eldervale",
+      "id": "0",
+      "particle": true,
+      "render_mode": "normal",
+      "render_sides": "auto",
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "8965bdbb-1b9b-5c67-916f-882032736a6e",
+      "source": "data:image/png;base64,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",
+      "mode": "bitmap",
+      "width": 128,
+      "height": 128,
+      "uv_width": 128,
+      "uv_height": 128
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        22.0,
+        -28.0,
+        -35.0
+      ],
+      "translation": [
+        -0.4974,
+        0.0475,
+        0.0
+      ],
+      "scale": [
+        0.6498,
+        0.6498,
+        0.6498
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        10.0
+      ],
+      "translation": [
+        -1.0624,
+        6.0253,
+        -0.0
+      ],
+      "scale": [
+        0.66,
+        0.66,
+        0.66
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        -10.0
+      ],
+      "translation": [
+        1.0624,
+        6.0253,
+        -0.0
+      ],
+      "scale": [
+        0.66,
+        0.66,
+        0.66
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        10.0
+      ],
+      "translation": [
+        -0.9031,
+        6.1215,
+        -0.0
+      ],
+      "scale": [
+        0.561,
+        0.561,
+        0.561
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        -10.0
+      ],
+      "translation": [
+        0.9031,
+        6.1215,
+        -0.0
+      ],
+      "scale": [
+        0.561,
+        0.561,
+        0.561
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "scale": [
+        0.5198,
+        0.5198,
+        0.5198
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.5369,
+        0.5369,
+        0.5369
+      ]
+    },
+    "head": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.6498,
+        0.6498,
+        0.6498
+      ]
+    }
+  }
+}

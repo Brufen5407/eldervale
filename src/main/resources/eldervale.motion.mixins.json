@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.mcreator.eldervale.client.animation.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "ModelPartBendMixin",
+    "PalBendBridgeMixin",
+    "PlayerHandBendMixin",
+    "ArmorBendMixin",
+    "VanillaHandMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

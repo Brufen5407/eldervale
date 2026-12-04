@@ -1,0 +1,3580 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "Brewcaster",
+  "model_identifier": "brewcaster",
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "resolution": {
+    "width": 256,
+    "height": 256
+  },
+  "elements": [
+    {
+      "name": "Wood housing",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.75,
+        7.425,
+        6.4
+      ],
+      "to": [
+        12.25,
+        11.575,
+        9.6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            106,
+            2,
+            142,
+            19
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            146,
+            2,
+            182,
+            19
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            186,
+            2,
+            199,
+            19
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            203,
+            2,
+            216,
+            19
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            82,
+            25,
+            118,
+            38
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            42,
+            25,
+            78,
+            38
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "30e43101-54cf-5439-ac30-c8848d59ce34"
+    },
+    {
+      "name": "Front housing block",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        2.725,
+        7.89,
+        6.57
+      ],
+      "to": [
+        3.975,
+        11.01,
+        9.43
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        3.35,
+        9.45,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            186,
+            25,
+            191,
+            38
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            195,
+            25,
+            200,
+            38
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            122,
+            25,
+            134,
+            38
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            138,
+            25,
+            150,
+            38
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            103,
+            45,
+            108,
+            57
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            94,
+            45,
+            99,
+            57
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "dec5f1e5-d73b-5887-accd-6d9b07e601de"
+    },
+    {
+      "name": "Rear housing cap",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        12.15,
+        8.0,
+        6.625
+      ],
+      "to": [
+        12.85,
+        11.0,
+        9.375
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        12.5,
+        9.5,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            204,
+            25,
+            207,
+            38
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            211,
+            25,
+            214,
+            38
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            154,
+            25,
+            166,
+            38
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            170,
+            25,
+            182,
+            38
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            119,
+            45,
+            122,
+            57
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            112,
+            45,
+            115,
+            57
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "0b984755-0ef8-5c33-8a87-b40b9d5abec7"
+    },
+    {
+      "name": "Iron housing strap",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.1,
+        7.25,
+        6.225
+      ],
+      "to": [
+        4.9,
+        11.75,
+        9.775
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.5,
+        9.5,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            78,
+            2,
+            81,
+            21
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            85,
+            2,
+            88,
+            21
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            17,
+            21
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            21,
+            2,
+            36,
+            21
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            21,
+            25,
+            24,
+            40
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            14,
+            25,
+            17,
+            40
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "53db0f26-70de-58c6-a149-1eb059b334f7"
+    },
+    {
+      "name": "Strap iron bolt",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.32,
+        7.95,
+        6.055
+      ],
+      "to": [
+        4.68,
+        8.35,
+        6.245
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.5,
+        8.15,
+        6.15
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            170,
+            95,
+            172,
+            97
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            176,
+            95,
+            178,
+            97
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            164,
+            95,
+            166,
+            97
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            188,
+            95,
+            190,
+            97
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            182,
+            95,
+            184,
+            97
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            158,
+            95,
+            160,
+            97
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f3863d3b-5f6b-5222-b9a8-8236546db80a"
+    },
+    {
+      "name": "Strap iron bolt",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.32,
+        10.5,
+        6.055
+      ],
+      "to": [
+        4.68,
+        10.9,
+        6.245
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.5,
+        10.7,
+        6.15
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            206,
+            95,
+            208,
+            97
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            212,
+            95,
+            214,
+            97
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            200,
+            95,
+            202,
+            97
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            224,
+            95,
+            226,
+            97
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            218,
+            95,
+            220,
+            97
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            194,
+            95,
+            196,
+            97
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "cf959239-5a6f-524c-8ece-5c5750f75232"
+    },
+    {
+      "name": "Strap iron bolt",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.32,
+        7.95,
+        9.755
+      ],
+      "to": [
+        4.68,
+        8.35,
+        9.945
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.5,
+        8.15,
+        9.85
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            242,
+            95,
+            244,
+            97
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            248,
+            95,
+            250,
+            97
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            236,
+            95,
+            238,
+            97
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8,
+            101,
+            10,
+            103
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            101,
+            4,
+            103
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            230,
+            95,
+            232,
+            97
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "33cfe81a-b265-5521-b78e-aa9f6d0605a8"
+    },
+    {
+      "name": "Strap iron bolt",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.32,
+        10.5,
+        9.755
+      ],
+      "to": [
+        4.68,
+        10.9,
+        9.945
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.5,
+        10.7,
+        9.85
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            26,
+            101,
+            28,
+            103
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            101,
+            34,
+            103
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            20,
+            101,
+            22,
+            103
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            44,
+            101,
+            46,
+            103
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            38,
+            101,
+            40,
+            103
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            14,
+            101,
+            16,
+            103
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "382e4e7d-1542-5e6f-a672-50987455a5fd"
+    },
+    {
+      "name": "Iron housing strap",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        11.1,
+        7.25,
+        6.225
+      ],
+      "to": [
+        11.9,
+        11.75,
+        9.775
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.5,
+        9.5,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            92,
+            2,
+            95,
+            21
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            99,
+            2,
+            102,
+            21
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            40,
+            2,
+            55,
+            21
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            59,
+            2,
+            74,
+            21
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            35,
+            25,
+            38,
+            40
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            28,
+            25,
+            31,
+            40
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8b28bfcf-a55e-5646-a7f0-9449379edb75"
+    },
+    {
+      "name": "Strap iron bolt",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        11.32,
+        7.95,
+        6.055
+      ],
+      "to": [
+        11.68,
+        8.35,
+        6.245
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.5,
+        8.15,
+        6.15
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            62,
+            101,
+            64,
+            103
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            68,
+            101,
+            70,
+            103
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            56,
+            101,
+            58,
+            103
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            101,
+            82,
+            103
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            74,
+            101,
+            76,
+            103
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            50,
+            101,
+            52,
+            103
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b06d5b82-80fb-5bbe-b3e0-ac0d516b95c1"
+    },
+    {
+      "name": "Strap iron bolt",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        11.32,
+        10.5,
+        6.055
+      ],
+      "to": [
+        11.68,
+        10.9,
+        6.245
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.5,
+        10.7,
+        6.15
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            98,
+            101,
+            100,
+            103
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            104,
+            101,
+            106,
+            103
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            92,
+            101,
+            94,
+            103
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            116,
+            101,
+            118,
+            103
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            110,
+            101,
+            112,
+            103
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            86,
+            101,
+            88,
+            103
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "9f3814dc-428f-5c44-913b-65f6549f29b2"
+    },
+    {
+      "name": "Strap iron bolt",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        11.32,
+        7.95,
+        9.755
+      ],
+      "to": [
+        11.68,
+        8.35,
+        9.945
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.5,
+        8.15,
+        9.85
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            134,
+            101,
+            136,
+            103
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            140,
+            101,
+            142,
+            103
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            128,
+            101,
+            130,
+            103
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            152,
+            101,
+            154,
+            103
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            146,
+            101,
+            148,
+            103
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            122,
+            101,
+            124,
+            103
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7522db2b-5630-5e32-b14a-5a10eed6cf85"
+    },
+    {
+      "name": "Strap iron bolt",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        11.32,
+        10.5,
+        9.755
+      ],
+      "to": [
+        11.68,
+        10.9,
+        9.945
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.5,
+        10.7,
+        9.85
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            170,
+            101,
+            172,
+            103
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            176,
+            101,
+            178,
+            103
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            164,
+            101,
+            166,
+            103
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            188,
+            101,
+            190,
+            103
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            182,
+            101,
+            184,
+            103
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            158,
+            101,
+            160,
+            103
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "af959437-baba-5e21-b8d5-4384889366f5"
+    },
+    {
+      "name": "Brass nozzle collar",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        2.29,
+        8.52,
+        7.0
+      ],
+      "to": [
+        2.91,
+        10.52,
+        9.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        2.6,
+        9.52,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            41,
+            61,
+            44,
+            69
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            48,
+            61,
+            51,
+            69
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            210,
+            45,
+            218,
+            53
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            222,
+            45,
+            230,
+            53
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            55,
+            61,
+            58,
+            69
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            34,
+            61,
+            37,
+            69
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "69ae934a-98eb-5e82-8cf1-622cb7fd212f"
+    },
+    {
+      "name": "Brass nozzle upper lower",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        1.48,
+        8.63,
+        7.025
+      ],
+      "to": [
+        2.48,
+        9.05,
+        8.975
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        1.98,
+        8.84,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            24,
+            95,
+            28,
+            97
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            95,
+            36,
+            97
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            182,
+            89,
+            190,
+            91
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            194,
+            89,
+            202,
+            91
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            10,
+            61,
+            14,
+            69
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            61,
+            6,
+            69
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6fd98bb5-04f4-54f9-95d0-b4b93c9b34a8"
+    },
+    {
+      "name": "Brass nozzle lateral",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        1.48,
+        9.045,
+        7.02
+      ],
+      "to": [
+        2.48,
+        9.995,
+        7.44
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        1.98,
+        9.52,
+        7.23
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            73,
+            36,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            40,
+            73,
+            44,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            64,
+            73,
+            66,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            70,
+            73,
+            72,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            48,
+            95,
+            52,
+            97
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            40,
+            95,
+            44,
+            97
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "2875f3c6-e8f1-530d-ba79-ce1b37c64d21"
+    },
+    {
+      "name": "Brass nozzle upper lower",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        1.48,
+        9.99,
+        7.025
+      ],
+      "to": [
+        2.48,
+        10.41,
+        8.975
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        1.98,
+        10.2,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            56,
+            95,
+            60,
+            97
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            64,
+            95,
+            68,
+            97
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            206,
+            89,
+            214,
+            91
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            218,
+            89,
+            226,
+            91
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            26,
+            61,
+            30,
+            69
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            18,
+            61,
+            22,
+            69
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "bf738879-48a4-541b-8441-bcdda2e17955"
+    },
+    {
+      "name": "Brass nozzle lateral",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        1.48,
+        9.045,
+        8.56
+      ],
+      "to": [
+        2.48,
+        9.995,
+        8.98
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        1.98,
+        9.52,
+        8.77
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            73,
+            52,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            56,
+            73,
+            60,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            76,
+            73,
+            78,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            82,
+            73,
+            84,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            80,
+            95,
+            84,
+            97
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            72,
+            95,
+            76,
+            97
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e718e222-40f3-575e-865c-461334c44de4"
+    },
+    {
+      "name": "Recessed nozzle face",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        2.4,
+        9.07,
+        7.42
+      ],
+      "to": [
+        2.5,
+        9.97,
+        8.58
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        2.45,
+        9.52,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            88,
+            73,
+            90,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            94,
+            73,
+            96,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            14,
+            73,
+            19,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            23,
+            73,
+            28,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            212,
+            61,
+            214,
+            66
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            206,
+            61,
+            208,
+            66
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "ad313b5f-f6b0-5eab-9b7a-5b152f2131f6"
+    },
+    {
+      "name": "Underside iron rail",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.225,
+        6.94,
+        6.61
+      ],
+      "to": [
+        11.775,
+        7.42,
+        9.39
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        7.18,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            106,
+            82,
+            138,
+            84
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            142,
+            82,
+            174,
+            84
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            220,
+            82,
+            232,
+            84
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            236,
+            82,
+            248,
+            84
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            45,
+            34,
+            57
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            218,
+            25,
+            250,
+            37
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "ec102251-1e7b-5b83-9a43-1b668ad3cbf9"
+    },
+    {
+      "name": "Wood handle",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.96,
+        3.61,
+        7.09
+      ],
+      "to": [
+        11.88,
+        7.33,
+        8.91
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.92,
+        5.47,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            232,
+            2,
+            240,
+            18
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            244,
+            2,
+            252,
+            18
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            220,
+            2,
+            228,
+            18
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            25,
+            10,
+            41
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            246,
+            45,
+            254,
+            53
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            234,
+            45,
+            242,
+            53
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "023ac628-67bb-5e87-8b2b-73cf01f1dac3"
+    },
+    {
+      "name": "Handle iron heel",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.505,
+        3.36,
+        7.02
+      ],
+      "to": [
+        12.655,
+        3.98,
+        8.98
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.58,
+        3.67,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            166,
+            73,
+            175,
+            76
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            179,
+            73,
+            188,
+            76
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            192,
+            73,
+            200,
+            76
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            204,
+            73,
+            212,
+            76
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            197,
+            45,
+            206,
+            53
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            184,
+            45,
+            193,
+            53
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "ba4a9a2b-2ed2-5b03-bf90-bd995356b684"
+    },
+    {
+      "name": "Vial neck",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.98,
+        6.06,
+        7.405
+      ],
+      "to": [
+        6.1,
+        7.14,
+        8.595
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.54,
+        6.6,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            170,
+            61,
+            175,
+            66
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            179,
+            61,
+            184,
+            66
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            161,
+            61,
+            166,
+            66
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            197,
+            61,
+            202,
+            66
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            188,
+            61,
+            193,
+            66
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            152,
+            61,
+            157,
+            66
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f30c305f-4ea2-5ae0-af36-f975ee646085"
+    },
+    {
+      "name": "Vial brass neck band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.67,
+        6.14,
+        7.14
+      ],
+      "to": [
+        6.41,
+        6.64,
+        8.86
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.54,
+        6.39,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            241,
+            89,
+            248,
+            91
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            95,
+            9,
+            97
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            230,
+            89,
+            237,
+            91
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            13,
+            95,
+            20,
+            97
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            121,
+            61,
+            128,
+            68
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            110,
+            61,
+            117,
+            68
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a1103f48-559f-5897-b3ce-7ba5d3888e86"
+    },
+    {
+      "name": "Elixir glass body",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.3,
+        3.33,
+        6.79
+      ],
+      "to": [
+        6.78,
+        6.09,
+        9.21
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.54,
+        4.71,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            52,
+            45,
+            62,
+            57
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            66,
+            45,
+            76,
+            57
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            38,
+            45,
+            48,
+            57
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            45,
+            90,
+            57
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            170,
+            45,
+            180,
+            55
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            156,
+            45,
+            166,
+            55
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "4026c591-13d8-5ec3-b533-f48c65d63f82"
+    },
+    {
+      "name": "Brass vial base band",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.215,
+        2.95,
+        6.7
+      ],
+      "to": [
+        6.865,
+        3.43,
+        9.3
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.54,
+        3.19,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            89,
+            28,
+            91
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            89,
+            43,
+            91
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            89,
+            13,
+            91
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            47,
+            89,
+            58,
+            91
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            141,
+            45,
+            152,
+            56
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            126,
+            45,
+            137,
+            56
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6d57258f-5113-5fcc-8616-3bb92d2a57e3"
+    },
+    {
+      "name": "Vial reflected glint",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.655,
+        4.895,
+        9.2
+      ],
+      "to": [
+        4.885,
+        5.805,
+        9.28
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.77,
+        5.35,
+        9.24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            106,
+            73,
+            108,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            112,
+            73,
+            114,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            100,
+            73,
+            102,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            118,
+            73,
+            120,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            200,
+            101,
+            202,
+            103
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            194,
+            101,
+            196,
+            103
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "694151dc-0424-561b-876f-da7447d6e918"
+    },
+    {
+      "name": "Copper accent horizontal",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.35,
+        8.46,
+        6.105
+      ],
+      "to": [
+        8.95,
+        8.84,
+        6.375
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.65,
+        8.65,
+        6.24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            77,
+            89,
+            88,
+            91
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            92,
+            89,
+            103,
+            91
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            206,
+            101,
+            208,
+            103
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            212,
+            101,
+            214,
+            103
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            107,
+            89,
+            118,
+            91
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            62,
+            89,
+            73,
+            91
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "aa6ce18a-a172-50bd-b7cc-da9b981d3575"
+    },
+    {
+      "name": "Copper accent vertical",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.63,
+        8.53,
+        6.105
+      ],
+      "to": [
+        8.99,
+        9.71,
+        6.375
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.81,
+        9.12,
+        6.24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            224,
+            61,
+            226,
+            66
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            230,
+            61,
+            232,
+            66
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            218,
+            61,
+            220,
+            66
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            236,
+            61,
+            238,
+            66
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            224,
+            101,
+            226,
+            103
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            218,
+            101,
+            220,
+            103
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "30124375-623d-5d0a-809f-458ca7d3797e"
+    },
+    {
+      "name": "Copper union left",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.02,
+        8.31,
+        6.04
+      ],
+      "to": [
+        6.7,
+        8.99,
+        6.44
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.36,
+        8.65,
+        6.24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            82,
+            5,
+            85
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            9,
+            82,
+            12,
+            85
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            58,
+            82,
+            60,
+            85
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            64,
+            82,
+            66,
+            85
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            95,
+            95,
+            98,
+            97
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            88,
+            95,
+            91,
+            97
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "cf48743b-64a1-5a7a-9659-270df9d50b77"
+    },
+    {
+      "name": "Copper union right",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.47,
+        9.39,
+        6.04
+      ],
+      "to": [
+        9.15,
+        10.07,
+        6.44
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.81,
+        9.73,
+        6.24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            82,
+            19,
+            85
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            23,
+            82,
+            26,
+            85
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            70,
+            82,
+            72,
+            85
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            76,
+            82,
+            78,
+            85
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            109,
+            95,
+            112,
+            97
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            102,
+            95,
+            105,
+            97
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "554ee10d-c028-57df-ae3b-92ef25208232"
+    },
+    {
+      "name": "Copper accent horizontal",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.35,
+        8.46,
+        9.625
+      ],
+      "to": [
+        8.95,
+        8.84,
+        9.895
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.65,
+        8.65,
+        9.76
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            137,
+            89,
+            148,
+            91
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            152,
+            89,
+            163,
+            91
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            230,
+            101,
+            232,
+            103
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            236,
+            101,
+            238,
+            103
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            167,
+            89,
+            178,
+            91
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            122,
+            89,
+            133,
+            91
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "0ce1bd0b-d5a4-57a8-a9e1-bf71fe26dfc6"
+    },
+    {
+      "name": "Copper accent vertical",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.63,
+        8.53,
+        9.625
+      ],
+      "to": [
+        8.99,
+        9.71,
+        9.895
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.81,
+        9.12,
+        9.76
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            248,
+            61,
+            250,
+            66
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            73,
+            4,
+            78
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            242,
+            61,
+            244,
+            66
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8,
+            73,
+            10,
+            78
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            248,
+            101,
+            250,
+            103
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            242,
+            101,
+            244,
+            103
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "95a38b5f-9ad8-52e9-835c-75126ec0e0d9"
+    },
+    {
+      "name": "Copper union left",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.02,
+        8.31,
+        9.56
+      ],
+      "to": [
+        6.7,
+        8.99,
+        9.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.36,
+        8.65,
+        9.76
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            30,
+            82,
+            33,
+            85
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            37,
+            82,
+            40,
+            85
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            82,
+            82,
+            84,
+            85
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            88,
+            82,
+            90,
+            85
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            123,
+            95,
+            126,
+            97
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            116,
+            95,
+            119,
+            97
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "816f09e6-02fa-5308-b5ea-2f08b85eb27d"
+    },
+    {
+      "name": "Copper union right",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.47,
+        9.39,
+        9.56
+      ],
+      "to": [
+        9.15,
+        10.07,
+        9.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.81,
+        9.73,
+        9.76
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            44,
+            82,
+            47,
+            85
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            51,
+            82,
+            54,
+            85
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            94,
+            82,
+            96,
+            85
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            100,
+            82,
+            102,
+            85
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            137,
+            95,
+            140,
+            97
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            130,
+            95,
+            133,
+            97
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f76557a0-b754-560a-8e7c-a6edfc0fe204"
+    },
+    {
+      "name": "Top brass cap",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.285,
+        11.495,
+        7.285
+      ],
+      "to": [
+        8.715,
+        12.165,
+        8.715
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        11.83,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            226,
+            73,
+            232,
+            76
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            236,
+            73,
+            242,
+            76
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            216,
+            73,
+            222,
+            76
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            246,
+            73,
+            252,
+            76
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            142,
+            61,
+            148,
+            67
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            132,
+            61,
+            138,
+            67
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "590e1c5c-f73a-5721-896e-615cc0ad324b"
+    },
+    {
+      "name": "Brass carrying handle leg",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.06,
+        11.61,
+        7.71
+      ],
+      "to": [
+        6.54,
+        13.61,
+        8.29
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.3,
+        12.61,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            68,
+            61,
+            70,
+            69
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            74,
+            61,
+            76,
+            69
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            62,
+            61,
+            64,
+            69
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            61,
+            82,
+            69
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8,
+            107,
+            10,
+            109
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            107,
+            4,
+            109
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "0e55fa1b-872c-56d2-aed1-f87db7ce4375"
+    },
+    {
+      "name": "Brass carrying handle leg",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.46,
+        11.61,
+        7.71
+      ],
+      "to": [
+        9.94,
+        13.61,
+        8.29
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.7,
+        12.61,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            92,
+            61,
+            94,
+            69
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            98,
+            61,
+            100,
+            69
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            86,
+            61,
+            88,
+            69
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            104,
+            61,
+            106,
+            69
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            20,
+            107,
+            22,
+            109
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            14,
+            107,
+            16,
+            109
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d350a6bc-aeab-5096-9007-a00d4a2d429d"
+    },
+    {
+      "name": "Brass carrying handle top",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.025,
+        13.35,
+        7.68
+      ],
+      "to": [
+        9.975,
+        13.87,
+        8.32
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        13.61,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            178,
+            82,
+            195,
+            84
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            199,
+            82,
+            216,
+            84
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            144,
+            95,
+            147,
+            97
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            151,
+            95,
+            154,
+            97
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            145,
+            73,
+            162,
+            76
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            124,
+            73,
+            141,
+            76
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b57b2bd4-e9bf-5474-9981-978169f3c571"
+    }
+  ],
+  "outliner": [
+    "30e43101-54cf-5439-ac30-c8848d59ce34",
+    "dec5f1e5-d73b-5887-accd-6d9b07e601de",
+    "0b984755-0ef8-5c33-8a87-b40b9d5abec7",
+    "53db0f26-70de-58c6-a149-1eb059b334f7",
+    "f3863d3b-5f6b-5222-b9a8-8236546db80a",
+    "cf959239-5a6f-524c-8ece-5c5750f75232",
+    "33cfe81a-b265-5521-b78e-aa9f6d0605a8",
+    "382e4e7d-1542-5e6f-a672-50987455a5fd",
+    "8b28bfcf-a55e-5646-a7f0-9449379edb75",
+    "b06d5b82-80fb-5bbe-b3e0-ac0d516b95c1",
+    "9f3814dc-428f-5c44-913b-65f6549f29b2",
+    "7522db2b-5630-5e32-b14a-5a10eed6cf85",
+    "af959437-baba-5e21-b8d5-4384889366f5",
+    "69ae934a-98eb-5e82-8cf1-622cb7fd212f",
+    "6fd98bb5-04f4-54f9-95d0-b4b93c9b34a8",
+    "2875f3c6-e8f1-530d-ba79-ce1b37c64d21",
+    "bf738879-48a4-541b-8441-bcdda2e17955",
+    "e718e222-40f3-575e-865c-461334c44de4",
+    "ad313b5f-f6b0-5eab-9b7a-5b152f2131f6",
+    "ec102251-1e7b-5b83-9a43-1b668ad3cbf9",
+    "023ac628-67bb-5e87-8b2b-73cf01f1dac3",
+    "ba4a9a2b-2ed2-5b03-bf90-bd995356b684",
+    "f30c305f-4ea2-5ae0-af36-f975ee646085",
+    "a1103f48-559f-5897-b3ce-7ba5d3888e86",
+    "4026c591-13d8-5ec3-b533-f48c65d63f82",
+    "6d57258f-5113-5fcc-8616-3bb92d2a57e3",
+    "694151dc-0424-561b-876f-da7447d6e918",
+    "aa6ce18a-a172-50bd-b7cc-da9b981d3575",
+    "30124375-623d-5d0a-809f-458ca7d3797e",
+    "cf48743b-64a1-5a7a-9659-270df9d50b77",
+    "554ee10d-c028-57df-ae3b-92ef25208232",
+    "0ce1bd0b-d5a4-57a8-a9e1-bf71fe26dfc6",
+    "95a38b5f-9ad8-52e9-835c-75126ec0e0d9",
+    "816f09e6-02fa-5308-b5ea-2f08b85eb27d",
+    "f76557a0-b754-560a-8e7c-a6edfc0fe204",
+    "590e1c5c-f73a-5721-896e-615cc0ad324b",
+    "0e55fa1b-872c-56d2-aed1-f87db7ce4375",
+    "d350a6bc-aeab-5096-9007-a00d4a2d429d",
+    "b57b2bd4-e9bf-5474-9981-978169f3c571"
+  ],
+  "textures": [
+    {
+      "path": "",
+      "name": "brewcaster.png",
+      "folder": "item",
+      "namespace": "eldervale",
+      "id": "0",
+      "particle": true,
+      "render_mode": "normal",
+      "render_sides": "auto",
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "fc142d75-2be7-5614-a6c7-5d33f7747c50",
+      "source": "data:image/png;base64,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",
+      "mode": "bitmap",
+      "width": 256,
+      "height": 256,
+      "uv_width": 256,
+      "uv_height": 256
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        22.0,
+        -28.0,
+        -10.0
+      ],
+      "translation": [
+        0.8009,
+        -0.3051,
+        0.0
+      ],
+      "scale": [
+        1.2475,
+        1.2475,
+        1.2475
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -0.0,
+        1.95,
+        -2.34
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        -0.0,
+        1.95,
+        2.34
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -0.0,
+        2.6575,
+        -1.989
+      ],
+      "scale": [
+        0.663,
+        0.663,
+        0.663
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        -0.0,
+        2.6575,
+        1.989
+      ],
+      "scale": [
+        0.663,
+        0.663,
+        0.663
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.2313,
+        1.2313,
+        1.2313
+      ]
+    },
+    "head": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    }
+  }
+}

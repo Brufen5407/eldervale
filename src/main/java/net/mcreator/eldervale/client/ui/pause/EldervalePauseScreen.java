@@ -87,11 +87,11 @@ public class EldervalePauseScreen extends Screen {
 		List<EldervaleButton[]> rows = new ArrayList<>();
 		if (back != null)
 			rows.add(new EldervaleButton[]{forward(back, false, BTN_W)});
-		rows.add(new EldervaleButton[]{new EldervaleButton(0, 0, BTN_W, BTN_H, UiKit.title("Character Menu"), b -> this.minecraft.setScreen(new RpgMenuScreen(this, RpgMenuScreen.Tab.CHARACTER))).accent(UiKit.GOLD_LIGHT)});
+		rows.add(new EldervaleButton[]{new EldervaleButton(0, 0, BTN_W, BTN_H, UiKit.title("RPG Menu"), b -> this.minecraft.setScreen(new RpgMenuScreen(this, null))).accent(UiKit.GOLD_LIGHT)});
 		if (adv != null && stats != null)
 			rows.add(new EldervaleButton[]{forward(adv, false, (BTN_W - GAP) / 2), forward(stats, false, (BTN_W - GAP) / 2)});
 		if (opt != null)
-			rows.add(new EldervaleButton[]{forward(opt, false, BTN_W)});
+			rows.add(new EldervaleButton[]{new EldervaleButton(0, 0, BTN_W, BTN_H, UiKit.title("Settings"), b -> this.minecraft.setScreen(new net.mcreator.eldervale.client.ui.settings.EldervaleSettingsScreen(this)))});
 		if (lan != null)
 			rows.add(new EldervaleButton[]{forward(lan, false, BTN_W)});
 		if (quit != null)
@@ -111,7 +111,7 @@ public class EldervalePauseScreen extends Screen {
 		railW = 8 * 24 + 7 * 4 + 6;
 		railH = 30;
 		for (RpgMenuScreen.Tab t : RpgMenuScreen.Tab.values()) {
-			SectionButton sb = new SectionButton(sx + t.ordinal() * 28, sy, Component.literal(t.label), t.ordinal(), b -> this.minecraft.setScreen(new RpgMenuScreen(this, t)));
+			SectionButton sb = new SectionButton(sx + t.ordinal() * 28, sy, Component.literal(t.label), t.ordinal(), b -> RpgMenuScreen.open(this, t));
 			this.addRenderableWidget(sb);
 			fadeWidgets.add(sb);
 		}
@@ -164,7 +164,7 @@ public class EldervalePauseScreen extends Screen {
 
 	@Override
 	public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-		float open = Mth.clamp((System.nanoTime() - openedAt) / 1.0E9F / 0.18F, 0.0F, 1.0F);
+		float open = net.mcreator.eldervale.client.ui.settings.RpgPreferences.animations() ? Mth.clamp((System.nanoTime() - openedAt) / 1.0E9F / 0.18F, 0.0F, 1.0F) : 1.0F;
 		open = 1.0F - (1.0F - open) * (1.0F - open) * (1.0F - open);
 		for (AbstractWidget w : fadeWidgets)
 			w.setAlpha(open);
@@ -200,3 +200,4 @@ public class EldervalePauseScreen extends Screen {
 		super.render(g, mouseX, mouseY, partialTick);
 	}
 }
+

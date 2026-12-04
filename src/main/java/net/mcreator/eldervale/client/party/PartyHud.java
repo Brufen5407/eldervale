@@ -1,5 +1,7 @@
 package net.mcreator.eldervale.client.party;
 
+import net.mcreator.eldervale.client.ui.settings.RpgPreferences;
+
 import java.util.HashMap;
 import java.util.Map;
 import java.util.UUID;
@@ -54,7 +56,7 @@ public class PartyHud {
 			SHOWN.clear();
 			return;
 		}
-		if (partyScreen)
+		if (partyScreen || !RpgPreferences.partyHud())
 			return; // the window already lists everybody
 
 		long now = System.nanoTime();
@@ -63,12 +65,18 @@ public class PartyHud {
 
 		UUID me = mc.player.getUUID();
 		int row = 0;
+		float hs = Math.min(RpgPreferences.hudScale(), Math.max(0.55F,(g.guiHeight()-54F-Y)/Math.max(H,(PartyClientState.members.size()-2)*STEP+H)));
+		g.pose().pushPose();
+		g.pose().translate(X,Y,0);
+		g.pose().scale(hs,hs,1);
+		g.pose().translate(-X,-Y,0);
 		for (PartyStatePayload.MemberInfo m : PartyClientState.members) {
 			if (m.id().equals(me))
 				continue;
 			drawRow(g, m, X, Y + row * STEP, dt);
 			row++;
 		}
+		g.pose().popPose();
 	}
 
 	private static float ratio(float value, float max) {
@@ -128,3 +136,4 @@ public class PartyHud {
 		PartyGfx.bar(g, (int) nx, y + 23, barW, 2, s[1], 0xFF4AA3FF, 0xFF1F4F8A);
 	}
 }
+

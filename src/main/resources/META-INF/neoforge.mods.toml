@@ -13,6 +13,10 @@ authors="MCreator"
 # Start of user code block mod configuration
 [[mixins]]
 config="eldervale.loading.mixins.json"
+[[mixins]]
+config="eldervale.motion.mixins.json"
+[[mixins]]
+config="eldervale.backpack.mixins.json"
 # End of user code block mod configuration
 
 [[dependencies.eldervale]]
@@ -51,4 +55,10 @@ side="BOTH"
 
 
 # Start of user code block dependencies configuration
+[[dependencies.eldervale]]
+modId="player_animation_library"
+type="required"
+versionRange="[1.1.6+mc.1.21.1]"
+ordering="AFTER"
+side="CLIENT"
 # End of user code block dependencies configuration

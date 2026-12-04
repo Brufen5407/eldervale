@@ -1,0 +1,10279 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "Iron Shield",
+  "model_identifier": "iron_shield",
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "Oak shield segment 0",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.0,
+        -2.0,
+        7.4
+      ],
+      "to": [
+        9.0,
+        -0.9,
+        8.6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        -1.45,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            471,
+            91,
+            479,
+            96
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            483,
+            91,
+            491,
+            96
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            90,
+            100,
+            95,
+            105
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            99,
+            100,
+            104,
+            105
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            495,
+            91,
+            503,
+            96
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            459,
+            91,
+            467,
+            96
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "18a2723f-e2e7-5a3f-9be3-982326c4894e"
+    },
+    {
+      "name": "Iron rim 0 -1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.88,
+        -2.0,
+        7.25
+      ],
+      "to": [
+        7.45,
+        -0.9,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.165,
+        -1.45,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            192,
+            100,
+            194,
+            105
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            198,
+            100,
+            200,
+            105
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            100,
+            9,
+            105
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            13,
+            100,
+            20,
+            105
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            380,
+            70,
+            382,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            374,
+            70,
+            376,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7ac1a7f6-6b60-5b15-817e-a9b527d658a2"
+    },
+    {
+      "name": "Iron rim 0 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.55,
+        -2.0,
+        7.25
+      ],
+      "to": [
+        9.12,
+        -0.9,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.835,
+        -1.45,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            204,
+            100,
+            206,
+            105
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            210,
+            100,
+            212,
+            105
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            24,
+            100,
+            31,
+            105
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            35,
+            100,
+            42,
+            105
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            392,
+            70,
+            394,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            386,
+            70,
+            388,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "50ba0208-3607-5453-94aa-7c1d0020f5ea"
+    },
+    {
+      "name": "Blue banner segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.52,
+        -2.0,
+        8.605
+      ],
+      "to": [
+        8.48,
+        -0.9,
+        8.665
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        -1.45,
+        8.635
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            144,
+            100,
+            148,
+            105
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            152,
+            100,
+            156,
+            105
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            216,
+            100,
+            218,
+            105
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            222,
+            100,
+            224,
+            105
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            410,
+            136,
+            414,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            402,
+            136,
+            406,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b58ecdd6-0d28-547e-a7c1-8da23b44421e"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.26,
+        -2.0,
+        8.61
+      ],
+      "to": [
+        7.52,
+        -0.9,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.39,
+        -1.45,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            234,
+            100,
+            236,
+            105
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            240,
+            100,
+            242,
+            105
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            228,
+            100,
+            230,
+            105
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            246,
+            100,
+            248,
+            105
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            438,
+            136,
+            440,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            432,
+            136,
+            434,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "420ab5aa-5615-5529-9137-dcdc7e20f7d5"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.48,
+        -2.0,
+        8.61
+      ],
+      "to": [
+        8.74,
+        -0.9,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.61,
+        -1.45,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            258,
+            100,
+            260,
+            105
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            264,
+            100,
+            266,
+            105
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            252,
+            100,
+            254,
+            105
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            270,
+            100,
+            272,
+            105
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            450,
+            136,
+            452,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            444,
+            136,
+            446,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "023868e1-6c21-516a-a680-863c278c16c6"
+    },
+    {
+      "name": "Oak shield segment 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.65,
+        -0.9,
+        7.4
+      ],
+      "to": [
+        10.35,
+        0.8,
+        8.6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        -0.05,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            58,
+            52,
+            65
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            56,
+            58,
+            76,
+            65
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            72,
+            70,
+            77,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            81,
+            70,
+            86,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            373,
+            91,
+            393,
+            96
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            349,
+            91,
+            369,
+            96
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f242e013-c115-5925-b477-6a3e58234a53"
+    },
+    {
+      "name": "Iron rim 1 -1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.53,
+        -0.9,
+        7.25
+      ],
+      "to": [
+        6.45,
+        0.8,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.99,
+        -0.05,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            98,
+            70,
+            102,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            106,
+            70,
+            110,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            458,
+            58,
+            465,
+            65
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            469,
+            58,
+            476,
+            65
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            114,
+            70,
+            118,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            90,
+            70,
+            94,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "24093f08-7800-5818-aa57-815b715a6a5f"
+    },
+    {
+      "name": "Iron rim 1 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.55,
+        -0.9,
+        7.25
+      ],
+      "to": [
+        10.47,
+        0.8,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.01,
+        -0.05,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            130,
+            70,
+            134,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            138,
+            70,
+            142,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            480,
+            58,
+            487,
+            65
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            491,
+            58,
+            498,
+            65
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            146,
+            70,
+            150,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            122,
+            70,
+            126,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "463dcab4-73c5-57bb-a191-9a6c4b3c8398"
+    },
+    {
+      "name": "Blue banner segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.6,
+        -0.9,
+        8.605
+      ],
+      "to": [
+        9.4,
+        0.8,
+        8.665
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        -0.05,
+        8.635
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            58,
+            92,
+            65
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            96,
+            58,
+            108,
+            65
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            398,
+            70,
+            400,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            404,
+            70,
+            406,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            151,
+            124,
+            163,
+            126
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            135,
+            124,
+            147,
+            126
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "580775ce-af9b-52d0-af0e-3fd30c39c941"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.34,
+        -0.9,
+        8.61
+      ],
+      "to": [
+        6.6,
+        0.8,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.47,
+        -0.05,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            416,
+            70,
+            418,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            422,
+            70,
+            424,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            410,
+            70,
+            412,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            428,
+            70,
+            430,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            462,
+            136,
+            464,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            456,
+            136,
+            458,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "3cf5dd68-08d0-5f4d-a59a-28085381b42d"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.4,
+        -0.9,
+        8.61
+      ],
+      "to": [
+        9.66,
+        0.8,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.53,
+        -0.05,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            440,
+            70,
+            442,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            446,
+            70,
+            448,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            434,
+            70,
+            436,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            452,
+            70,
+            454,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            474,
+            136,
+            476,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            468,
+            136,
+            470,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d7113675-deea-5133-ad5c-4e96cb0b3fe3"
+    },
+    {
+      "name": "Oak shield segment 2",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.2,
+        0.8,
+        7.4
+      ],
+      "to": [
+        11.8,
+        2.8,
+        8.6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        1.8,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            284,
+            44,
+            316,
+            52
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            320,
+            44,
+            352,
+            52
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            432,
+            44,
+            437,
+            52
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            441,
+            44,
+            446,
+            52
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            259,
+            91,
+            291,
+            96
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            223,
+            91,
+            255,
+            96
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "ab08426c-2860-5ddf-80cb-cd92183c6aa4"
+    },
+    {
+      "name": "Iron rim 2 -1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.08,
+        0.8,
+        7.25
+      ],
+      "to": [
+        5.0,
+        2.8,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.54,
+        1.8,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            450,
+            44,
+            454,
+            52
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            458,
+            44,
+            462,
+            52
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            388,
+            44,
+            395,
+            52
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            399,
+            44,
+            406,
+            52
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            162,
+            70,
+            166,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            154,
+            70,
+            158,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "5d5734a5-8bd5-555f-9feb-b13e841f3820"
+    },
+    {
+      "name": "Iron rim 2 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        11.0,
+        0.8,
+        7.25
+      ],
+      "to": [
+        11.92,
+        2.8,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.46,
+        1.8,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            466,
+            44,
+            470,
+            52
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            474,
+            44,
+            478,
+            52
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            410,
+            44,
+            417,
+            52
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            421,
+            44,
+            428,
+            52
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            178,
+            70,
+            182,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            170,
+            70,
+            174,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "24f5cf7a-b29b-598b-beff-5402dc1a1630"
+    },
+    {
+      "name": "Blue banner segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.6,
+        0.8,
+        8.605
+      ],
+      "to": [
+        9.4,
+        2.8,
+        8.665
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        1.8,
+        8.635
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            356,
+            44,
+            368,
+            52
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            372,
+            44,
+            384,
+            52
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            482,
+            44,
+            484,
+            52
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            488,
+            44,
+            490,
+            52
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            183,
+            124,
+            195,
+            126
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            167,
+            124,
+            179,
+            126
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "bbff95b1-9863-5e8b-8f24-e1b04640551c"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.34,
+        0.8,
+        8.61
+      ],
+      "to": [
+        6.6,
+        2.8,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.47,
+        1.8,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            500,
+            44,
+            502,
+            52
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            506,
+            44,
+            508,
+            52
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            494,
+            44,
+            496,
+            52
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            58,
+            4,
+            66
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            486,
+            136,
+            488,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            480,
+            136,
+            482,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "843ad486-e02b-5dec-bc6e-aa93139f4850"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.4,
+        0.8,
+        8.61
+      ],
+      "to": [
+        9.66,
+        2.8,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.53,
+        1.8,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            14,
+            58,
+            16,
+            66
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            20,
+            58,
+            22,
+            66
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8,
+            58,
+            10,
+            66
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            26,
+            58,
+            28,
+            66
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            498,
+            136,
+            500,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            492,
+            136,
+            494,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6f036cc6-5144-52a2-bd07-e5597bec5324"
+    },
+    {
+      "name": "Oak shield segment 3",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        2.8,
+        2.8,
+        7.4
+      ],
+      "to": [
+        13.2,
+        5.2,
+        8.6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        4.0,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            444,
+            2,
+            488,
+            12
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            44,
+            46,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            126,
+            44,
+            131,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            135,
+            44,
+            140,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            99,
+            91,
+            143,
+            96
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            51,
+            91,
+            95,
+            96
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "995ea4cc-b77b-5a9c-9faa-2a1d12e6c91e"
+    },
+    {
+      "name": "Iron rim 3 -1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        2.68,
+        2.8,
+        7.25
+      ],
+      "to": [
+        3.6,
+        5.2,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        3.14,
+        4.0,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            144,
+            44,
+            148,
+            54
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            152,
+            44,
+            156,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            82,
+            44,
+            89,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            93,
+            44,
+            100,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            194,
+            70,
+            198,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            186,
+            70,
+            190,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a2c4ae63-5fba-50f9-a26c-3259da1e0fe8"
+    },
+    {
+      "name": "Iron rim 3 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        12.4,
+        2.8,
+        7.25
+      ],
+      "to": [
+        13.32,
+        5.2,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        12.86,
+        4.0,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            160,
+            44,
+            164,
+            54
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            168,
+            44,
+            172,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            104,
+            44,
+            111,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            115,
+            44,
+            122,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            210,
+            70,
+            214,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            202,
+            70,
+            206,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "320b51f6-203b-5379-a63b-0c6064887edf"
+    },
+    {
+      "name": "Blue banner segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.6,
+        2.8,
+        8.605
+      ],
+      "to": [
+        9.4,
+        5.2,
+        8.665
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        4.0,
+        8.635
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            50,
+            44,
+            62,
+            54
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            66,
+            44,
+            78,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            176,
+            44,
+            178,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            182,
+            44,
+            184,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            215,
+            124,
+            227,
+            126
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            199,
+            124,
+            211,
+            126
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e80cbcb9-c43e-5efb-ba3b-0514a1a120c6"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.34,
+        2.8,
+        8.61
+      ],
+      "to": [
+        6.6,
+        5.2,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.47,
+        4.0,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            194,
+            44,
+            196,
+            54
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            200,
+            44,
+            202,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            188,
+            44,
+            190,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            206,
+            44,
+            208,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            142,
+            4,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            504,
+            136,
+            506,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a1e2c87d-d6b7-58e2-aad6-3171614eb089"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.4,
+        2.8,
+        8.61
+      ],
+      "to": [
+        9.66,
+        5.2,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.53,
+        4.0,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            218,
+            44,
+            220,
+            54
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            224,
+            44,
+            226,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            212,
+            44,
+            214,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            230,
+            44,
+            232,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            14,
+            142,
+            16,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            142,
+            10,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "99b942b1-25fc-58c7-83da-815ddb344f44"
+    },
+    {
+      "name": "Oak shield segment 4",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        1.75,
+        5.2,
+        7.4
+      ],
+      "to": [
+        14.25,
+        14.2,
+        8.6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        9.7,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            54,
+            40
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            58,
+            2,
+            110,
+            40
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            190,
+            2,
+            195,
+            40
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            199,
+            2,
+            204,
+            40
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            280,
+            81,
+            332,
+            86
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            224,
+            81,
+            276,
+            86
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a88d9d2b-29a1-5e08-b4ca-21bded4a9965"
+    },
+    {
+      "name": "Iron rim 4 -1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        1.63,
+        5.2,
+        7.25
+      ],
+      "to": [
+        2.55,
+        14.2,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        2.09,
+        9.7,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            208,
+            2,
+            212,
+            40
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            216,
+            2,
+            220,
+            40
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            146,
+            2,
+            153,
+            40
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            157,
+            2,
+            164,
+            40
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            226,
+            70,
+            230,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            218,
+            70,
+            222,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "611fda3e-9466-58ab-9a25-f75d308bcf8d"
+    },
+    {
+      "name": "Iron rim 4 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        13.45,
+        5.2,
+        7.25
+      ],
+      "to": [
+        14.37,
+        14.2,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        13.91,
+        9.7,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            224,
+            2,
+            228,
+            40
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            232,
+            2,
+            236,
+            40
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            168,
+            2,
+            175,
+            40
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            179,
+            2,
+            186,
+            40
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            242,
+            70,
+            246,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            234,
+            70,
+            238,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "2c8a8e66-d65f-5a37-b1b7-4f27a8ff6e6e"
+    },
+    {
+      "name": "Blue banner segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.6,
+        5.2,
+        8.605
+      ],
+      "to": [
+        9.4,
+        14.2,
+        8.665
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        9.7,
+        8.635
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            114,
+            2,
+            126,
+            40
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            130,
+            2,
+            142,
+            40
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            240,
+            2,
+            242,
+            40
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            246,
+            2,
+            248,
+            40
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            247,
+            124,
+            259,
+            126
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            231,
+            124,
+            243,
+            126
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f388945f-ad6c-565e-ac65-d0f94c605c0c"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.34,
+        5.2,
+        8.61
+      ],
+      "to": [
+        6.6,
+        14.2,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.47,
+        9.7,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            258,
+            2,
+            260,
+            40
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            264,
+            2,
+            266,
+            40
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            252,
+            2,
+            254,
+            40
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            270,
+            2,
+            272,
+            40
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            26,
+            142,
+            28,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            20,
+            142,
+            22,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "62306954-40cb-5f76-b248-a491e7e17fea"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.4,
+        5.2,
+        8.61
+      ],
+      "to": [
+        9.66,
+        14.2,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.53,
+        9.7,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            282,
+            2,
+            284,
+            40
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            288,
+            2,
+            290,
+            40
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            276,
+            2,
+            278,
+            40
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            294,
+            2,
+            296,
+            40
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            38,
+            142,
+            40,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            142,
+            34,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8a8c076d-d5ba-5ef5-b012-87d237ef8db5"
+    },
+    {
+      "name": "Oak shield segment 5",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        2.6,
+        14.2,
+        7.4
+      ],
+      "to": [
+        13.4,
+        15.3,
+        8.6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        14.75,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            385,
+            81,
+            430,
+            86
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            434,
+            81,
+            479,
+            86
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            108,
+            100,
+            113,
+            105
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            117,
+            100,
+            122,
+            105
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            91,
+            47,
+            96
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            336,
+            81,
+            381,
+            86
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d360ff81-aaf9-5dde-8089-90bc48ebd8ef"
+    },
+    {
+      "name": "Iron rim 5 -1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        2.48,
+        14.2,
+        7.25
+      ],
+      "to": [
+        3.4,
+        15.3,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        2.94,
+        14.75,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            160,
+            100,
+            164,
+            105
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            168,
+            100,
+            172,
+            105
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            46,
+            100,
+            53,
+            105
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            57,
+            100,
+            64,
+            105
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            258,
+            70,
+            262,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            250,
+            70,
+            254,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "2e9442a8-fca9-5980-90b7-9026ed0a9653"
+    },
+    {
+      "name": "Iron rim 5 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        12.6,
+        14.2,
+        7.25
+      ],
+      "to": [
+        13.52,
+        15.3,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        13.06,
+        14.75,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            176,
+            100,
+            180,
+            105
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            184,
+            100,
+            188,
+            105
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            68,
+            100,
+            75,
+            105
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            79,
+            100,
+            86,
+            105
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            274,
+            70,
+            278,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            266,
+            70,
+            270,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "acff679a-00ba-5253-9471-2af2739b89e8"
+    },
+    {
+      "name": "Blue banner segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.6,
+        14.2,
+        8.605
+      ],
+      "to": [
+        9.4,
+        15.3,
+        8.665
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        14.75,
+        8.635
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            397,
+            91,
+            409,
+            96
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            413,
+            91,
+            425,
+            96
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            276,
+            100,
+            278,
+            105
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            282,
+            100,
+            284,
+            105
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            279,
+            124,
+            291,
+            126
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            263,
+            124,
+            275,
+            126
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "10f0b9e9-16cb-5fc4-9572-29c1d3cc8645"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.34,
+        14.2,
+        8.61
+      ],
+      "to": [
+        6.6,
+        15.3,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.47,
+        14.75,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            294,
+            100,
+            296,
+            105
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            300,
+            100,
+            302,
+            105
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            288,
+            100,
+            290,
+            105
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            306,
+            100,
+            308,
+            105
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            50,
+            142,
+            52,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            44,
+            142,
+            46,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "99e68e9d-7b83-5fc9-8081-433a1652dea9"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.4,
+        14.2,
+        8.61
+      ],
+      "to": [
+        9.66,
+        15.3,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.53,
+        14.75,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            318,
+            100,
+            320,
+            105
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            324,
+            100,
+            326,
+            105
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            312,
+            100,
+            314,
+            105
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            330,
+            100,
+            332,
+            105
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            62,
+            142,
+            64,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            56,
+            142,
+            58,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "1c31990c-8aed-5b56-9e05-6bb8bb47c0ad"
+    },
+    {
+      "name": "Oak shield segment 6",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.95,
+        15.3,
+        7.4
+      ],
+      "to": [
+        12.05,
+        16.35,
+        8.6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        15.825,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            348,
+            100,
+            382,
+            104
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            386,
+            100,
+            420,
+            104
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            122,
+            109,
+            127,
+            113
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            131,
+            109,
+            136,
+            113
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            185,
+            91,
+            219,
+            96
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            147,
+            91,
+            181,
+            96
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a6880fd8-a22e-5ff6-be85-caf7025582ea"
+    },
+    {
+      "name": "Iron rim 6 -1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.83,
+        15.3,
+        7.25
+      ],
+      "to": [
+        4.75,
+        16.35,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.29,
+        15.825,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            158,
+            109,
+            162,
+            113
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            166,
+            109,
+            170,
+            113
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            34,
+            109,
+            41,
+            113
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            45,
+            109,
+            52,
+            113
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            290,
+            70,
+            294,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            282,
+            70,
+            286,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "23f32934-2977-5687-894a-453233cafc36"
+    },
+    {
+      "name": "Iron rim 6 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        11.25,
+        15.3,
+        7.25
+      ],
+      "to": [
+        12.17,
+        16.35,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.71,
+        15.825,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            174,
+            109,
+            178,
+            113
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            182,
+            109,
+            186,
+            113
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            56,
+            109,
+            63,
+            113
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            67,
+            109,
+            74,
+            113
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            306,
+            70,
+            310,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            298,
+            70,
+            302,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "849bfa79-2687-5dad-a1ba-7b7e6d31b3bd"
+    },
+    {
+      "name": "Blue banner segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.6,
+        15.3,
+        8.605
+      ],
+      "to": [
+        9.4,
+        16.35,
+        8.665
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        15.825,
+        8.635
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            478,
+            100,
+            490,
+            104
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            494,
+            100,
+            506,
+            104
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            222,
+            109,
+            224,
+            113
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            228,
+            109,
+            230,
+            113
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            311,
+            124,
+            323,
+            126
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            295,
+            124,
+            307,
+            126
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "165d7155-5a5f-5842-83cc-2224da3d9867"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.34,
+        15.3,
+        8.61
+      ],
+      "to": [
+        6.6,
+        16.35,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.47,
+        15.825,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            240,
+            109,
+            242,
+            113
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            246,
+            109,
+            248,
+            113
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            234,
+            109,
+            236,
+            113
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            252,
+            109,
+            254,
+            113
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            74,
+            142,
+            76,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            68,
+            142,
+            70,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c2f30d39-f3a9-537d-878d-9c62ae4632ef"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.4,
+        15.3,
+        8.61
+      ],
+      "to": [
+        9.66,
+        16.35,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.53,
+        15.825,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            264,
+            109,
+            266,
+            113
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            270,
+            109,
+            272,
+            113
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            258,
+            109,
+            260,
+            113
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            276,
+            109,
+            278,
+            113
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            86,
+            142,
+            88,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            80,
+            142,
+            82,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "cd452f6b-29c8-5075-b14c-d889e6763c9a"
+    },
+    {
+      "name": "Oak shield segment 7",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.3,
+        16.35,
+        7.4
+      ],
+      "to": [
+        10.7,
+        17.3,
+        8.6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        16.825,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            424,
+            100,
+            447,
+            104
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            451,
+            100,
+            474,
+            104
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            140,
+            109,
+            145,
+            113
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            149,
+            109,
+            154,
+            113
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            322,
+            91,
+            345,
+            96
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            295,
+            91,
+            318,
+            96
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "73fa5825-de0a-51f1-ad93-60105cc6de04"
+    },
+    {
+      "name": "Iron rim 7 -1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.18,
+        16.35,
+        7.25
+      ],
+      "to": [
+        6.1,
+        17.3,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.64,
+        16.825,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            190,
+            109,
+            194,
+            113
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            198,
+            109,
+            202,
+            113
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            78,
+            109,
+            85,
+            113
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            89,
+            109,
+            96,
+            113
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            322,
+            70,
+            326,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            314,
+            70,
+            318,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "5fac043d-07a7-5e2f-9ca5-7bb0a9017a9c"
+    },
+    {
+      "name": "Iron rim 7 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.9,
+        16.35,
+        7.25
+      ],
+      "to": [
+        10.82,
+        17.3,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.36,
+        16.825,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            206,
+            109,
+            210,
+            113
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            214,
+            109,
+            218,
+            113
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            100,
+            109,
+            107,
+            113
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            111,
+            109,
+            118,
+            113
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            338,
+            70,
+            342,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            330,
+            70,
+            334,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "ddba6f1b-8961-55c9-8586-6af898d58a6a"
+    },
+    {
+      "name": "Blue banner segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.6,
+        16.35,
+        8.605
+      ],
+      "to": [
+        9.4,
+        17.3,
+        8.665
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        16.825,
+        8.635
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            109,
+            14,
+            113
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            18,
+            109,
+            30,
+            113
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            282,
+            109,
+            284,
+            113
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            288,
+            109,
+            290,
+            113
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            343,
+            124,
+            355,
+            126
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            327,
+            124,
+            339,
+            126
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f8547671-fa0f-5fae-a68f-df95e7a2fcd7"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.34,
+        16.35,
+        8.61
+      ],
+      "to": [
+        6.6,
+        17.3,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.47,
+        16.825,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            300,
+            109,
+            302,
+            113
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            306,
+            109,
+            308,
+            113
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            294,
+            109,
+            296,
+            113
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            312,
+            109,
+            314,
+            113
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            98,
+            142,
+            100,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            92,
+            142,
+            94,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "883012b3-4df0-5f1d-b239-06c5aaa92374"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.4,
+        16.35,
+        8.61
+      ],
+      "to": [
+        9.66,
+        17.3,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.53,
+        16.825,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            324,
+            109,
+            326,
+            113
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            330,
+            109,
+            332,
+            113
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            318,
+            109,
+            320,
+            113
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            336,
+            109,
+            338,
+            113
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            110,
+            142,
+            112,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            104,
+            142,
+            106,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d0ed587a-6c25-5d93-aea3-1423cb5458bd"
+    },
+    {
+      "name": "Oak shield segment 8",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.7,
+        17.3,
+        7.4
+      ],
+      "to": [
+        9.3,
+        18.0,
+        8.6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        17.65,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            470,
+            109,
+            481,
+            112
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            485,
+            109,
+            496,
+            112
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            35,
+            117,
+            40,
+            120
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            44,
+            117,
+            49,
+            120
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            444,
+            91,
+            455,
+            96
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            429,
+            91,
+            440,
+            96
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e09fad11-c91b-51ce-893d-312b1ec7d672"
+    },
+    {
+      "name": "Iron rim 8 -1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.58,
+        17.3,
+        7.25
+      ],
+      "to": [
+        7.285,
+        18.0,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.9325,
+        17.65,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            71,
+            117,
+            74,
+            120
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            78,
+            117,
+            81,
+            120
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            500,
+            109,
+            507,
+            112
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            117,
+            9,
+            120
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            353,
+            70,
+            356,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            346,
+            70,
+            349,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "44e98f6d-f08c-5f17-bf5c-f3ff8351bcb2"
+    },
+    {
+      "name": "Iron rim 8 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.715,
+        17.3,
+        7.25
+      ],
+      "to": [
+        9.42,
+        18.0,
+        8.94
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.0675,
+        17.65,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            85,
+            117,
+            88,
+            120
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            92,
+            117,
+            95,
+            120
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            13,
+            117,
+            20,
+            120
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            24,
+            117,
+            31,
+            120
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            367,
+            70,
+            370,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            360,
+            70,
+            363,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c26b6899-d08f-5f48-b1f6-99ab5fb2adbb"
+    },
+    {
+      "name": "Blue banner segment",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.355,
+        17.3,
+        8.605
+      ],
+      "to": [
+        8.645,
+        18.0,
+        8.665
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        17.65,
+        8.635
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            53,
+            117,
+            58,
+            120
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            62,
+            117,
+            67,
+            120
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            169,
+            117,
+            171,
+            120
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            175,
+            117,
+            177,
+            120
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            267,
+            136,
+            272,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            258,
+            136,
+            263,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "69805d4e-314d-5d1d-912c-ce5a7e629ded"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.095,
+        17.3,
+        8.61
+      ],
+      "to": [
+        7.355,
+        18.0,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.225,
+        17.65,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            187,
+            117,
+            189,
+            120
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            193,
+            117,
+            195,
+            120
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            181,
+            117,
+            183,
+            120
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            199,
+            117,
+            201,
+            120
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            122,
+            142,
+            124,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            116,
+            142,
+            118,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f6b0340e-80f6-51cf-bbdd-ef2e4e1cb125"
+    },
+    {
+      "name": "Gold banner edging",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.645,
+        17.3,
+        8.61
+      ],
+      "to": [
+        8.905,
+        18.0,
+        8.67
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.775,
+        17.65,
+        8.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            211,
+            117,
+            213,
+            120
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            217,
+            117,
+            219,
+            120
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            205,
+            117,
+            207,
+            120
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            223,
+            117,
+            225,
+            120
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            134,
+            142,
+            136,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            128,
+            142,
+            130,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "780549c4-eebe-5cab-be6b-65d86a98b918"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.56,
+        -1.08,
+        7.23
+      ],
+      "to": [
+        7.4,
+        -0.7,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.48,
+        -0.89,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            417,
+            124,
+            425,
+            126
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            429,
+            124,
+            437,
+            126
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            290,
+            130,
+            297,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            301,
+            130,
+            308,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            182,
+            58,
+            190,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            170,
+            58,
+            178,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8179699f-0e4f-5a0c-aa0a-31d961e5017b"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.6,
+        -1.08,
+        7.23
+      ],
+      "to": [
+        10.44,
+        -0.7,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.52,
+        -0.89,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            441,
+            124,
+            449,
+            126
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            453,
+            124,
+            461,
+            126
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            312,
+            130,
+            319,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            323,
+            130,
+            330,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            206,
+            58,
+            214,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            194,
+            58,
+            202,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7e5f314c-e2a5-5774-b214-5aa4bb20ab93"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.11,
+        0.62,
+        7.23
+      ],
+      "to": [
+        6.05,
+        1.0,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.08,
+        0.81,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            465,
+            124,
+            473,
+            126
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            477,
+            124,
+            485,
+            126
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            334,
+            130,
+            341,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            345,
+            130,
+            352,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            230,
+            58,
+            238,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            218,
+            58,
+            226,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "827edc5d-f970-5f8b-9a2b-8cfb1dae9c38"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.95,
+        0.62,
+        7.23
+      ],
+      "to": [
+        11.89,
+        1.0,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.92,
+        0.81,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            489,
+            124,
+            497,
+            126
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            501,
+            124,
+            509,
+            126
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            356,
+            130,
+            363,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            367,
+            130,
+            374,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            254,
+            58,
+            262,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            242,
+            58,
+            250,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7dc7d3f1-40a9-584b-8f08-8d755d93c30d"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        2.71,
+        2.62,
+        7.23
+      ],
+      "to": [
+        4.6,
+        3.0,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        3.655,
+        2.81,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            130,
+            10,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            14,
+            130,
+            22,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            378,
+            130,
+            385,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            389,
+            130,
+            396,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            278,
+            58,
+            286,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            266,
+            58,
+            274,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "bedb24cc-9122-5549-a03a-3bfdbc807632"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        11.4,
+        2.62,
+        7.23
+      ],
+      "to": [
+        13.29,
+        3.0,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        12.345,
+        2.81,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            26,
+            130,
+            34,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            38,
+            130,
+            46,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            400,
+            130,
+            407,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            411,
+            130,
+            418,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            302,
+            58,
+            310,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            290,
+            58,
+            298,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "0a738f99-4b12-5c66-a717-2904b62d0c32"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        1.66,
+        5.02,
+        7.23
+      ],
+      "to": [
+        3.2,
+        5.4,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        2.43,
+        5.21,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            178,
+            136,
+            184,
+            138
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            188,
+            136,
+            194,
+            138
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            422,
+            130,
+            429,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            433,
+            130,
+            440,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            70,
+            8,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            502,
+            58,
+            508,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d8fe105b-69ad-5222-8308-d50fb3eabed0"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        12.8,
+        5.02,
+        7.23
+      ],
+      "to": [
+        14.34,
+        5.4,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        13.57,
+        5.21,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            198,
+            136,
+            204,
+            138
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            208,
+            136,
+            214,
+            138
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            444,
+            130,
+            451,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            455,
+            130,
+            462,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            22,
+            70,
+            28,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            70,
+            18,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "190ed8bb-2522-598e-8e87-3561ceb8ad8c"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        1.66,
+        14.02,
+        7.23
+      ],
+      "to": [
+        3.0,
+        14.4,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        2.33,
+        14.21,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            218,
+            136,
+            224,
+            138
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            228,
+            136,
+            234,
+            138
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            466,
+            130,
+            473,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            477,
+            130,
+            484,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            42,
+            70,
+            48,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            70,
+            38,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "05f152cd-17b2-50b2-b76e-6e587a1bc3b7"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        13.0,
+        14.02,
+        7.23
+      ],
+      "to": [
+        14.34,
+        14.4,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        13.67,
+        14.21,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            238,
+            136,
+            244,
+            138
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            248,
+            136,
+            254,
+            138
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            488,
+            130,
+            495,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            499,
+            130,
+            506,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            62,
+            70,
+            68,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            52,
+            70,
+            58,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a38e3181-e507-51b6-8eb7-edf50ca7df0e"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        2.51,
+        15.12,
+        7.23
+      ],
+      "to": [
+        4.35,
+        15.5,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        3.43,
+        15.31,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            50,
+            130,
+            58,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            62,
+            130,
+            70,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            136,
+            9,
+            138
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            13,
+            136,
+            20,
+            138
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            326,
+            58,
+            334,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            314,
+            58,
+            322,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "742f406f-e30c-5482-bff9-1272138636f1"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        11.65,
+        15.12,
+        7.23
+      ],
+      "to": [
+        13.49,
+        15.5,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        12.57,
+        15.31,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            74,
+            130,
+            82,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            86,
+            130,
+            94,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            24,
+            136,
+            31,
+            138
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            35,
+            136,
+            42,
+            138
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            350,
+            58,
+            358,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            338,
+            58,
+            346,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8c9d8e68-7fdb-562b-aabc-d5e06e69328d"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.86,
+        16.17,
+        7.23
+      ],
+      "to": [
+        5.7,
+        16.55,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.78,
+        16.36,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            98,
+            130,
+            106,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            110,
+            130,
+            118,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            46,
+            136,
+            53,
+            138
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            57,
+            136,
+            64,
+            138
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            374,
+            58,
+            382,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            362,
+            58,
+            370,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8d68c6b6-895f-500c-9707-ad40474dda3a"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.3,
+        16.17,
+        7.23
+      ],
+      "to": [
+        12.14,
+        16.55,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.22,
+        16.36,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            122,
+            130,
+            130,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            134,
+            130,
+            142,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            68,
+            136,
+            75,
+            138
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            79,
+            136,
+            86,
+            138
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            398,
+            58,
+            406,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            386,
+            58,
+            394,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "089cd8bf-2e1a-5247-8efa-21dd02611238"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.21,
+        17.12,
+        7.23
+      ],
+      "to": [
+        7.1,
+        17.5,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.155,
+        17.31,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            146,
+            130,
+            154,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            158,
+            130,
+            166,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            90,
+            136,
+            97,
+            138
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            101,
+            136,
+            108,
+            138
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            422,
+            58,
+            430,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            410,
+            58,
+            418,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f87e6447-4b6d-55d6-8ebd-d8d5d545a41e"
+    },
+    {
+      "name": "Iron rim connecting step",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.9,
+        17.12,
+        7.23
+      ],
+      "to": [
+        10.79,
+        17.5,
+        8.96
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.845,
+        17.31,
+        8.095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            170,
+            130,
+            178,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            182,
+            130,
+            190,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            112,
+            136,
+            119,
+            138
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            123,
+            136,
+            130,
+            138
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            446,
+            58,
+            454,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            434,
+            58,
+            442,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "cca0dd71-79db-5803-a9bc-f2259a05d5da"
+    },
+    {
+      "name": "Iron rim closed cap",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.9,
+        -2.05,
+        7.15
+      ],
+      "to": [
+        9.1,
+        -1.61,
+        8.85
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        -1.83,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            391,
+            124,
+            400,
+            126
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            404,
+            124,
+            413,
+            126
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            134,
+            136,
+            141,
+            138
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            145,
+            136,
+            152,
+            138
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            157,
+            58,
+            166,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            144,
+            58,
+            153,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e19a60a5-320a-5542-96e8-6ada6acf9d86"
+    },
+    {
+      "name": "Iron rim closed cap",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.6,
+        17.61,
+        7.15
+      ],
+      "to": [
+        9.4,
+        18.05,
+        8.85
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        17.83,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            359,
+            124,
+            371,
+            126
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            375,
+            124,
+            387,
+            126
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            156,
+            136,
+            163,
+            138
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            167,
+            136,
+            174,
+            138
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            128,
+            58,
+            140,
+            65
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            112,
+            58,
+            124,
+            65
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8f96ae86-2c12-56a7-9726-be872ac5776b"
+    },
+    {
+      "name": "Oak plank seam",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.325,
+        5.3,
+        8.605
+      ],
+      "to": [
+        3.375,
+        14.12,
+        8.625
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        3.35,
+        9.71,
+        8.615
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            306,
+            2,
+            308,
+            39
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            312,
+            2,
+            314,
+            39
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            300,
+            2,
+            302,
+            39
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            318,
+            2,
+            320,
+            39
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            146,
+            142,
+            148,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            140,
+            142,
+            142,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a2ca3898-ea9f-5458-aa9e-d579cbafe906"
+    },
+    {
+      "name": "Oak plank seam",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.825,
+        5.3,
+        8.605
+      ],
+      "to": [
+        4.875,
+        14.12,
+        8.625
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.85,
+        9.71,
+        8.615
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            330,
+            2,
+            332,
+            39
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            336,
+            2,
+            338,
+            39
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            324,
+            2,
+            326,
+            39
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            342,
+            2,
+            344,
+            39
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            158,
+            142,
+            160,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            152,
+            142,
+            154,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "fb2b0db6-e0f5-5c1a-9c7f-05508416469f"
+    },
+    {
+      "name": "Oak plank seam",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.075,
+        5.3,
+        8.605
+      ],
+      "to": [
+        6.125,
+        14.12,
+        8.625
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.1,
+        9.71,
+        8.615
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            354,
+            2,
+            356,
+            39
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            360,
+            2,
+            362,
+            39
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            348,
+            2,
+            350,
+            39
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            366,
+            2,
+            368,
+            39
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            170,
+            142,
+            172,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            164,
+            142,
+            166,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c84696f0-574d-58a1-ac7a-0b36e3b44609"
+    },
+    {
+      "name": "Oak plank seam",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.875,
+        5.3,
+        8.605
+      ],
+      "to": [
+        9.925,
+        14.12,
+        8.625
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.9,
+        9.71,
+        8.615
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            378,
+            2,
+            380,
+            39
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            384,
+            2,
+            386,
+            39
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            372,
+            2,
+            374,
+            39
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            390,
+            2,
+            392,
+            39
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            182,
+            142,
+            184,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            176,
+            142,
+            178,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6fce21f2-8cad-5f9f-be39-1f6cce0e306b"
+    },
+    {
+      "name": "Oak plank seam",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        11.125,
+        5.3,
+        8.605
+      ],
+      "to": [
+        11.175,
+        14.12,
+        8.625
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.15,
+        9.71,
+        8.615
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            402,
+            2,
+            404,
+            39
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            408,
+            2,
+            410,
+            39
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            396,
+            2,
+            398,
+            39
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            414,
+            2,
+            416,
+            39
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            194,
+            142,
+            196,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            188,
+            142,
+            190,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "2b069056-9ce8-5cab-9877-e9d83ab5d53d"
+    },
+    {
+      "name": "Oak plank seam",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        12.625,
+        5.3,
+        8.605
+      ],
+      "to": [
+        12.675,
+        14.12,
+        8.625
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        12.65,
+        9.71,
+        8.615
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            426,
+            2,
+            428,
+            39
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            432,
+            2,
+            434,
+            39
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            420,
+            2,
+            422,
+            39
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            438,
+            2,
+            440,
+            39
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            206,
+            142,
+            208,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            200,
+            142,
+            202,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7754b0bd-a3c5-50c0-bbaa-58be8feba39c"
+    },
+    {
+      "name": "Reinforced rim plate",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.38,
+        16.595,
+        8.585
+      ],
+      "to": [
+        8.62,
+        18.045,
+        9.075
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        17.32,
+        8.83
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            458,
+            70,
+            463,
+            76
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            467,
+            70,
+            472,
+            76
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            56,
+            81,
+            58,
+            87
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            62,
+            81,
+            64,
+            87
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            285,
+            136,
+            290,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            276,
+            136,
+            281,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d978899c-78e3-5112-bfe9-45871005c863"
+    },
+    {
+      "name": "Rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.735,
+        17.055,
+        9.01
+      ],
+      "to": [
+        8.265,
+        17.585,
+        9.25
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        17.32,
+        9.13
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            224,
+            142,
+            226,
+            144
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            230,
+            142,
+            232,
+            144
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            218,
+            142,
+            220,
+            144
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            242,
+            142,
+            244,
+            144
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            236,
+            142,
+            238,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            212,
+            142,
+            214,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "5be4259c-99a7-5395-90dc-85d305bf311c"
+    },
+    {
+      "name": "Reinforced rim plate",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.38,
+        -1.925,
+        8.585
+      ],
+      "to": [
+        8.62,
+        -0.475,
+        9.075
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        -1.2,
+        8.83
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            476,
+            70,
+            481,
+            76
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            485,
+            70,
+            490,
+            76
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            68,
+            81,
+            70,
+            87
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            74,
+            81,
+            76,
+            87
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            303,
+            136,
+            308,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            294,
+            136,
+            299,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "303f4c2b-939f-521c-964e-8f243268c9eb"
+    },
+    {
+      "name": "Rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.735,
+        -1.465,
+        9.01
+      ],
+      "to": [
+        8.265,
+        -0.935,
+        9.25
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        -1.2,
+        9.13
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            260,
+            142,
+            262,
+            144
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            266,
+            142,
+            268,
+            144
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            254,
+            142,
+            256,
+            144
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            278,
+            142,
+            280,
+            144
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            272,
+            142,
+            274,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            248,
+            142,
+            250,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "9244e1f1-52b0-5af1-a994-cb220ce2d134"
+    },
+    {
+      "name": "Reinforced rim plate",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        1.63,
+        9.275,
+        8.585
+      ],
+      "to": [
+        2.87,
+        10.725,
+        9.075
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        2.25,
+        10.0,
+        8.83
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            494,
+            70,
+            499,
+            76
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            503,
+            70,
+            508,
+            76
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            81,
+            82,
+            87
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            86,
+            81,
+            88,
+            87
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            321,
+            136,
+            326,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            312,
+            136,
+            317,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "daf3a48e-198d-50b8-b3ae-4a1ce2c97afb"
+    },
+    {
+      "name": "Rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        1.985,
+        9.735,
+        9.01
+      ],
+      "to": [
+        2.515,
+        10.265,
+        9.25
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        2.25,
+        10.0,
+        9.13
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            296,
+            142,
+            298,
+            144
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            302,
+            142,
+            304,
+            144
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            290,
+            142,
+            292,
+            144
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            314,
+            142,
+            316,
+            144
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            308,
+            142,
+            310,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            284,
+            142,
+            286,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8f6c6e47-225e-51ea-8e7e-ce24764fe11d"
+    },
+    {
+      "name": "Reinforced rim plate",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        13.13,
+        9.275,
+        8.585
+      ],
+      "to": [
+        14.37,
+        10.725,
+        9.075
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        13.75,
+        10.0,
+        8.83
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            81,
+            7,
+            87
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            11,
+            81,
+            16,
+            87
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            92,
+            81,
+            94,
+            87
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            98,
+            81,
+            100,
+            87
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            339,
+            136,
+            344,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            330,
+            136,
+            335,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8b673e30-ed6d-53c2-ad26-48290bbc88b3"
+    },
+    {
+      "name": "Rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        13.485,
+        9.735,
+        9.01
+      ],
+      "to": [
+        14.015,
+        10.265,
+        9.25
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        13.75,
+        10.0,
+        9.13
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            332,
+            142,
+            334,
+            144
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            338,
+            142,
+            340,
+            144
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            326,
+            142,
+            328,
+            144
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            350,
+            142,
+            352,
+            144
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            344,
+            142,
+            346,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            320,
+            142,
+            322,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "ef31441f-77a4-53be-93c2-b6ec0baeb3cd"
+    },
+    {
+      "name": "Reinforced rim plate",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.08,
+        2.875,
+        8.585
+      ],
+      "to": [
+        4.32,
+        4.325,
+        9.075
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        3.7,
+        3.6,
+        8.83
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            20,
+            81,
+            25,
+            87
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            29,
+            81,
+            34,
+            87
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            104,
+            81,
+            106,
+            87
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            110,
+            81,
+            112,
+            87
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            357,
+            136,
+            362,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            348,
+            136,
+            353,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "2212c92f-3a6b-5388-9e0e-0110b07dc3b9"
+    },
+    {
+      "name": "Rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.435,
+        3.335,
+        9.01
+      ],
+      "to": [
+        3.965,
+        3.865,
+        9.25
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        3.7,
+        3.6,
+        9.13
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            368,
+            142,
+            370,
+            144
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            374,
+            142,
+            376,
+            144
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            362,
+            142,
+            364,
+            144
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            386,
+            142,
+            388,
+            144
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            380,
+            142,
+            382,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            356,
+            142,
+            358,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7084c7ea-fa75-51fd-83fe-948b80605ede"
+    },
+    {
+      "name": "Reinforced rim plate",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        11.68,
+        2.875,
+        8.585
+      ],
+      "to": [
+        12.92,
+        4.325,
+        9.075
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        12.3,
+        3.6,
+        8.83
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            38,
+            81,
+            43,
+            87
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            47,
+            81,
+            52,
+            87
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            116,
+            81,
+            118,
+            87
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            122,
+            81,
+            124,
+            87
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            375,
+            136,
+            380,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            366,
+            136,
+            371,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6de7cf51-0c30-5919-b4c9-dcd08e5204ae"
+    },
+    {
+      "name": "Rivet",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        12.035,
+        3.335,
+        9.01
+      ],
+      "to": [
+        12.565,
+        3.865,
+        9.25
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        12.3,
+        3.6,
+        9.13
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            404,
+            142,
+            406,
+            144
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            410,
+            142,
+            412,
+            144
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            398,
+            142,
+            400,
+            144
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            422,
+            142,
+            424,
+            144
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            416,
+            142,
+            418,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            392,
+            142,
+            394,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "1392adae-a582-5a2c-a365-a586165189d8"
+    },
+    {
+      "name": "Solar emblem center",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.44,
+        8.19,
+        8.7
+      ],
+      "to": [
+        8.56,
+        9.31,
+        9.12
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        8.75,
+        8.91
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            126,
+            100,
+            131,
+            105
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            135,
+            100,
+            140,
+            105
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            336,
+            100,
+            338,
+            105
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            342,
+            100,
+            344,
+            105
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            393,
+            136,
+            398,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            384,
+            136,
+            389,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "666188a8-bc02-5557-9c53-fa793e01bcab"
+    },
+    {
+      "name": "Solar boss",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.68,
+        8.43,
+        9.075
+      ],
+      "to": [
+        8.32,
+        9.07,
+        9.325
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        8.75,
+        9.2
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            99,
+            117,
+            102,
+            120
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            106,
+            117,
+            109,
+            120
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            229,
+            117,
+            231,
+            120
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            235,
+            117,
+            237,
+            120
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            425,
+            136,
+            428,
+            138
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            418,
+            136,
+            421,
+            138
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e4dd2828-d981-5be6-a13a-4e3a61cc5b03"
+    },
+    {
+      "name": "Solar cardinal ray",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.79,
+        9.3,
+        8.65
+      ],
+      "to": [
+        8.21,
+        11.6,
+        8.91
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        10.45,
+        8.78
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            242,
+            44,
+            244,
+            54
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            248,
+            44,
+            250,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            236,
+            44,
+            238,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            254,
+            44,
+            256,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            434,
+            142,
+            436,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            428,
+            142,
+            430,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8bb6e8f5-362c-505e-af05-4d9b16b598fe"
+    },
+    {
+      "name": "Solar tip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.89,
+        11.6,
+        8.67
+      ],
+      "to": [
+        8.11,
+        11.9,
+        8.89
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        11.75,
+        8.78
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            452,
+            142,
+            454,
+            144
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            458,
+            142,
+            460,
+            144
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            446,
+            142,
+            448,
+            144
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            470,
+            142,
+            472,
+            144
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            464,
+            142,
+            466,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            440,
+            142,
+            442,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "56b05e35-9992-5ff3-ae13-f7d2aaf3db54"
+    },
+    {
+      "name": "Solar cardinal ray",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.79,
+        5.9,
+        8.65
+      ],
+      "to": [
+        8.21,
+        8.2,
+        8.91
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        7.05,
+        8.78
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            266,
+            44,
+            268,
+            54
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            272,
+            44,
+            274,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            260,
+            44,
+            262,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            278,
+            44,
+            280,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            482,
+            142,
+            484,
+            144
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            476,
+            142,
+            478,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "5b09ec87-b4f4-5a64-9fd5-c4a6f7f8b7ff"
+    },
+    {
+      "name": "Solar tip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.89,
+        5.6,
+        8.67
+      ],
+      "to": [
+        8.11,
+        5.9,
+        8.89
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        5.75,
+        8.78
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            500,
+            142,
+            502,
+            144
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            506,
+            142,
+            508,
+            144
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            494,
+            142,
+            496,
+            144
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8,
+            148,
+            10,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            148,
+            4,
+            150
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            488,
+            142,
+            490,
+            144
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8b036e1b-547f-5f08-b692-7c8d1f3b2050"
+    },
+    {
+      "name": "Solar cardinal ray",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.55,
+        8.54,
+        8.65
+      ],
+      "to": [
+        10.55,
+        8.96,
+        8.91
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.55,
+        8.75,
+        8.78
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            206,
+            130,
+            214,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            218,
+            130,
+            226,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            14,
+            148,
+            16,
+            150
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            20,
+            148,
+            22,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            230,
+            130,
+            238,
+            132
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            194,
+            130,
+            202,
+            132
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "70dea951-bf46-51ed-b013-96b71a451699"
+    },
+    {
+      "name": "Solar tip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.55,
+        8.635,
+        8.67
+      ],
+      "to": [
+        10.89,
+        8.865,
+        8.89
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.72,
+        8.75,
+        8.78
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            38,
+            148,
+            40,
+            150
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            44,
+            148,
+            46,
+            150
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            32,
+            148,
+            34,
+            150
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            56,
+            148,
+            58,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            50,
+            148,
+            52,
+            150
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            26,
+            148,
+            28,
+            150
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "902c4e20-b313-5f7a-8fe3-b1cba36ad12d"
+    },
+    {
+      "name": "Solar cardinal ray",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.45,
+        8.54,
+        8.65
+      ],
+      "to": [
+        7.45,
+        8.96,
+        8.91
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.45,
+        8.75,
+        8.78
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            254,
+            130,
+            262,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            266,
+            130,
+            274,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            62,
+            148,
+            64,
+            150
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            68,
+            148,
+            70,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            278,
+            130,
+            286,
+            132
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            242,
+            130,
+            250,
+            132
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "51f90e45-6d9a-550a-8dd3-7429d47d082c"
+    },
+    {
+      "name": "Solar tip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.11,
+        8.635,
+        8.67
+      ],
+      "to": [
+        5.45,
+        8.865,
+        8.89
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.28,
+        8.75,
+        8.78
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            86,
+            148,
+            88,
+            150
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            92,
+            148,
+            94,
+            150
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            148,
+            82,
+            150
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            104,
+            148,
+            106,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            98,
+            148,
+            100,
+            150
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            74,
+            148,
+            76,
+            150
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "517047cd-b440-5f0b-9114-7c594e36b16c"
+    },
+    {
+      "name": "Solar diagonal ray",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.79,
+        9.015,
+        8.67
+      ],
+      "to": [
+        9.09,
+        10.365,
+        8.87
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.94,
+        9.69,
+        8.77
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            134,
+            81,
+            136,
+            87
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            140,
+            81,
+            142,
+            87
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            128,
+            81,
+            130,
+            87
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            146,
+            81,
+            148,
+            87
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            116,
+            148,
+            118,
+            150
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            110,
+            148,
+            112,
+            150
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "66bd49b5-6a38-58c6-a7e8-a54f536aa26e"
+    },
+    {
+      "name": "Solar diagonal ray",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.91,
+        9.015,
+        8.67
+      ],
+      "to": [
+        7.21,
+        10.365,
+        8.87
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.06,
+        9.69,
+        8.77
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            158,
+            81,
+            160,
+            87
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            164,
+            81,
+            166,
+            87
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            152,
+            81,
+            154,
+            87
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            170,
+            81,
+            172,
+            87
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            128,
+            148,
+            130,
+            150
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            122,
+            148,
+            124,
+            150
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7ddd9a14-d34d-5067-9e8f-0a08d52fb5b5"
+    },
+    {
+      "name": "Solar diagonal ray",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.79,
+        7.135,
+        8.67
+      ],
+      "to": [
+        9.09,
+        8.485,
+        8.87
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.94,
+        7.81,
+        8.77
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            182,
+            81,
+            184,
+            87
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            188,
+            81,
+            190,
+            87
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            176,
+            81,
+            178,
+            87
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            194,
+            81,
+            196,
+            87
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            140,
+            148,
+            142,
+            150
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            134,
+            148,
+            136,
+            150
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8e2005e6-efb5-5fac-a91a-b214d5d36063"
+    },
+    {
+      "name": "Solar diagonal ray",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.91,
+        7.135,
+        8.67
+      ],
+      "to": [
+        7.21,
+        8.485,
+        8.87
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.06,
+        7.81,
+        8.77
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            206,
+            81,
+            208,
+            87
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            212,
+            81,
+            214,
+            87
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            200,
+            81,
+            202,
+            87
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            218,
+            81,
+            220,
+            87
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            152,
+            148,
+            154,
+            150
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            146,
+            148,
+            148,
+            150
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "9a3cb2cb-201e-5a7d-8a6f-ef9d9b99d565"
+    },
+    {
+      "name": "Rear oak brace",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.65,
+        5.09,
+        6.93
+      ],
+      "to": [
+        11.35,
+        5.71,
+        7.41
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        5.4,
+        7.17
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            342,
+            109,
+            370,
+            112
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            374,
+            109,
+            402,
+            112
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            241,
+            117,
+            243,
+            120
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            247,
+            117,
+            249,
+            120
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            393,
+            117,
+            421,
+            119
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            361,
+            117,
+            389,
+            119
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b60e76af-4328-5144-9ad2-0d9603d8c18b"
+    },
+    {
+      "name": "Rear strap bolt",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.67,
+        5.155,
+        6.815
+      ],
+      "to": [
+        6.13,
+        5.645,
+        7.025
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.9,
+        5.4,
+        6.92
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            170,
+            148,
+            172,
+            150
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            176,
+            148,
+            178,
+            150
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            164,
+            148,
+            166,
+            150
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            188,
+            148,
+            190,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            182,
+            148,
+            184,
+            150
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            158,
+            148,
+            160,
+            150
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b9e635bc-c6bb-521e-ac22-ab7fa73e196d"
+    },
+    {
+      "name": "Rear strap bolt",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.87,
+        5.155,
+        6.815
+      ],
+      "to": [
+        10.33,
+        5.645,
+        7.025
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.1,
+        5.4,
+        6.92
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            206,
+            148,
+            208,
+            150
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            212,
+            148,
+            214,
+            150
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            200,
+            148,
+            202,
+            150
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            224,
+            148,
+            226,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            218,
+            148,
+            220,
+            150
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            194,
+            148,
+            196,
+            150
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a28c9350-2c73-578b-9043-1ea2d224a5c9"
+    },
+    {
+      "name": "Rear grip anchor",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.135,
+        5.05,
+        6.35
+      ],
+      "to": [
+        6.665,
+        5.75,
+        7.05
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.4,
+        5.4,
+        6.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            259,
+            117,
+            261,
+            120
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            265,
+            117,
+            267,
+            120
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            113,
+            117,
+            116,
+            120
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            120,
+            117,
+            123,
+            120
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            271,
+            117,
+            273,
+            120
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            253,
+            117,
+            255,
+            120
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "fbc1514a-4419-54c4-abae-aa14f6d0a6b0"
+    },
+    {
+      "name": "Rear grip anchor",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.335,
+        5.05,
+        6.35
+      ],
+      "to": [
+        9.865,
+        5.75,
+        7.05
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.6,
+        5.4,
+        6.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            283,
+            117,
+            285,
+            120
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            289,
+            117,
+            291,
+            120
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            127,
+            117,
+            130,
+            120
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            134,
+            117,
+            137,
+            120
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            295,
+            117,
+            297,
+            120
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            277,
+            117,
+            279,
+            120
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7d2412ca-0c36-5a6b-8787-1978806e01bf"
+    },
+    {
+      "name": "Rear leather grip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.225,
+        5.125,
+        6.11
+      ],
+      "to": [
+        9.775,
+        5.675,
+        6.55
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        5.4,
+        6.33
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            124,
+            17,
+            126
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            21,
+            124,
+            36,
+            126
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            230,
+            148,
+            232,
+            150
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            236,
+            148,
+            238,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            40,
+            124,
+            55,
+            126
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            489,
+            117,
+            504,
+            119
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "97e62fdd-508a-5771-b922-0c5a42bf9f64"
+    },
+    {
+      "name": "Rear oak brace",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.65,
+        10.69,
+        6.93
+      ],
+      "to": [
+        11.35,
+        11.31,
+        7.41
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        11.0,
+        7.17
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            406,
+            109,
+            434,
+            112
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            438,
+            109,
+            466,
+            112
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            301,
+            117,
+            303,
+            120
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            307,
+            117,
+            309,
+            120
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            457,
+            117,
+            485,
+            119
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            425,
+            117,
+            453,
+            119
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7d4d79bb-0a4c-5b9c-8f79-2bf0b2d48947"
+    },
+    {
+      "name": "Rear strap bolt",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        5.67,
+        10.755,
+        6.815
+      ],
+      "to": [
+        6.13,
+        11.245,
+        7.025
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.9,
+        11.0,
+        6.92
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            254,
+            148,
+            256,
+            150
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            260,
+            148,
+            262,
+            150
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            248,
+            148,
+            250,
+            150
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            272,
+            148,
+            274,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            266,
+            148,
+            268,
+            150
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            242,
+            148,
+            244,
+            150
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "baacae0c-1a9d-541c-a0b0-c488d40934d5"
+    },
+    {
+      "name": "Rear strap bolt",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.87,
+        10.755,
+        6.815
+      ],
+      "to": [
+        10.33,
+        11.245,
+        7.025
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        10.1,
+        11.0,
+        6.92
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            290,
+            148,
+            292,
+            150
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            296,
+            148,
+            298,
+            150
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            284,
+            148,
+            286,
+            150
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            308,
+            148,
+            310,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            302,
+            148,
+            304,
+            150
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            278,
+            148,
+            280,
+            150
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a19bf12e-7be0-5787-bf2e-768b41d3a4f9"
+    },
+    {
+      "name": "Rear grip anchor",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.135,
+        10.65,
+        6.35
+      ],
+      "to": [
+        6.665,
+        11.35,
+        7.05
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.4,
+        11.0,
+        6.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            319,
+            117,
+            321,
+            120
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            325,
+            117,
+            327,
+            120
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            141,
+            117,
+            144,
+            120
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            148,
+            117,
+            151,
+            120
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            331,
+            117,
+            333,
+            120
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            313,
+            117,
+            315,
+            120
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "1a62669b-fc31-5ee8-acd4-aaf1b13c7fca"
+    },
+    {
+      "name": "Rear grip anchor",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.335,
+        10.65,
+        6.35
+      ],
+      "to": [
+        9.865,
+        11.35,
+        7.05
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.6,
+        11.0,
+        6.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            343,
+            117,
+            345,
+            120
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            349,
+            117,
+            351,
+            120
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            155,
+            117,
+            158,
+            120
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            162,
+            117,
+            165,
+            120
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            355,
+            117,
+            357,
+            120
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            337,
+            117,
+            339,
+            120
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "569c400c-5bc4-5cc8-bd1e-4306e1f8f503"
+    },
+    {
+      "name": "Rear leather grip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.225,
+        10.725,
+        6.11
+      ],
+      "to": [
+        9.775,
+        11.275,
+        6.55
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        11.0,
+        6.33
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            78,
+            124,
+            93,
+            126
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            97,
+            124,
+            112,
+            126
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            314,
+            148,
+            316,
+            150
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            320,
+            148,
+            322,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            116,
+            124,
+            131,
+            126
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            59,
+            124,
+            74,
+            126
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "fcab7817-35ff-5e15-b674-d2b3b6465780"
+    }
+  ],
+  "outliner": [
+    "18a2723f-e2e7-5a3f-9be3-982326c4894e",
+    "7ac1a7f6-6b60-5b15-817e-a9b527d658a2",
+    "50ba0208-3607-5453-94aa-7c1d0020f5ea",
+    "b58ecdd6-0d28-547e-a7c1-8da23b44421e",
+    "420ab5aa-5615-5529-9137-dcdc7e20f7d5",
+    "023868e1-6c21-516a-a680-863c278c16c6",
+    "f242e013-c115-5925-b477-6a3e58234a53",
+    "24093f08-7800-5818-aa57-815b715a6a5f",
+    "463dcab4-73c5-57bb-a191-9a6c4b3c8398",
+    "580775ce-af9b-52d0-af0e-3fd30c39c941",
+    "3cf5dd68-08d0-5f4d-a59a-28085381b42d",
+    "d7113675-deea-5133-ad5c-4e96cb0b3fe3",
+    "ab08426c-2860-5ddf-80cb-cd92183c6aa4",
+    "5d5734a5-8bd5-555f-9feb-b13e841f3820",
+    "24f5cf7a-b29b-598b-beff-5402dc1a1630",
+    "bbff95b1-9863-5e8b-8f24-e1b04640551c",
+    "843ad486-e02b-5dec-bc6e-aa93139f4850",
+    "6f036cc6-5144-52a2-bd07-e5597bec5324",
+    "995ea4cc-b77b-5a9c-9faa-2a1d12e6c91e",
+    "a2c4ae63-5fba-50f9-a26c-3259da1e0fe8",
+    "320b51f6-203b-5379-a63b-0c6064887edf",
+    "e80cbcb9-c43e-5efb-ba3b-0514a1a120c6",
+    "a1e2c87d-d6b7-58e2-aad6-3171614eb089",
+    "99b942b1-25fc-58c7-83da-815ddb344f44",
+    "a88d9d2b-29a1-5e08-b4ca-21bded4a9965",
+    "611fda3e-9466-58ab-9a25-f75d308bcf8d",
+    "2c8a8e66-d65f-5a37-b1b7-4f27a8ff6e6e",
+    "f388945f-ad6c-565e-ac65-d0f94c605c0c",
+    "62306954-40cb-5f76-b248-a491e7e17fea",
+    "8a8c076d-d5ba-5ef5-b012-87d237ef8db5",
+    "d360ff81-aaf9-5dde-8089-90bc48ebd8ef",
+    "2e9442a8-fca9-5980-90b7-9026ed0a9653",
+    "acff679a-00ba-5253-9471-2af2739b89e8",
+    "10f0b9e9-16cb-5fc4-9572-29c1d3cc8645",
+    "99e68e9d-7b83-5fc9-8081-433a1652dea9",
+    "1c31990c-8aed-5b56-9e05-6bb8bb47c0ad",
+    "a6880fd8-a22e-5ff6-be85-caf7025582ea",
+    "23f32934-2977-5687-894a-453233cafc36",
+    "849bfa79-2687-5dad-a1ba-7b7e6d31b3bd",
+    "165d7155-5a5f-5842-83cc-2224da3d9867",
+    "c2f30d39-f3a9-537d-878d-9c62ae4632ef",
+    "cd452f6b-29c8-5075-b14c-d889e6763c9a",
+    "73fa5825-de0a-51f1-ad93-60105cc6de04",
+    "5fac043d-07a7-5e2f-9ca5-7bb0a9017a9c",
+    "ddba6f1b-8961-55c9-8586-6af898d58a6a",
+    "f8547671-fa0f-5fae-a68f-df95e7a2fcd7",
+    "883012b3-4df0-5f1d-b239-06c5aaa92374",
+    "d0ed587a-6c25-5d93-aea3-1423cb5458bd",
+    "e09fad11-c91b-51ce-893d-312b1ec7d672",
+    "44e98f6d-f08c-5f17-bf5c-f3ff8351bcb2",
+    "c26b6899-d08f-5f48-b1f6-99ab5fb2adbb",
+    "69805d4e-314d-5d1d-912c-ce5a7e629ded",
+    "f6b0340e-80f6-51cf-bbdd-ef2e4e1cb125",
+    "780549c4-eebe-5cab-be6b-65d86a98b918",
+    "8179699f-0e4f-5a0c-aa0a-31d961e5017b",
+    "7e5f314c-e2a5-5774-b214-5aa4bb20ab93",
+    "827edc5d-f970-5f8b-9a2b-8cfb1dae9c38",
+    "7dc7d3f1-40a9-584b-8f08-8d755d93c30d",
+    "bedb24cc-9122-5549-a03a-3bfdbc807632",
+    "0a738f99-4b12-5c66-a717-2904b62d0c32",
+    "d8fe105b-69ad-5222-8308-d50fb3eabed0",
+    "190ed8bb-2522-598e-8e87-3561ceb8ad8c",
+    "05f152cd-17b2-50b2-b76e-6e587a1bc3b7",
+    "a38e3181-e507-51b6-8eb7-edf50ca7df0e",
+    "742f406f-e30c-5482-bff9-1272138636f1",
+    "8c9d8e68-7fdb-562b-aabc-d5e06e69328d",
+    "8d68c6b6-895f-500c-9707-ad40474dda3a",
+    "089cd8bf-2e1a-5247-8efa-21dd02611238",
+    "f87e6447-4b6d-55d6-8ebd-d8d5d545a41e",
+    "cca0dd71-79db-5803-a9bc-f2259a05d5da",
+    "e19a60a5-320a-5542-96e8-6ada6acf9d86",
+    "8f96ae86-2c12-56a7-9726-be872ac5776b",
+    "a2ca3898-ea9f-5458-aa9e-d579cbafe906",
+    "fb2b0db6-e0f5-5c1a-9c7f-05508416469f",
+    "c84696f0-574d-58a1-ac7a-0b36e3b44609",
+    "6fce21f2-8cad-5f9f-be39-1f6cce0e306b",
+    "2b069056-9ce8-5cab-9877-e9d83ab5d53d",
+    "7754b0bd-a3c5-50c0-bbaa-58be8feba39c",
+    "d978899c-78e3-5112-bfe9-45871005c863",
+    "5be4259c-99a7-5395-90dc-85d305bf311c",
+    "303f4c2b-939f-521c-964e-8f243268c9eb",
+    "9244e1f1-52b0-5af1-a994-cb220ce2d134",
+    "daf3a48e-198d-50b8-b3ae-4a1ce2c97afb",
+    "8f6c6e47-225e-51ea-8e7e-ce24764fe11d",
+    "8b673e30-ed6d-53c2-ad26-48290bbc88b3",
+    "ef31441f-77a4-53be-93c2-b6ec0baeb3cd",
+    "2212c92f-3a6b-5388-9e0e-0110b07dc3b9",
+    "7084c7ea-fa75-51fd-83fe-948b80605ede",
+    "6de7cf51-0c30-5919-b4c9-dcd08e5204ae",
+    "1392adae-a582-5a2c-a365-a586165189d8",
+    "666188a8-bc02-5557-9c53-fa793e01bcab",
+    "e4dd2828-d981-5be6-a13a-4e3a61cc5b03",
+    "8bb6e8f5-362c-505e-af05-4d9b16b598fe",
+    "56b05e35-9992-5ff3-ae13-f7d2aaf3db54",
+    "5b09ec87-b4f4-5a64-9fd5-c4a6f7f8b7ff",
+    "8b036e1b-547f-5f08-b692-7c8d1f3b2050",
+    "70dea951-bf46-51ed-b013-96b71a451699",
+    "902c4e20-b313-5f7a-8fe3-b1cba36ad12d",
+    "51f90e45-6d9a-550a-8dd3-7429d47d082c",
+    "517047cd-b440-5f0b-9114-7c594e36b16c",
+    "66bd49b5-6a38-58c6-a7e8-a54f536aa26e",
+    "7ddd9a14-d34d-5067-9e8f-0a08d52fb5b5",
+    "8e2005e6-efb5-5fac-a91a-b214d5d36063",
+    "9a3cb2cb-201e-5a7d-8a6f-ef9d9b99d565",
+    "b60e76af-4328-5144-9ad2-0d9603d8c18b",
+    "b9e635bc-c6bb-521e-ac22-ab7fa73e196d",
+    "a28c9350-2c73-578b-9043-1ea2d224a5c9",
+    "fbc1514a-4419-54c4-abae-aa14f6d0a6b0",
+    "7d2412ca-0c36-5a6b-8787-1978806e01bf",
+    "97e62fdd-508a-5771-b922-0c5a42bf9f64",
+    "7d4d79bb-0a4c-5b9c-8f79-2bf0b2d48947",
+    "baacae0c-1a9d-541c-a0b0-c488d40934d5",
+    "a19bf12e-7be0-5787-bf2e-768b41d3a4f9",
+    "1a62669b-fc31-5ee8-acd4-aaf1b13c7fca",
+    "569c400c-5bc4-5cc8-bd1e-4306e1f8f503",
+    "fcab7817-35ff-5e15-b674-d2b3b6465780"
+  ],
+  "textures": [
+    {
+      "path": "",
+      "name": "iron_shield.png",
+      "folder": "item",
+      "namespace": "eldervale",
+      "id": "0",
+      "particle": true,
+      "render_mode": "normal",
+      "render_sides": "auto",
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "1089d78f-743c-5d29-bdd2-5e0c95c709b9",
+      "source": "data:image/png;base64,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ABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGEUAAACjCAAAYBQBAACMIgAAgFEEAAAwigAAAEYRAADAKAIAABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGEUAAACjCAAAYBQBAACMIgAAgFEEAAAwigAAAEYRAADAKAIAABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGEUAAACjCAAAYBQBAACMIgAAgFEEAAAwigAAAEYRAADAKAIAABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGEUAAACjCAAAYBQBAACMIgAAgFEEAAAwigAAAEYRAADAKAIAABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGEUAAACjCAAAYBQBAACMIgAAgFEEAAAwigAAAEYRAADAKAIAABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGEUAAACjCAAAYBQBAACMIgAAgFEEAAAwigAAAEYRAADAKAIAABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGEUAAACjCAAAYBQBAACMIgAAgFEEAAAwigAAAEYRAADAKAIAABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGEUAAACjCAAAYBQBAACMIgAAgFEEAAAwigAAAEYRAADAKAIAABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGEUAAACjCAAAYBQBAACMIgAAgFEEAAAwigAAAEYRAADAKAIAABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGEUAAACjCAAAYBQBAACMIgAAgFEEAAAwigAAAEYRAADAKAIAABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGEUAAACjCAAAYBQBAACMIgAAgFEEAAAwigAAAEYRAADAKAIAABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGEUAAACjCAAAYBQBAACMIgAAgFEEAAAwigAAAEYRAADAKAIAABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGEUAAACjCAAAYBQBAACMIgAAgFEEAAAwigAAAEYRAADAKAIAABhFAAAAowgAAGAUAQAAjCIAAIBRBAAAMIoAAABGEQAAwCgCAAAYRQAAAKMIAABgFAEAAIwiAACAUQQAADCKAAAARhEAAMAoAgAAGPX/AR17kIxztxf9AAAAAElFTkSuQmCC",
+      "mode": "bitmap",
+      "width": 512,
+      "height": 512,
+      "uv_width": 512,
+      "uv_height": 512
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        22.0,
+        -28.0,
+        -10.0
+      ],
+      "translation": [
+        0.0571,
+        -0.0165,
+        0.0
+      ],
+      "scale": [
+        0.7154,
+        0.7154,
+        0.7154
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -1.275,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        1.275,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -1.0837,
+        1.0,
+        0.0
+      ],
+      "scale": [
+        0.6375,
+        0.6375,
+        0.6375
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        1.0837,
+        1.0,
+        0.0
+      ],
+      "scale": [
+        0.6375,
+        0.6375,
+        0.6375
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "scale": [
+        0.5723,
+        0.5723,
+        0.5723
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.6965,
+        0.6965,
+        0.6965
+      ]
+    },
+    "head": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    }
+  }
+}

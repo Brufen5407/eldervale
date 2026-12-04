@@ -1,5 +1,7 @@
 package net.mcreator.eldervale.client.hud;
 
+import net.mcreator.eldervale.client.ui.settings.RpgPreferences;
+
 import java.util.Map;
 import java.util.Locale;
 
@@ -29,8 +31,8 @@ public class SkillHud {
 
 	// ---- Settings (edit here) ----
 	private static final boolean SOUNDS_ENABLED = true;
-	private static final String KEY_1 = "V";
-	private static final String KEY_2 = "B";
+	
+	
 
 	private static final int SLOT = 32;          // slot size
 	private static final int SLOT_X1 = 19;       // x of the first slot
@@ -100,9 +102,15 @@ public class SkillHud {
 		RenderSystem.defaultBlendFunc();
 		RenderSystem.setShaderColor(1, 1, 1, 1);
 
+		float hs = Math.min(RpgPreferences.hudScale(), Math.max(0.65F, (g.guiWidth()/2F-91)/108F));
+		g.pose().pushPose();
+		g.pose().translate(0,g.guiHeight(),0);
+		g.pose().scale(hs,hs,1);
+		g.pose().translate(0,-g.guiHeight(),0);
 		// Paladin skill 1 keeps its real shield state as gate for the timer bar
-		drawSlot(g, S1, SLOT_X1, y, v.SKILL1_CD, v.SKILL1_MAX_CD, icon1, KEY_1, i1, v.MANA, !"paladin".equals(cls) || v.paladin_shields, now);
-		drawSlot(g, S2, SLOT_X2, y, v.SKILL2_CD, v.SKILL2_MAX_CD, icon2, KEY_2, i2, v.MANA, true, now);
+		drawSlot(g, S1, SLOT_X1, y, v.SKILL1_CD, v.SKILL1_MAX_CD, icon1, net.mcreator.eldervale.init.EldervaleModKeyMappings.SKILL_1.getTranslatedKeyMessage().getString(), i1, v.MANA, !"paladin".equals(cls) || v.paladin_shields, now);
+		drawSlot(g, S2, SLOT_X2, y, v.SKILL2_CD, v.SKILL2_MAX_CD, icon2, net.mcreator.eldervale.init.EldervaleModKeyMappings.SKILL_2.getTranslatedKeyMessage().getString(), i2, v.MANA, true, now);
+		g.pose().popPose();
 
 		RenderSystem.setShaderColor(1, 1, 1, 1);
 	}
@@ -164,7 +172,7 @@ public class SkillHud {
 		if (st.flashStart != 0) {
 			double e = (now - st.flashStart) / 1.0E9;
 			if (e < 0.45) {
-				int a = (int) ((1.0 - e / 0.45) * 170);
+				int a = (int) ((1.0 - e / 0.45) * 170 * RpgPreferences.flash());
 				g.fill(x + 3, y + 3, x + 29, y + 29, (a << 24) | 0xFFF0B0);
 			}
 		}
@@ -289,10 +297,11 @@ public class SkillHud {
 	private static void playUi(SoundEvent sound, float pitch, float volume) {
 		if (!SOUNDS_ENABLED)
 			return;
-		Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(sound, pitch, volume));
+		Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(sound, pitch, volume * RpgPreferences.uiVolume()));
 	}
 
 	private static void playUi(Holder<SoundEvent> sound, float pitch, float volume) {
 		playUi(sound.value(), pitch, volume);
 	}
 }
+

@@ -34,7 +34,10 @@ public class Berserkeskill2Procedure {
 			// VFX + audio: sent from the start point, before the dash moves the player (direction = look vector)
 			VfxServer.send(player, VfxIds.BERSERKER_CHARGE, VfxIds.START, 0, (float) KNOCKBACK_RADIUS);
 
-			player.setDeltaMovement(new Vec3(1.7 * player.getLookAngle().x, 1 * player.getLookAngle().y, 1.7 * player.getLookAngle().z));
+			Vec3 look = player.getLookAngle();
+            Vec3 direction = new Vec3(look.x, 0, look.z).normalize();
+            player.setDeltaMovement(direction.scale(1.4D));
+            player.hurtMarked = true;
 
 			final Vec3 center = new Vec3(player.getX(), player.getY(), player.getZ());
 			float damage = (float) (vars.ATTACK * CHARGE_DAMAGE_MULT);

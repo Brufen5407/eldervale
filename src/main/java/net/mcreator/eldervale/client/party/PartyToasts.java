@@ -1,5 +1,7 @@
 package net.mcreator.eldervale.client.party;
 
+import net.mcreator.eldervale.client.ui.settings.RpgPreferences;
+
 import java.util.List;
 
 import net.minecraft.sounds.SoundEvents;
@@ -37,6 +39,7 @@ public final class PartyToasts {
 		int y = 8;
 
 		for (PartyClientState.Toast t : toasts) {
+			if (!RpgPreferences.notifications() && t.kind != PartyNotifyPayload.INVITE && t.kind != PartyNotifyPayload.ERROR) {t.soundPlayed=true;continue;}
 			long age = now - t.created;
 			if (!t.soundPlayed) {
 				t.soundPlayed = true;
@@ -128,3 +131,4 @@ public final class PartyToasts {
 		}
 	}
 }
+

@@ -1,5 +1,7 @@
 package net.mcreator.eldervale.client.vfx;
 
+import net.mcreator.eldervale.client.ui.settings.RpgPreferences;
+
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.client.multiplayer.ClientLevel;
@@ -16,9 +18,10 @@ public final class VfxSfx {
 		if (sound == null)
 			return;
 		float varied = pitch * (0.97F + level.random.nextFloat() * 0.06F);
-		level.playLocalSound(x, y, z, sound, SoundSource.PLAYERS, volume, varied, false);
+		level.playLocalSound(x, y, z, sound, SoundSource.PLAYERS, volume * RpgPreferences.skillVolume(), varied, false);
 	}
 
 	private VfxSfx() {
 	}
 }
+

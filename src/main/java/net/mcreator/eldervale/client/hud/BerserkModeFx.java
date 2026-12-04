@@ -1,5 +1,7 @@
 package net.mcreator.eldervale.client.hud;
 
+import net.mcreator.eldervale.client.ui.settings.RpgPreferences;
+
 import net.neoforged.neoforge.client.event.RenderGuiEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -45,7 +47,7 @@ public class BerserkModeFx {
 		int w = g.guiWidth(), h = g.guiHeight();
 		// heartbeat-like pulse
 		float beat = UiKit.pulse(1.4F);
-		int a = (int) ((0x2C + 0x30 * beat) * alpha);
+		int a = (int) ((0x2C + 0x30 * beat) * alpha * RpgPreferences.flash());
 		int t = Math.max(24, h / 7);
 		int s = Math.max(24, w / 9);
 		g.fillGradient(0, 0, w, t, UiKit.argb(RED, a), UiKit.argb(RED, 0));
@@ -54,3 +56,4 @@ public class BerserkModeFx {
 		UiKit.gradientH(g, w - s, 0, s, h, UiKit.argb(RED, 0), UiKit.argb(RED, a));
 	}
 }
+

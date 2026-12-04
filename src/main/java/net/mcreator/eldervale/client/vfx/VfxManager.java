@@ -20,6 +20,8 @@ import net.minecraft.client.Camera;
 import net.minecraft.client.Minecraft;
 
 import net.mcreator.eldervale.client.vfx.effects.*;
+import net.mcreator.eldervale.client.animation.SkillMotionEvents;
+import net.mcreator.eldervale.animation.SkillMotionSignals;
 import net.mcreator.eldervale.vfx.VfxEventPayload;
 import net.mcreator.eldervale.vfx.VfxIds;
 
@@ -51,6 +53,9 @@ public final class VfxManager {
 	//  Events from the server
 	// ---------------------------------------------------------------
 	public static void handle(VfxEventPayload p) {
+		// Animation cues are independent of VFX quality, particle budget and enable flag.
+		SkillMotionEvents.onVfx(p);
+		if (p.vfxId() == SkillMotionSignals.EVENT_ID) return; // cosmetic animation-only signal
 		if (!EFFECTS_ENABLED)
 			return;
 		Minecraft mc = Minecraft.getInstance();
@@ -123,6 +128,7 @@ public final class VfxManager {
 		Minecraft mc = Minecraft.getInstance();
 		ClientLevel level = mc.level;
 		if (level == null || mc.player == null) {
+			SkillMotionEvents.clearAll();
 			EFFECTS.clear();
 			BY_KEY.clear();
 			VfxScreen.reset();
@@ -189,3 +195,4 @@ public final class VfxManager {
 	private VfxManager() {
 	}
 }
+

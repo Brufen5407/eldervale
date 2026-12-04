@@ -1,5 +1,7 @@
 package net.mcreator.eldervale.client.stats;
 
+import net.mcreator.eldervale.client.ui.settings.RpgPreferences;
+
 import java.text.NumberFormat;
 import java.util.List;
 import java.util.Locale;
@@ -87,6 +89,7 @@ public class PopupRenderer {
 			return;
 
 		boolean crit = popup.kind() == PopupPayload.CRIT;
+		if (crit && !RpgPreferences.combatText()) return;
 		long life = crit ? CRIT_LIFE : XP_LIFE;
 		double riseMax = crit ? CRIT_RISE : XP_RISE;
 		float baseScale = crit ? CRIT_SCALE : XP_SCALE;
@@ -121,3 +124,4 @@ public class PopupRenderer {
 		PopupState.clear();
 	}
 }
+

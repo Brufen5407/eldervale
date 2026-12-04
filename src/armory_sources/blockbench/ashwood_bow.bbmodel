@@ -1,0 +1,3580 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "Ashwood Bow",
+  "model_identifier": "ashwood_bow",
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "resolution": {
+    "width": 256,
+    "height": 256
+  },
+  "elements": [
+    {
+      "name": "Riser ash core",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.275,
+        5.15,
+        7.45
+      ],
+      "to": [
+        4.925,
+        10.85,
+        8.55
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.1,
+        8.0,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            26,
+            2,
+            33,
+            26
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            37,
+            2,
+            44,
+            26
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            2,
+            53,
+            26
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            57,
+            2,
+            62,
+            26
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            25,
+            154,
+            32,
+            159
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            14,
+            154,
+            21,
+            159
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "96df4aac-558b-5929-a823-5f6c0848d134"
+    },
+    {
+      "name": "Forest leather grip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.19,
+        5.53,
+        7.355
+      ],
+      "to": [
+        5.01,
+        6.11,
+        8.645
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.1,
+        5.82,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            178,
+            163,
+            186,
+            165
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            190,
+            163,
+            198,
+            165
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            186,
+            172,
+            191,
+            174
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            195,
+            172,
+            200,
+            174
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            110,
+            137,
+            118,
+            142
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            98,
+            137,
+            106,
+            142
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "3635712d-7550-58f0-bc02-0a90bc324273"
+    },
+    {
+      "name": "Forest leather grip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.19,
+        6.25,
+        7.355
+      ],
+      "to": [
+        5.01,
+        6.83,
+        8.645
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.1,
+        6.54,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            202,
+            163,
+            210,
+            165
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            214,
+            163,
+            222,
+            165
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            204,
+            172,
+            209,
+            174
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            213,
+            172,
+            218,
+            174
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            134,
+            137,
+            142,
+            142
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            122,
+            137,
+            130,
+            142
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "33fd1e5b-0f8b-5e51-b560-94828405f15b"
+    },
+    {
+      "name": "Forest leather grip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.19,
+        6.97,
+        7.355
+      ],
+      "to": [
+        5.01,
+        7.55,
+        8.645
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.1,
+        7.26,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            226,
+            163,
+            234,
+            165
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            238,
+            163,
+            246,
+            165
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            222,
+            172,
+            227,
+            174
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            231,
+            172,
+            236,
+            174
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            158,
+            137,
+            166,
+            142
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            146,
+            137,
+            154,
+            142
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "29eb7137-4707-598f-b288-9bfdbfc1e0b1"
+    },
+    {
+      "name": "Forest leather grip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.19,
+        7.69,
+        7.355
+      ],
+      "to": [
+        5.01,
+        8.27,
+        8.645
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.1,
+        7.98,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            172,
+            10,
+            174
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            14,
+            172,
+            22,
+            174
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            240,
+            172,
+            245,
+            174
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            249,
+            172,
+            254,
+            174
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            182,
+            137,
+            190,
+            142
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            170,
+            137,
+            178,
+            142
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "66a4c932-c4c9-5862-9c6f-e4eb654d6023"
+    },
+    {
+      "name": "Forest leather grip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.19,
+        8.41,
+        7.355
+      ],
+      "to": [
+        5.01,
+        8.99,
+        8.645
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.1,
+        8.7,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            26,
+            172,
+            34,
+            174
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            38,
+            172,
+            46,
+            174
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            178,
+            7,
+            180
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            11,
+            178,
+            16,
+            180
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            206,
+            137,
+            214,
+            142
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            194,
+            137,
+            202,
+            142
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "3897546b-3628-5ec3-a8fc-a62c586b4401"
+    },
+    {
+      "name": "Forest leather grip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.19,
+        9.13,
+        7.355
+      ],
+      "to": [
+        5.01,
+        9.71,
+        8.645
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.1,
+        9.42,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            50,
+            172,
+            58,
+            174
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            62,
+            172,
+            70,
+            174
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            20,
+            178,
+            25,
+            180
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            29,
+            178,
+            34,
+            180
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            230,
+            137,
+            238,
+            142
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            218,
+            137,
+            226,
+            142
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "10b9476e-c968-5ef1-829f-23a8fc997e21"
+    },
+    {
+      "name": "Forest leather grip",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.19,
+        9.85,
+        7.355
+      ],
+      "to": [
+        5.01,
+        10.43,
+        8.645
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.1,
+        10.14,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            74,
+            172,
+            82,
+            174
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            86,
+            172,
+            94,
+            174
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            38,
+            178,
+            43,
+            180
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            47,
+            178,
+            52,
+            180
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            154,
+            10,
+            159
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            242,
+            137,
+            250,
+            142
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "ebeb00fa-3df5-5a41-a93c-5ffc980c4c0a"
+    },
+    {
+      "name": "Riser leather collar",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.09,
+        4.86,
+        7.25
+      ],
+      "to": [
+        5.11,
+        5.44,
+        8.75
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.1,
+        5.15,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            98,
+            172,
+            106,
+            174
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            110,
+            172,
+            118,
+            174
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            146,
+            172,
+            152,
+            174
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            156,
+            172,
+            162,
+            174
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            62,
+            137,
+            70,
+            143
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            50,
+            137,
+            58,
+            143
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7b1912d2-68fd-59a0-a9d2-49fa611f04e0"
+    },
+    {
+      "name": "Ash limb -1/0",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.0193,
+        1.4851,
+        7.48
+      ],
+      "to": [
+        5.5393,
+        5.2351,
+        8.52
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.7793,
+        3.3601,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            230,
+            2,
+            236,
+            18
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            240,
+            2,
+            246,
+            18
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            22,
+            117,
+            26,
+            133
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            30,
+            117,
+            34,
+            133
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            48,
+            163,
+            54,
+            167
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            38,
+            163,
+            44,
+            167
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "ef8d50fc-c271-5875-b80c-3af4d84ac708"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.5285,
+        1.5651,
+        7.4025
+      ],
+      "to": [
+        5.0301,
+        5.1551,
+        7.4975
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.7793,
+        3.3601,
+        7.45
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            60,
+            117,
+            62,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            66,
+            117,
+            68,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            54,
+            117,
+            56,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            72,
+            117,
+            74,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            62,
+            178,
+            64,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            56,
+            178,
+            58,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "3d185969-a10c-5002-b65d-600911bfb0c8"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.5285,
+        1.5651,
+        8.5025
+      ],
+      "to": [
+        5.0301,
+        5.1551,
+        8.5975
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.7793,
+        3.3601,
+        8.55
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            84,
+            117,
+            86,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            90,
+            117,
+            92,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            78,
+            117,
+            80,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            96,
+            117,
+            98,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            74,
+            178,
+            76,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            68,
+            178,
+            70,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "9caae296-bbb5-5d54-836e-738a424e7077"
+    },
+    {
+      "name": "Ash limb -1/1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.3535,
+        -1.9647,
+        7.48
+      ],
+      "to": [
+        7.5335,
+        2.4353,
+        8.52
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.9435,
+        0.2353,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            66,
+            2,
+            71,
+            20
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            75,
+            2,
+            80,
+            20
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            102,
+            2,
+            106,
+            20
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            110,
+            2,
+            114,
+            20
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            87,
+            163,
+            92,
+            167
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            78,
+            163,
+            83,
+            167
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d0c1a6dd-899a-51b2-9861-3652d76fcb22"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.7488,
+        -1.8847,
+        7.4025
+      ],
+      "to": [
+        7.1382,
+        2.3553,
+        7.4975
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.9435,
+        0.2353,
+        7.45
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            140,
+            2,
+            142,
+            20
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            146,
+            2,
+            148,
+            20
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            134,
+            2,
+            136,
+            20
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            152,
+            2,
+            154,
+            20
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            86,
+            178,
+            88,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            80,
+            178,
+            82,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "0f49b010-a0a7-512b-8417-711270c134df"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.7488,
+        -1.8847,
+        8.5025
+      ],
+      "to": [
+        7.1382,
+        2.3553,
+        8.5975
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.9435,
+        0.2353,
+        8.55
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            164,
+            2,
+            166,
+            20
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            170,
+            2,
+            172,
+            20
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            158,
+            2,
+            160,
+            20
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            176,
+            2,
+            178,
+            20
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            98,
+            178,
+            100,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            92,
+            178,
+            94,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "bcca0a07-acc6-509c-9adb-491a88cda820"
+    },
+    {
+      "name": "Ash limb -1/2",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.5715,
+        -4.3316,
+        7.595
+      ],
+      "to": [
+        9.4715,
+        -1.0316,
+        8.405
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.0215,
+        -2.6816,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            150,
+            117,
+            154,
+            131
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            158,
+            117,
+            162,
+            131
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            182,
+            117,
+            185,
+            131
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            189,
+            117,
+            192,
+            131
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            122,
+            163,
+            126,
+            166
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            114,
+            163,
+            118,
+            166
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "9bb34b41-8c41-53f9-94d2-e49f3512ddca"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.873,
+        -4.2516,
+        7.5225
+      ],
+      "to": [
+        9.17,
+        -1.1116,
+        7.6175
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.0215,
+        -2.6816,
+        7.57
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            216,
+            117,
+            218,
+            130
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            222,
+            117,
+            224,
+            130
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            210,
+            117,
+            212,
+            130
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            228,
+            117,
+            230,
+            130
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            110,
+            178,
+            112,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            104,
+            178,
+            106,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "883448f9-3249-560f-8b02-5c41c6da48a0"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.873,
+        -4.2516,
+        8.3825
+      ],
+      "to": [
+        9.17,
+        -1.1116,
+        8.4775
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.0215,
+        -2.6816,
+        8.43
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            240,
+            117,
+            242,
+            130
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            246,
+            117,
+            248,
+            130
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            234,
+            117,
+            236,
+            130
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            252,
+            117,
+            254,
+            130
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            122,
+            178,
+            124,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            116,
+            178,
+            118,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a2f1ec00-7dce-530f-813d-d63d89664121"
+    },
+    {
+      "name": "Ash limb -1/3",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.1947,
+        -5.2636,
+        7.595
+      ],
+      "to": [
+        10.0347,
+        -4.0136,
+        8.405
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.6147,
+        -4.6386,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            72,
+            154,
+            76,
+            159
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            154,
+            84,
+            159
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            168,
+            154,
+            171,
+            159
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            175,
+            154,
+            178,
+            159
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            138,
+            163,
+            142,
+            166
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            130,
+            163,
+            134,
+            166
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "5f1923aa-cc9d-57d0-a60c-6a629a6ee8d9"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.4761,
+        -5.1836,
+        7.5225
+      ],
+      "to": [
+        9.7533,
+        -4.0936,
+        7.6175
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.6147,
+        -4.6386,
+        7.57
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            202,
+            154,
+            204,
+            159
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            208,
+            154,
+            210,
+            159
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            196,
+            154,
+            198,
+            159
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            214,
+            154,
+            216,
+            159
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            134,
+            178,
+            136,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            128,
+            178,
+            130,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "acde2a9f-a95d-521d-a269-90be5bec4376"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.4761,
+        -5.1836,
+        8.3825
+      ],
+      "to": [
+        9.7533,
+        -4.0936,
+        8.4775
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.6147,
+        -4.6386,
+        8.43
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            226,
+            154,
+            228,
+            159
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            232,
+            154,
+            234,
+            159
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            220,
+            154,
+            222,
+            159
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            238,
+            154,
+            240,
+            159
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            146,
+            178,
+            148,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            140,
+            178,
+            142,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "37c5b4b8-c337-5d08-b8f0-21639a12ed04"
+    },
+    {
+      "name": "Iron end cap",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.0997,
+        -5.7236,
+        7.44
+      ],
+      "to": [
+        10.1297,
+        -4.6036,
+        8.56
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.6147,
+        -5.1636,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            96,
+            154,
+            100,
+            159
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            104,
+            154,
+            108,
+            159
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            36,
+            154,
+            41,
+            159
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            45,
+            154,
+            50,
+            159
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            112,
+            154,
+            116,
+            159
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            88,
+            154,
+            92,
+            159
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6bfa532e-eb1b-5af1-8193-827ea88eda42"
+    },
+    {
+      "name": "Cap inset stud",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.3747,
+        -5.3936,
+        8.54
+      ],
+      "to": [
+        9.8547,
+        -4.9336,
+        8.66
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.6147,
+        -5.1636,
+        8.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            164,
+            178,
+            166,
+            180
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            170,
+            178,
+            172,
+            180
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            158,
+            178,
+            160,
+            180
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            182,
+            178,
+            184,
+            180
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            176,
+            178,
+            178,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            152,
+            178,
+            154,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "76a11707-1d1d-51bf-b586-970e88360cc9"
+    },
+    {
+      "name": "Riser leather collar",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3.09,
+        10.56,
+        7.25
+      ],
+      "to": [
+        5.11,
+        11.14,
+        8.75
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.1,
+        10.85,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            122,
+            172,
+            130,
+            174
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            134,
+            172,
+            142,
+            174
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            166,
+            172,
+            172,
+            174
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            176,
+            172,
+            182,
+            174
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            86,
+            137,
+            94,
+            143
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            74,
+            137,
+            82,
+            143
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6603434f-ed57-5feb-a015-68c1509126f3"
+    },
+    {
+      "name": "Ash limb 1/0",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.0193,
+        10.7649,
+        7.48
+      ],
+      "to": [
+        5.5393,
+        14.5149,
+        8.52
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.7793,
+        12.6399,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            117,
+            8,
+            133
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            117,
+            18,
+            133
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            38,
+            117,
+            42,
+            133
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            46,
+            117,
+            50,
+            133
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            68,
+            163,
+            74,
+            167
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            58,
+            163,
+            64,
+            167
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c063e83d-1138-5f99-b718-47558bb09154"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.5285,
+        10.8449,
+        7.4025
+      ],
+      "to": [
+        5.0301,
+        14.4349,
+        7.4975
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.7793,
+        12.6399,
+        7.45
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            108,
+            117,
+            110,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            114,
+            117,
+            116,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            102,
+            117,
+            104,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            120,
+            117,
+            122,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            194,
+            178,
+            196,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            188,
+            178,
+            190,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "5fe96500-9589-53d4-b43b-abdd00dfa0f0"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.5285,
+        10.8449,
+        8.5025
+      ],
+      "to": [
+        5.0301,
+        14.4349,
+        8.5975
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.7793,
+        12.6399,
+        8.55
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            132,
+            117,
+            134,
+            132
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            138,
+            117,
+            140,
+            132
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            126,
+            117,
+            128,
+            132
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            144,
+            117,
+            146,
+            132
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            206,
+            178,
+            208,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            200,
+            178,
+            202,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "02409f87-3509-5ccb-a71b-adae5e768b90"
+    },
+    {
+      "name": "Ash limb 1/1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.3535,
+        13.5647,
+        7.48
+      ],
+      "to": [
+        7.5335,
+        17.9647,
+        8.52
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.9435,
+        15.7647,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            84,
+            2,
+            89,
+            20
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            93,
+            2,
+            98,
+            20
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            118,
+            2,
+            122,
+            20
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            126,
+            2,
+            130,
+            20
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            105,
+            163,
+            110,
+            167
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            96,
+            163,
+            101,
+            167
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a21f18ee-221f-5d92-b1cd-f77cd3e68edb"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.7488,
+        13.6447,
+        7.4025
+      ],
+      "to": [
+        7.1382,
+        17.8847,
+        7.4975
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.9435,
+        15.7647,
+        7.45
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            188,
+            2,
+            190,
+            20
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            194,
+            2,
+            196,
+            20
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            182,
+            2,
+            184,
+            20
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            200,
+            2,
+            202,
+            20
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            218,
+            178,
+            220,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            212,
+            178,
+            214,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7e894187-3b4d-5b0c-bb24-ccfbd5916988"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.7488,
+        13.6447,
+        8.5025
+      ],
+      "to": [
+        7.1382,
+        17.8847,
+        8.5975
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.9435,
+        15.7647,
+        8.55
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            212,
+            2,
+            214,
+            20
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            218,
+            2,
+            220,
+            20
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            206,
+            2,
+            208,
+            20
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            224,
+            2,
+            226,
+            20
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            230,
+            178,
+            232,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            224,
+            178,
+            226,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "75e70b30-72da-5cb1-ab41-116479e31158"
+    },
+    {
+      "name": "Ash limb 1/2",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.5715,
+        17.0316,
+        7.595
+      ],
+      "to": [
+        9.4715,
+        20.3316,
+        8.405
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.0215,
+        18.6816,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            166,
+            117,
+            170,
+            131
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            174,
+            117,
+            178,
+            131
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            196,
+            117,
+            199,
+            131
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            203,
+            117,
+            206,
+            131
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            154,
+            163,
+            158,
+            166
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            146,
+            163,
+            150,
+            166
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "199d9cf2-ae79-568a-9467-c2387a6c0bb3"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.873,
+        17.1116,
+        7.5225
+      ],
+      "to": [
+        9.17,
+        20.2516,
+        7.6175
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.0215,
+        18.6816,
+        7.57
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            137,
+            10,
+            150
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            14,
+            137,
+            16,
+            150
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            137,
+            4,
+            150
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            20,
+            137,
+            22,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            242,
+            178,
+            244,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            236,
+            178,
+            238,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "ebdc532b-7e43-50bd-86cd-8c1b611b5b9c"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        8.873,
+        17.1116,
+        8.3825
+      ],
+      "to": [
+        9.17,
+        20.2516,
+        8.4775
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.0215,
+        18.6816,
+        8.43
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            137,
+            34,
+            150
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            38,
+            137,
+            40,
+            150
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            26,
+            137,
+            28,
+            150
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            44,
+            137,
+            46,
+            150
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            184,
+            4,
+            186
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            248,
+            178,
+            250,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d98c71aa-a1de-55e6-9105-549668ff12ba"
+    },
+    {
+      "name": "Ash limb 1/3",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.1947,
+        20.0136,
+        7.595
+      ],
+      "to": [
+        10.0347,
+        21.2636,
+        8.405
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.6147,
+        20.6386,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            120,
+            154,
+            124,
+            159
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            128,
+            154,
+            132,
+            159
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            182,
+            154,
+            185,
+            159
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            189,
+            154,
+            192,
+            159
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            170,
+            163,
+            174,
+            166
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            162,
+            163,
+            166,
+            166
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "04c32bc3-d85c-5527-9c06-7bb45cd2f691"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.4761,
+        20.0936,
+        7.5225
+      ],
+      "to": [
+        9.7533,
+        21.1836,
+        7.6175
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.6147,
+        20.6386,
+        7.57
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            250,
+            154,
+            252,
+            159
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            163,
+            4,
+            168
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            244,
+            154,
+            246,
+            159
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8,
+            163,
+            10,
+            168
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            14,
+            184,
+            16,
+            186
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            184,
+            10,
+            186
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "5fcadf9a-deec-5aea-9b1f-ec063878aa3a"
+    },
+    {
+      "name": "Dark wood limb inlay",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.4761,
+        20.0936,
+        8.3825
+      ],
+      "to": [
+        9.7533,
+        21.1836,
+        8.4775
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.6147,
+        20.6386,
+        8.43
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            20,
+            163,
+            22,
+            168
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            26,
+            163,
+            28,
+            168
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            14,
+            163,
+            16,
+            168
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            163,
+            34,
+            168
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            26,
+            184,
+            28,
+            186
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            20,
+            184,
+            22,
+            186
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e4edbdf7-0a43-5c60-b4be-a37e5a79ec87"
+    },
+    {
+      "name": "Iron end cap",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.0997,
+        20.6036,
+        7.44
+      ],
+      "to": [
+        10.1297,
+        21.7236,
+        8.56
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.6147,
+        21.1636,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            144,
+            154,
+            148,
+            159
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            152,
+            154,
+            156,
+            159
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            54,
+            154,
+            59,
+            159
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            63,
+            154,
+            68,
+            159
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            160,
+            154,
+            164,
+            159
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            136,
+            154,
+            140,
+            159
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a6dc6286-13e1-576b-91bc-1ec1395c593a"
+    },
+    {
+      "name": "Cap inset stud",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.3747,
+        20.9336,
+        8.54
+      ],
+      "to": [
+        9.8547,
+        21.3936,
+        8.66
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.6147,
+        21.1636,
+        8.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            44,
+            184,
+            46,
+            186
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            50,
+            184,
+            52,
+            186
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            38,
+            184,
+            40,
+            186
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            62,
+            184,
+            64,
+            186
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            56,
+            184,
+            58,
+            186
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            184,
+            34,
+            186
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "4178d60b-07f9-5155-a80e-b85c473ddea5"
+    },
+    {
+      "name": "Taut linen bowstring",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.5097,
+        -5.1636,
+        7.895
+      ],
+      "to": [
+        9.7197,
+        21.1636,
+        8.105
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.6147,
+        8.0,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            2,
+            10,
+            113
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            14,
+            2,
+            16,
+            113
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            4,
+            113
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            20,
+            2,
+            22,
+            113
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            74,
+            184,
+            76,
+            186
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            68,
+            184,
+            70,
+            186
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "42394b28-7657-59ce-b607-83bce796e26b"
+    }
+  ],
+  "outliner": [
+    "96df4aac-558b-5929-a823-5f6c0848d134",
+    "3635712d-7550-58f0-bc02-0a90bc324273",
+    "33fd1e5b-0f8b-5e51-b560-94828405f15b",
+    "29eb7137-4707-598f-b288-9bfdbfc1e0b1",
+    "66a4c932-c4c9-5862-9c6f-e4eb654d6023",
+    "3897546b-3628-5ec3-a8fc-a62c586b4401",
+    "10b9476e-c968-5ef1-829f-23a8fc997e21",
+    "ebeb00fa-3df5-5a41-a93c-5ffc980c4c0a",
+    "7b1912d2-68fd-59a0-a9d2-49fa611f04e0",
+    "ef8d50fc-c271-5875-b80c-3af4d84ac708",
+    "3d185969-a10c-5002-b65d-600911bfb0c8",
+    "9caae296-bbb5-5d54-836e-738a424e7077",
+    "d0c1a6dd-899a-51b2-9861-3652d76fcb22",
+    "0f49b010-a0a7-512b-8417-711270c134df",
+    "bcca0a07-acc6-509c-9adb-491a88cda820",
+    "9bb34b41-8c41-53f9-94d2-e49f3512ddca",
+    "883448f9-3249-560f-8b02-5c41c6da48a0",
+    "a2f1ec00-7dce-530f-813d-d63d89664121",
+    "5f1923aa-cc9d-57d0-a60c-6a629a6ee8d9",
+    "acde2a9f-a95d-521d-a269-90be5bec4376",
+    "37c5b4b8-c337-5d08-b8f0-21639a12ed04",
+    "6bfa532e-eb1b-5af1-8193-827ea88eda42",
+    "76a11707-1d1d-51bf-b586-970e88360cc9",
+    "6603434f-ed57-5feb-a015-68c1509126f3",
+    "c063e83d-1138-5f99-b718-47558bb09154",
+    "5fe96500-9589-53d4-b43b-abdd00dfa0f0",
+    "02409f87-3509-5ccb-a71b-adae5e768b90",
+    "a21f18ee-221f-5d92-b1cd-f77cd3e68edb",
+    "7e894187-3b4d-5b0c-bb24-ccfbd5916988",
+    "75e70b30-72da-5cb1-ab41-116479e31158",
+    "199d9cf2-ae79-568a-9467-c2387a6c0bb3",
+    "ebdc532b-7e43-50bd-86cd-8c1b611b5b9c",
+    "d98c71aa-a1de-55e6-9105-549668ff12ba",
+    "04c32bc3-d85c-5527-9c06-7bb45cd2f691",
+    "5fcadf9a-deec-5aea-9b1f-ec063878aa3a",
+    "e4edbdf7-0a43-5c60-b4be-a37e5a79ec87",
+    "a6dc6286-13e1-576b-91bc-1ec1395c593a",
+    "4178d60b-07f9-5155-a80e-b85c473ddea5",
+    "42394b28-7657-59ce-b607-83bce796e26b"
+  ],
+  "textures": [
+    {
+      "path": "",
+      "name": "ashwood_bow.png",
+      "folder": "item",
+      "namespace": "eldervale",
+      "id": "0",
+      "particle": true,
+      "render_mode": "normal",
+      "render_sides": "auto",
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "1e8b645a-e6d3-5b39-9e34-478ba6d8cca7",
+      "source": "data:image/png;base64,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l3ejNnFIwvZxcO2mkWk1fRy99/9rvY4WAIgGAgCiGY0DFLXKsZrTGnP6DSM8pNYDECJQplFqUmSnuWKq66meJVcEw9bSzMI5f4IG+XewyoR1KzEywyLyM+Z9gTzvTxU4v9MtQgauBKlcus6tSbxnb4WfmOvC6PMQhu3uEgb9ub3T1081HeOZn1NBNgHENQ506hZ1gpMk6XS6yyvn9Nejlzx+YFmmguU/114v2Z5Tbz3FHUfazAy1kCW8kVuyBSyTB5OGy1tSauLhD7XGfOv9+PMdp2B36OnCOLbIdTRQpoOGwo4qSn/u4YvpMwAkMDohhvCcyBKycIE3KZY9fwCYDOa+/PXlcefBR6bNsnPuNm69/aWHw120bu0O1BDhfP3Yrd2BrnN9Rb++Oknf31ffB4Cuu86A0sci1RkINLxITjbrxqnGDOEzp+rUATNQ2VB7wRs55AuskiS5cmxkLDx//ulinT/RW6Ln8f8oMA4ARAMBANHEdIKjW8CJOoQnK/MnjhrnFaTS29u3LgDv7e3rtof/oSrA15iHHP3kGZQcWl97+9ZDpZKo9VYeE9Q/28coTrphwz8tFrQAQDQQABDNoX2Boi0T/Yyawg9RIz/M6HEBu/Z68HhsPdO843Zx9Ng5tHyWO3ZCtr4h3n/0S+H5ycmjH71t5Mezbw/Bd8L0O76MK0SmbX/40ynBK7ujbfHRAgDRQABANIH7ApW1ZmdC/EKeFpkIsXw8i+m4GUCOnZBF4pbjK+nKgcvkwYO+CjzxRCM1QSLurjj47zz6yHN+IVvh7jERPa9JewRMIACSJIEAgHBGk+EyzYHzxKHmqUrvxI+++aRx5ezSs8aVl7/384pyA6YHtABANBAAEE2N96OJTCd5Fb7xXf2xx1Rg8PHHhSQIAActABANBABEM/fMM2fHnQcAxgZaACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAooEAgGggACAaCACIBgIAovk/S11THtZ+OK8AAAAASUVORK5CYII=",
+      "mode": "bitmap",
+      "width": 256,
+      "height": 256,
+      "uv_width": 256,
+      "uv_height": 256
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        22.0,
+        -28.0,
+        -35.0
+      ],
+      "translation": [
+        -0.5817,
+        0.4799,
+        0.0
+      ],
+      "scale": [
+        0.5868,
+        0.5868,
+        0.5868
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        2.808
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        -2.808
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        1.0,
+        2.3868
+      ],
+      "scale": [
+        0.612,
+        0.612,
+        0.612
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        1.0,
+        -2.3868
+      ],
+      "scale": [
+        0.612,
+        0.612,
+        0.612
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "scale": [
+        0.4694,
+        0.4694,
+        0.4694
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.5101,
+        0.5101,
+        0.5101
+      ]
+    },
+    "head": {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.5868,
+        0.5868,
+        0.5868
+      ]
+    }
+  }
+}

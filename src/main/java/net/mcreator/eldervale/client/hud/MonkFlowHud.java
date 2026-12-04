@@ -1,5 +1,7 @@
 package net.mcreator.eldervale.client.hud;
 
+import net.mcreator.eldervale.client.ui.settings.RpgPreferences;
+
 import net.neoforged.neoforge.client.event.RenderGuiEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -72,6 +74,11 @@ public class MonkFlowHud {
 		GuiGraphics g = event.getGuiGraphics();
 		int cx = g.guiWidth() / 2;
 		int cy = g.guiHeight() / 2 + OFFSET_Y;
+		float hs=RpgPreferences.hudScale();
+		g.pose().pushPose();
+		g.pose().translate(cx,cy,0);
+		g.pose().scale(hs,hs,1);
+		g.pose().translate(-cx,-cy,0);
 		int a = (int) (255 * alpha);
 		boolean max = displayCombo >= MonkFlowState.MAX_COMBO;
 		int color = max ? GOLD : TEAL;
@@ -103,6 +110,7 @@ public class MonkFlowHud {
 				diamond(g, px, cy, 3, (a << 24) | PIP_OFF);
 			}
 		}
+		g.pose().popPose();
 	}
 
 	// The server stores the combo as an attack speed modifier: present = active, amount = (combo - 1) * 5%
@@ -145,3 +153,4 @@ public class MonkFlowHud {
 		g.pose().popPose();
 	}
 }
+

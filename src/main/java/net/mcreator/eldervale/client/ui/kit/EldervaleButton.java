@@ -1,5 +1,7 @@
 package net.mcreator.eldervale.client.ui.kit;
 
+import net.mcreator.eldervale.client.ui.settings.RpgPreferences;
+
 import net.minecraft.network.chat.Component;
 import net.minecraft.client.gui.components.Tooltip;
 import net.minecraft.client.gui.components.Button;
@@ -34,6 +36,11 @@ public class EldervaleButton extends Button {
 	private EldervaleButton(int x, int y, int size, Component message, int iconIndex, OnPress onPress) {
 		super(x, y, size, size, message, onPress, DEFAULT_NARRATION);
 		this.iconIndex = iconIndex;
+	}
+
+	@Override public void playDownSound(net.minecraft.client.sounds.SoundManager manager){
+		if(RpgPreferences.uiVolume()==1F)super.playDownSound(manager);
+		else if(RpgPreferences.uiVolume()>0F)net.mcreator.eldervale.client.party.PartyGfx.playUi(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK,1F,0.25F);
 	}
 
 	/** Square icon button. iconIndex: 0 language, 1 accessibility, 2 mods. The message is used for narration and the tooltip. */
@@ -81,7 +88,8 @@ public class EldervaleButton extends Button {
 		float dt = lastNanos == 0L ? 0.016F : Math.min(0.1F, (now - lastNanos) / 1.0E9F);
 		lastNanos = now;
 		float target = (this.active && this.isHoveredOrFocused()) ? 1.0F : 0.0F;
-		hoverT += (target - hoverT) * (1.0F - (float) Math.exp(-dt * 14.0F));
+		if(RpgPreferences.animations()) hoverT += (target - hoverT) * (1.0F - (float) Math.exp(-dt * 14.0F));
+		else hoverT=target;
 
 		int state = !this.active ? 2 : (hoverT > 0.5F ? 1 : 0);
 
@@ -96,7 +104,7 @@ public class EldervaleButton extends Button {
 		UiKit.nineSlice(g, UiKit.BUTTON, getX(), getY(), this.width, this.height, 0, state * 20, 48, 20, 48, 60, 6);
 
 		// sheen sweeping left to right while hovered (clipped inside the plate border)
-		if (hoverT > 0.5F && this.alpha > 0.05F) {
+		if (RpgPreferences.animations() && hoverT > 0.5F && this.alpha > 0.05F) {
 			float cycle = (now / 1.0E9F * 0.55F) % 1.6F; // 0..1.6, the band is idle for the last part
 			int inner = this.width - 4;
 			int bx = getX() + 2 + (int) ((cycle - 0.3F) * inner);
@@ -133,3 +141,4 @@ public class EldervaleButton extends Button {
 		}
 	}
 }
+

@@ -29,6 +29,7 @@ import net.minecraft.server.MinecraftServer;
 import net.minecraft.network.chat.Component;
 
 import net.mcreator.eldervale.network.EldervaleModVariables;
+import net.mcreator.eldervale.animation.SkillMotionSignals;
 import net.mcreator.eldervale.vfx.VfxIds;
 import net.mcreator.eldervale.vfx.VfxServer;
 
@@ -127,6 +128,7 @@ public class MonkPunchBarrage {
 			VfxServer.sendAt(player, VfxIds.MONK_BARRAGE, VfxIds.START, 0, from.x, from.y, from.z, (float) len, d.x / len, d.y / len, d.z / len);
 
 		ACTIVE.put(player.getUUID(), new Barrage(player.getUUID(), target.getUUID(), target, 2));
+		SkillMotionSignals.send(player, SkillMotionSignals.MONK_ENTER, 0);
 	}
 
 	// ---------------------------------------------------------------
@@ -257,6 +259,7 @@ public class MonkPunchBarrage {
 		float damage = (float) (att * DAMAGE_FACTOR);
 
 		// alternate fists
+		SkillMotionSignals.send(player, SkillMotionSignals.MONK_PUNCH, b.done);
 		player.swing(b.done % 2 == 0 ? InteractionHand.MAIN_HAND : InteractionHand.OFF_HAND, true);
 
 		// the source has no direct entity so these punches do not count as separate Flow State hits

@@ -71,9 +71,13 @@ public class AttributesScreen extends Screen {
 	private int previewAttr = -1;
 	private int previewAmount = 1;
 
-	public AttributesScreen() {
+	private final Screen parent;
+	public AttributesScreen() {this(null);}
+	public AttributesScreen(Screen parent) {
 		super(Component.literal("Attributes"));
+		this.parent=parent;
 	}
+	@Override public void onClose(){minecraft.setScreen(parent);}
 
 	@Override
 	public boolean isPauseScreen() {
@@ -86,7 +90,7 @@ public class AttributesScreen extends Screen {
 	private void updateScale() {
 		float fit = Math.min((this.width - 16.0F) / PW, (this.height - 16.0F) / PH);
 		float base=Math.max(0.1F,Math.min(3F,fit*0.96F));
-		double open = Math.min(1.0, (System.nanoTime() - openedAt) / 1.0E9 / 0.2);
+		double open = net.mcreator.eldervale.client.ui.settings.RpgPreferences.animations() ? Math.min(1.0, (System.nanoTime() - openedAt) / 1.0E9 / 0.2) : 1.0;
 		float ease = (float) (1.0 - Math.pow(1.0 - open, 3.0));
 		curScale = base * (0.92F + 0.08F * ease);
 	}
@@ -417,3 +421,4 @@ public class AttributesScreen extends Screen {
 			g.fill(x, y, x + Math.max(fc, fb), y + 1, 0x55FFFFFF);
 	}
 }
+

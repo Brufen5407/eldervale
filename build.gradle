@@ -47,3 +47,6 @@ apply from: 'mcreator.gradle'
 
 // Eldervale dedicated early client display (not part of the mod JAR).
 apply from: "eldervale-early.gradle"
+
+// Eldervale player motion
+apply from: "src/eldervale-animation.gradle"

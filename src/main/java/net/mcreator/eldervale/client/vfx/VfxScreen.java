@@ -1,5 +1,7 @@
 package net.mcreator.eldervale.client.vfx;
 
+import net.mcreator.eldervale.client.ui.settings.RpgPreferences;
+
 import net.neoforged.neoforge.client.event.ViewportEvent;
 import net.neoforged.neoforge.client.event.RenderGuiEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -84,8 +86,8 @@ public final class VfxScreen {
 		if (mc.player == null || mc.options.hideGui)
 			return;
 		float partial = event.getPartialTick().getGameTimeDeltaPartialTick(false);
-		float fa = VfxMath.lerp(prevFlashA, flashA, partial);
-		float va = VfxMath.lerp(prevVigA, vigA, partial);
+		float fa = VfxMath.lerp(prevFlashA, flashA, partial) * RpgPreferences.flash();
+		float va = VfxMath.lerp(prevVigA, vigA, partial) * RpgPreferences.flash();
 		if (fa < 0.004F && va < 0.004F)
 			return;
 
@@ -130,3 +132,4 @@ public final class VfxScreen {
 	private VfxScreen() {
 	}
 }
+

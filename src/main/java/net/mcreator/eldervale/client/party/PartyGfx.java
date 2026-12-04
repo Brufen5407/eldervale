@@ -1,5 +1,7 @@
 package net.mcreator.eldervale.client.party;
 
+import net.mcreator.eldervale.client.ui.settings.RpgPreferences;
+
 import java.util.Locale;
 import java.util.UUID;
 
@@ -229,10 +231,11 @@ public final class PartyGfx {
 	//  Sounds
 	// ---------------------------------------------------------------
 	public static void playUi(SoundEvent sound, float pitch, float volume) {
-		mc().getSoundManager().play(SimpleSoundInstance.forUI(sound, pitch, volume));
+		mc().getSoundManager().play(SimpleSoundInstance.forUI(sound, pitch, volume * RpgPreferences.uiVolume()));
 	}
 
 	public static void playUi(Holder<SoundEvent> sound, float pitch, float volume) {
 		playUi(sound.value(), pitch, volume);
 	}
 }
+
